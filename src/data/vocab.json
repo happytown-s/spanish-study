@@ -1,0 +1,6602 @@
+[
+  {
+    "word": "hola",
+    "lang": "es",
+    "level": "A1",
+    "pos": "interjection",
+    "meaning": "こんにちは",
+    "pron": "オラ",
+    "examples": [
+      {
+        "es": "Hola, ¿cómo estás?",
+        "ja": "こんにちは、元気？"
+      },
+      {
+        "es": "Dijo hola a todos.",
+        "ja": "彼女はみんなに挨拶した。"
+      },
+      {
+        "es": "¡Hola, qué gusto verte!",
+        "ja": "こんにちは、会えて嬉しい！"
+      }
+    ]
+  },
+  {
+    "word": "adiós",
+    "lang": "es",
+    "level": "A1",
+    "pos": "interjection",
+    "meaning": "さようなら",
+    "pron": "アディオス",
+    "examples": [
+      {
+        "es": "Adiós, hasta mañana.",
+        "ja": "さようなら、また明日。"
+      },
+      {
+        "es": "Fue difícil decir adiós.",
+        "ja": "別れを告げるのは辛かった。"
+      },
+      {
+        "es": "Despidió con adiós.",
+        "ja": "彼女は別れの挨拶をした。"
+      }
+    ]
+  },
+  {
+    "word": "por favor",
+    "lang": "es",
+    "level": "A1",
+    "pos": "adverb",
+    "meaning": "お願いします",
+    "pron": "ポルファボール",
+    "examples": [
+      {
+        "es": "Por favor, siéntate.",
+        "ja": "どうぞ座ってください。"
+      },
+      {
+        "es": "¿Puede darme agua, por favor?",
+        "ja": "水をいただけますか？"
+      },
+      {
+        "es": "Por favor, sé amable.",
+        "ja": "どうか親切にしてください。"
+      }
+    ]
+  },
+  {
+    "word": "gracias",
+    "lang": "es",
+    "level": "A1",
+    "pos": "interjection",
+    "meaning": "ありがとう",
+    "pron": "グラシアス",
+    "examples": [
+      {
+        "es": "Muchas gracias.",
+        "ja": "どうもありがとうございます。"
+      },
+      {
+        "es": "Gracias por tu ayuda.",
+        "ja": "助けてくれてありがとう。"
+      },
+      {
+        "es": "No, gracias.",
+        "ja": "いいえ、結構です。"
+      }
+    ]
+  },
+  {
+    "word": "perdón",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "ごめんなさい",
+    "pron": "ペルドン",
+    "examples": [
+      {
+        "es": "Perdón por llegar tarde.",
+        "ja": "遅れてすみません。"
+      },
+      {
+        "es": "Perdón, no entendí.",
+        "ja": "すみません、理解できませんでした。"
+      },
+      {
+        "es": "Él pidió perdón.",
+        "ja": "彼は謝った。"
+      }
+    ]
+  },
+  {
+    "word": "agua",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "水",
+    "pron": "アグア",
+    "examples": [
+      {
+        "es": "¿Puede darme un vaso de agua?",
+        "ja": "水を一杯いただけますか？"
+      },
+      {
+        "es": "El agua está muy fría.",
+        "ja": "水がとても冷たい。"
+      },
+      {
+        "es": "Bebemos agua por la mañana.",
+        "ja": "朝に水を飲みます。"
+      }
+    ]
+  },
+  {
+    "word": "comida",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "食べ物、食事",
+    "pron": "コミダ",
+    "examples": [
+      {
+        "es": "La comida aquí es deliciosa.",
+        "ja": "ここの食べ物はおいしい。"
+      },
+      {
+        "es": "Necesitamos comprar más comida.",
+        "ja": "もっと食べ物を買う必要がある。"
+      },
+      {
+        "es": "¿Cuál es tu comida favorita?",
+        "ja": "好きな食べ物は何ですか？"
+      }
+    ]
+  },
+  {
+    "word": "casa",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "家",
+    "pron": "カサ",
+    "examples": [
+      {
+        "es": "Nuestra casa está cerca del parque.",
+        "ja": "私たちの家は公園の近くです。"
+      },
+      {
+        "es": "Ella compró una casa nueva.",
+        "ja": "彼女は新しい家を買った。"
+      },
+      {
+        "es": "La casa es muy grande.",
+        "ja": "その家はとても大きい。"
+      }
+    ]
+  },
+  {
+    "word": "familia",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "家族",
+    "pron": "ファミリア",
+    "examples": [
+      {
+        "es": "Quiero mucho a mi familia.",
+        "ja": "私は家族が大好きです。"
+      },
+      {
+        "es": "Mi familia vive en Madrid.",
+        "ja": "私の家族はマドリードに住んでいます。"
+      },
+      {
+        "es": "Somos una familia feliz.",
+        "ja": "私たちは幸せな家族です。"
+      }
+    ]
+  },
+  {
+    "word": "amigo",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "友達",
+    "pron": "アミーゴ",
+    "examples": [
+      {
+        "es": "Ella es mi mejor amigo.",
+        "ja": "彼女は私の親友です。"
+      },
+      {
+        "es": "Tengo muchos amigos en la escuela.",
+        "ja": "学校にたくさん友達がいます。"
+      },
+      {
+        "es": "Somos amigos desde hace años.",
+        "ja": "長年友達です。"
+      }
+    ]
+  },
+  {
+    "word": "escuela",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "学校",
+    "pron": "エスクエラ",
+    "examples": [
+      {
+        "es": "Voy a la escuela todos los días.",
+        "ja": "毎日学校に行きます。"
+      },
+      {
+        "es": "La escuela no está lejos de aquí.",
+        "ja": "学校はここから遠くない。"
+      },
+      {
+        "es": "Ella enseña en una escuela.",
+        "ja": "彼女は学校で教えている。"
+      }
+    ]
+  },
+  {
+    "word": "trabajo",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "仕事",
+    "pron": "トラバホ",
+    "examples": [
+      {
+        "es": "Voy al trabajo a las ocho.",
+        "ja": "8時に仕事に行きます。"
+      },
+      {
+        "es": "Este trabajo es muy importante.",
+        "ja": "この仕事はとても重要だ。"
+      },
+      {
+        "es": "No le gusta su trabajo.",
+        "ja": "彼は自分の仕事が好きではない。"
+      }
+    ]
+  },
+  {
+    "word": "tiempo",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "時間、天気",
+    "pron": "ティエンポ",
+    "examples": [
+      {
+        "es": "¿Qué hora es?",
+        "ja": "今何時ですか？"
+      },
+      {
+        "es": "No tenemos mucho tiempo.",
+        "ja": "時間があまりありません。"
+      },
+      {
+        "es": "Pasé un buen tiempo en la fiesta.",
+        "ja": "パーティーで楽しい時間を過ごした。"
+      }
+    ]
+  },
+  {
+    "word": "dinero",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "お金",
+    "pron": "ディネロ",
+    "examples": [
+      {
+        "es": "Necesito ahorrar más dinero.",
+        "ja": "もっとお金を貯める必要がある。"
+      },
+      {
+        "es": "¿Cuánto dinero tienes?",
+        "ja": "いくらお金を持っていますか？"
+      },
+      {
+        "es": "El dinero no lo es todo.",
+        "ja": "お金がすべてではない。"
+      }
+    ]
+  },
+  {
+    "word": "feliz",
+    "lang": "es",
+    "level": "A1",
+    "pos": "adjective",
+    "meaning": "幸せな",
+    "pron": "フェリス",
+    "examples": [
+      {
+        "es": "Estoy muy feliz hoy.",
+        "ja": "今日はとても嬉しい。"
+      },
+      {
+        "es": "Ella se ve feliz.",
+        "ja": "彼女は幸せそうだ。"
+      },
+      {
+        "es": "¡Feliz cumpleaños!",
+        "ja": "お誕生日おめでとう！"
+      }
+    ]
+  },
+  {
+    "word": "grande",
+    "lang": "es",
+    "level": "A1",
+    "pos": "adjective",
+    "meaning": "大きい",
+    "pron": "グランデ",
+    "examples": [
+      {
+        "es": "Esa es una casa grande.",
+        "ja": "あれは大きい家だ。"
+      },
+      {
+        "es": "La pizza estaba muy grande.",
+        "ja": "ピザはとても大きかった。"
+      },
+      {
+        "es": "Él tiene un gran sueño.",
+        "ja": "彼は大きな夢を持っている。"
+      }
+    ]
+  },
+  {
+    "word": "pequeño",
+    "lang": "es",
+    "level": "A1",
+    "pos": "adjective",
+    "meaning": "小さい",
+    "pron": "ペケーニョ",
+    "examples": [
+      {
+        "es": "Tengo un perro pequeño.",
+        "ja": "小さい犬を飼っている。"
+      },
+      {
+        "es": "La habitación es demasiado pequeña.",
+        "ja": "部屋が小さすぎる。"
+      },
+      {
+        "es": "Escribió una nota pequeña.",
+        "ja": "小さなメモを書いた。"
+      }
+    ]
+  },
+  {
+    "word": "bueno",
+    "lang": "es",
+    "level": "A1",
+    "pos": "adjective",
+    "meaning": "良い",
+    "pron": "ブエノ",
+    "examples": [
+      {
+        "es": "Este es un buen libro.",
+        "ja": "これは良い本だ。"
+      },
+      {
+        "es": "Ella es buena cocinando.",
+        "ja": "彼女は料理が上手だ。"
+      },
+      {
+        "es": "¡Buenos días!",
+        "ja": "おはようございます！"
+      }
+    ]
+  },
+  {
+    "word": "malo",
+    "lang": "es",
+    "level": "A1",
+    "pos": "adjective",
+    "meaning": "悪い",
+    "pron": "マロ",
+    "examples": [
+      {
+        "es": "El clima está mal hoy.",
+        "ja": "今日は天気が悪い。"
+      },
+      {
+        "es": "Esa fue una mala idea.",
+        "ja": "それは悪い考えだった。"
+      },
+      {
+        "es": "Me siento mal por eso.",
+        "ja": "それについて悪い気分だ。"
+      }
+    ]
+  },
+  {
+    "word": "nuevo",
+    "lang": "es",
+    "level": "A1",
+    "pos": "adjective",
+    "meaning": "新しい",
+    "pron": "ヌエボ",
+    "examples": [
+      {
+        "es": "Compré un teléfono nuevo.",
+        "ja": "新しい携帯を買った。"
+      },
+      {
+        "es": "Ella es una estudiante nueva.",
+        "ja": "彼女は新しい生徒だ。"
+      },
+      {
+        "es": "¡Feliz año nuevo!",
+        "ja": "あけましておめでとう！"
+      }
+    ]
+  },
+  {
+    "word": "viejo",
+    "lang": "es",
+    "level": "A1",
+    "pos": "adjective",
+    "meaning": "古い",
+    "pron": "ビエホ",
+    "examples": [
+      {
+        "es": "Este es un edificio viejo.",
+        "ja": "これは古い建物だ。"
+      },
+      {
+        "es": "Mi abuelo es muy viejo.",
+        "ja": "私の祖父はとても年をとっている。"
+      },
+      {
+        "es": "Me gustan las películas viejas.",
+        "ja": "古い映画が好きだ。"
+      }
+    ]
+  },
+  {
+    "word": "comer",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "食べる",
+    "pron": "コメール",
+    "examples": [
+      {
+        "es": "Vamos a comer juntos.",
+        "ja": "一緒に食べよう。"
+      },
+      {
+        "es": "Normalmente desayuno a las siete.",
+        "ja": "いつも7時に朝食を食べる。"
+      },
+      {
+        "es": "Ella no come carne.",
+        "ja": "彼女は肉を食べない。"
+      }
+    ]
+  },
+  {
+    "word": "beber",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "飲む",
+    "pron": "ベベル",
+    "examples": [
+      {
+        "es": "¿Quieres algo de beber?",
+        "ja": "何か飲みますか？"
+      },
+      {
+        "es": "Bebo café cada mañana.",
+        "ja": "毎朝コーヒーを飲みます。"
+      },
+      {
+        "es": "No bebas demasiado.",
+        "ja": "飲みすぎないでください。"
+      }
+    ]
+  },
+  {
+    "word": "ir",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "行く",
+    "pron": "イル",
+    "examples": [
+      {
+        "es": "Voy a la escuela en autobús.",
+        "ja": "バスで学校に行きます。"
+      },
+      {
+        "es": "¿Adónde quieres ir?",
+        "ja": "どこに行きたいですか？"
+      },
+      {
+        "es": "Vámonos a casa.",
+        "ja": "家に帰ろう。"
+      }
+    ]
+  },
+  {
+    "word": "venir",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "来る",
+    "pron": "ベニール",
+    "examples": [
+      {
+        "es": "Ven aquí, por favor.",
+        "ja": "ここに来てください。"
+      },
+      {
+        "es": "Ella vino tarde a la fiesta.",
+        "ja": "彼女はパーティーに遅れて来た。"
+      },
+      {
+        "es": "Por fin llegó la primavera.",
+        "ja": "ついに春が来た。"
+      }
+    ]
+  },
+  {
+    "word": "hacer",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "作る、する",
+    "pron": "アセル",
+    "examples": [
+      {
+        "es": "Voy a hacer la cena.",
+        "ja": "夕食を作ります。"
+      },
+      {
+        "es": "Ella hizo un pastel hermoso.",
+        "ja": "彼女は美しいケーキを作った。"
+      },
+      {
+        "es": "¿Puedes hacer una copia?",
+        "ja": "コピーを作ってくれますか？"
+      }
+    ]
+  },
+  {
+    "word": "tomar",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "取る、飲む",
+    "pron": "トマール",
+    "examples": [
+      {
+        "es": "Tómate tu tiempo.",
+        "ja": "ゆっくりどうぞ。"
+      },
+      {
+        "es": "Tomo el tren para ir al trabajo.",
+        "ja": "電車で通勤しています。"
+      },
+      {
+        "es": "Ella tomó una foto.",
+        "ja": "彼女は写真を撮った。"
+      }
+    ]
+  },
+  {
+    "word": "ver",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "見る",
+    "pron": "ベール",
+    "examples": [
+      {
+        "es": "Puedo ver las montañas desde aquí.",
+        "ja": "ここから山が見える。"
+      },
+      {
+        "es": "¡Hasta luego!",
+        "ja": "またね！"
+      },
+      {
+        "es": "Déjame ver el menú.",
+        "ja": "メニューを見せてください。"
+      }
+    ]
+  },
+  {
+    "word": "comprar",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "買う",
+    "pron": "コンプラール",
+    "examples": [
+      {
+        "es": "Quiero comprar un coche nuevo.",
+        "ja": "新しい車を買いたい。"
+      },
+      {
+        "es": "Ella compra alimentos cada semana.",
+        "ja": "彼女は毎週食料品を買う。"
+      },
+      {
+        "es": "¿Dónde puedo comprar entradas?",
+        "ja": "どこでチケットが買えますか？"
+      }
+    ]
+  },
+  {
+    "word": "leer",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "読む",
+    "pron": "レエール",
+    "examples": [
+      {
+        "es": "Leo libros cada noche.",
+        "ja": "毎晩本を読みます。"
+      },
+      {
+        "es": "Ella está leyendo un periódico.",
+        "ja": "彼女は新聞を読んでいる。"
+      },
+      {
+        "es": "¿Puedes leer esto por mí?",
+        "ja": "これを読んでくれますか？"
+      }
+    ]
+  },
+  {
+    "word": "escribir",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "書く",
+    "pron": "エスクリビール",
+    "examples": [
+      {
+        "es": "Por favor, escribe tu nombre aquí.",
+        "ja": "ここに名前を書いてください。"
+      },
+      {
+        "es": "Ella escribe en su diario cada día.",
+        "ja": "毎日日記を書く。"
+      },
+      {
+        "es": "Escribí una carta a mi amigo.",
+        "ja": "友達に手紙を書いた。"
+      }
+    ]
+  },
+  {
+    "word": "hablar",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "話す",
+    "pron": "アブラール",
+    "examples": [
+      {
+        "es": "¿Hablas español?",
+        "ja": "スペイン語を話しますか？"
+      },
+      {
+        "es": "Ella habla tres idiomas.",
+        "ja": "彼女は3つの言語を話す。"
+      },
+      {
+        "es": "¿Puedes hablar más despacio?",
+        "ja": "もっとゆっくり話してくれますか？"
+      }
+    ]
+  },
+  {
+    "word": "gustar",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "好きだ",
+    "pron": "グスタール",
+    "examples": [
+      {
+        "es": "Me gusta la comida mexicana.",
+        "ja": "メキシコ料理が好きだ。"
+      },
+      {
+        "es": "Le gusta escuchar música.",
+        "ja": "音楽を聴くのが好きだ。"
+      },
+      {
+        "es": "¿Te gustaría acompañarnos?",
+        "ja": "一緒に行きませんか？"
+      }
+    ]
+  },
+  {
+    "word": "querer",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "欲しい、愛する",
+    "pron": "ケレール",
+    "examples": [
+      {
+        "es": "Quiero ir a casa.",
+        "ja": "家に帰りたい。"
+      },
+      {
+        "es": "Ella quiere un teléfono nuevo.",
+        "ja": "彼女は新しい携帯が欲しい。"
+      },
+      {
+        "es": "¿Qué quieres comer?",
+        "ja": "何を食べたいですか？"
+      }
+    ]
+  },
+  {
+    "word": "saber",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "知っている",
+    "pron": "サーベール",
+    "examples": [
+      {
+        "es": "Sé la respuesta.",
+        "ja": "答えを知っています。"
+      },
+      {
+        "es": "¿Sabes dónde está ella?",
+        "ja": "彼女がどこにいるか知っていますか？"
+      },
+      {
+        "es": "No sabía eso.",
+        "ja": "それは知りませんでした。"
+      }
+    ]
+  },
+  {
+    "word": "pensar",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "思う",
+    "pron": "ペンサール",
+    "examples": [
+      {
+        "es": "Pienso que va a llover.",
+        "ja": "雨が降ると思います。"
+      },
+      {
+        "es": "¿Qué piensas sobre esto?",
+        "ja": "これについてどう思いますか？"
+      },
+      {
+        "es": "Déjame pensarlo.",
+        "ja": "考えさせてください。"
+      }
+    ]
+  },
+  {
+    "word": "dormir",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "眠る",
+    "pron": "ドルミール",
+    "examples": [
+      {
+        "es": "Normalmente duermo a las once.",
+        "ja": "いつも11時に寝る。"
+      },
+      {
+        "es": "Ella necesita más sueño.",
+        "ja": "彼女はもっと睡眠が必要だ。"
+      },
+      {
+        "es": "El bebé está durmiendo.",
+        "ja": "赤ん坊が寝ている。"
+      }
+    ]
+  },
+  {
+    "word": "caminar",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "歩く",
+    "pron": "カミナール",
+    "examples": [
+      {
+        "es": "Caminamos a la escuela cada día.",
+        "ja": "毎日学校まで歩く。"
+      },
+      {
+        "es": "Vamos a dar un paseo.",
+        "ja": "散歩に行こう。"
+      },
+      {
+        "es": "Ella pasea a su perro en el parque.",
+        "ja": "彼女は公園で犬を散歩させる。"
+      }
+    ]
+  },
+  {
+    "word": "abrir",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "開ける",
+    "pron": "アブリール",
+    "examples": [
+      {
+        "es": "Por favor, abre la ventana.",
+        "ja": "窓を開けてください。"
+      },
+      {
+        "es": "La tienda abre a las nueve.",
+        "ja": "店は9時に開く。"
+      },
+      {
+        "es": "Ella abrió su bolsa.",
+        "ja": "彼女はバッグを開けた。"
+      }
+    ]
+  },
+  {
+    "word": "cerrar",
+    "lang": "es",
+    "level": "A1",
+    "pos": "verb",
+    "meaning": "閉める",
+    "pron": "セラール",
+    "examples": [
+      {
+        "es": "Por favor, cierra la puerta.",
+        "ja": "ドアを閉めてください。"
+      },
+      {
+        "es": "La tienda cierra a las seis.",
+        "ja": "店は6時に閉まる。"
+      },
+      {
+        "es": "Ella se sentó cerca de mí.",
+        "ja": "彼女は私の近くに座った。"
+      }
+    ]
+  },
+  {
+    "word": "hotel",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "ホテル",
+    "pron": "オテル",
+    "examples": [
+      {
+        "es": "Nos alojamos en un buen hotel.",
+        "ja": "良いホテルに泊まった。"
+      },
+      {
+        "es": "El hotel tiene piscina.",
+        "ja": "ホテルにはプールがある。"
+      },
+      {
+        "es": "Reservé un hotel por dos noches.",
+        "ja": "2泊分のホテルを予約した。"
+      }
+    ]
+  },
+  {
+    "word": "restaurante",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "レストラン",
+    "pron": "レスタウランテ",
+    "examples": [
+      {
+        "es": "Vamos a comer en un restaurante.",
+        "ja": "レストランで食べよう。"
+      },
+      {
+        "es": "Este restaurante es muy popular.",
+        "ja": "このレストランはとても人気がある。"
+      },
+      {
+        "es": "Ella trabaja en un restaurante.",
+        "ja": "彼女はレストランで働いている。"
+      }
+    ]
+  },
+  {
+    "word": "aeropuerto",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "空港",
+    "pron": "アエロプエルト",
+    "examples": [
+      {
+        "es": "Necesitamos ir al aeropuerto.",
+        "ja": "空港に行く必要がある。"
+      },
+      {
+        "es": "El aeropuerto está lejos de aquí.",
+        "ja": "空港はここから遠い。"
+      },
+      {
+        "es": "Mi vuelo llega a las tres.",
+        "ja": "私の飛行機は3時に到着する。"
+      }
+    ]
+  },
+  {
+    "word": "boleto",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "切符、チケット",
+    "pron": "ボレート",
+    "examples": [
+      {
+        "es": "Compré dos boletos para el concierto.",
+        "ja": "コンサートのチケットを2枚買った。"
+      },
+      {
+        "es": "Muestra tu boleto, por favor.",
+        "ja": "チケットを見せてください。"
+      },
+      {
+        "es": "El boleto de tren cuesta cinco dólares.",
+        "ja": "電車の切符は5ドルだ。"
+      }
+    ]
+  },
+  {
+    "word": "clima",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "天気",
+    "pron": "クリマ",
+    "examples": [
+      {
+        "es": "El clima está bueno hoy.",
+        "ja": "今日は天気がいい。"
+      },
+      {
+        "es": "¿Cómo está el clima mañana?",
+        "ja": "明日の天気はどうですか？"
+      },
+      {
+        "es": "El clima caliente me cansa.",
+        "ja": "暑い天気で疲れる。"
+      }
+    ]
+  },
+  {
+    "word": "doctor",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "医者",
+    "pron": "ドクトール",
+    "examples": [
+      {
+        "es": "Necesito ver a un doctor.",
+        "ja": "医者に診てもらう必要がある。"
+      },
+      {
+        "es": "El doctor dijo que debía descansar.",
+        "ja": "医者は休むように言った。"
+      },
+      {
+        "es": "Ella quiere ser doctora.",
+        "ja": "彼女は医者になりたい。"
+      }
+    ]
+  },
+  {
+    "word": "mañana",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "朝、明日",
+    "pron": "マニャーナ",
+    "examples": [
+      {
+        "es": "Me despierto temprano por la mañana.",
+        "ja": "朝早く起きる。"
+      },
+      {
+        "es": "Buenos días a todos.",
+        "ja": "みなさん、おはようございます。"
+      },
+      {
+        "es": "Ella hace ejercicio cada mañana.",
+        "ja": "彼女は毎朝運動する。"
+      }
+    ]
+  },
+  {
+    "word": "noche",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "夜",
+    "pron": "ノチェ",
+    "examples": [
+      {
+        "es": "Voy a dormir por la noche.",
+        "ja": "夜は寝る時間だ。"
+      },
+      {
+        "es": "El cielo nocturno era hermoso.",
+        "ja": "夜空は美しかった。"
+      },
+      {
+        "es": "Ella trabaja de noche.",
+        "ja": "彼女は夜働く。"
+      }
+    ]
+  },
+  {
+    "word": "hoy",
+    "lang": "es",
+    "level": "A1",
+    "pos": "adverb",
+    "meaning": "今日",
+    "pron": "オイ",
+    "examples": [
+      {
+        "es": "Hoy es lunes.",
+        "ja": "今日は月曜日です。"
+      },
+      {
+        "es": "Estoy ocupado hoy.",
+        "ja": "今日は忙しい。"
+      },
+      {
+        "es": "¿Qué haces hoy?",
+        "ja": "今日は何をしますか？"
+      }
+    ]
+  },
+  {
+    "word": "siempre",
+    "lang": "es",
+    "level": "A1",
+    "pos": "adverb",
+    "meaning": "いつも",
+    "pron": "シエンプレ",
+    "examples": [
+      {
+        "es": "Ella siempre llega a tiempo.",
+        "ja": "彼女はいつも時間通りに到着する。"
+      },
+      {
+        "es": "Siempre bebo café por la mañana.",
+        "ja": "いつも朝コーヒーを飲む。"
+      },
+      {
+        "es": "Él siempre llega tarde.",
+        "ja": "彼はいつも遅刻する。"
+      }
+    ]
+  },
+  {
+    "word": "nunca",
+    "lang": "es",
+    "level": "A1",
+    "pos": "adverb",
+    "meaning": "決して～ない",
+    "pron": "ヌンカ",
+    "examples": [
+      {
+        "es": "Nunca he estado en París.",
+        "ja": "パリに行ったことがない。"
+      },
+      {
+        "es": "Ella nunca desayuna.",
+        "ja": "彼女は決して朝食を食べない。"
+      },
+      {
+        "es": "Nunca te rindas.",
+        "ja": "決して諦めるな。"
+      }
+    ]
+  },
+  {
+    "word": "profesor",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "先生",
+    "pron": "プロフェソール",
+    "examples": [
+      {
+        "es": "Mi profesor es muy amable.",
+        "ja": "私の先生はとても優しい。"
+      },
+      {
+        "es": "Ella se convirtió en profesora el año pasado.",
+        "ja": "彼女は去年先生になった。"
+      },
+      {
+        "es": "El profesor nos hizo una pregunta.",
+        "ja": "先生は私たちに質問した。"
+      }
+    ]
+  },
+  {
+    "word": "estudiante",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "学生",
+    "pron": "エストゥディアンテ",
+    "examples": [
+      {
+        "es": "Ella es una buena estudiante.",
+        "ja": "彼女は良い学生だ。"
+      },
+      {
+        "es": "Hay treinta estudiantes en la clase.",
+        "ja": "クラスには30人の学生がいる。"
+      },
+      {
+        "es": "El estudiante estudia mucho cada día.",
+        "ja": "その学生は毎日一生懸命勉強する。"
+      }
+    ]
+  },
+  {
+    "word": "libro",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "本",
+    "pron": "リブロ",
+    "examples": [
+      {
+        "es": "Estoy leyendo un buen libro.",
+        "ja": "良い本を読んでいる。"
+      },
+      {
+        "es": "Ella tiene muchos libros.",
+        "ja": "彼女はたくさんの本を持っている。"
+      },
+      {
+        "es": "Quiero reservar una habitación.",
+        "ja": "部屋を予約したい。"
+      }
+    ]
+  },
+  {
+    "word": "teléfono",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "電話",
+    "pron": "テレフォノ",
+    "examples": [
+      {
+        "es": "¿Puedo usar tu teléfono?",
+        "ja": "電話を使ってもいいですか？"
+      },
+      {
+        "es": "Ella está hablando por teléfono.",
+        "ja": "彼女は電話で話している。"
+      },
+      {
+        "es": "La batería de mi teléfono está baja.",
+        "ja": "携帯の充電が残り少ない。"
+      }
+    ]
+  },
+  {
+    "word": "música",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "音楽",
+    "pron": "ムシカ",
+    "examples": [
+      {
+        "es": "Me encanta escuchar música.",
+        "ja": "音楽を聴くのが大好きだ。"
+      },
+      {
+        "es": "Ella toca música cada tarde.",
+        "ja": "彼女は毎夕音楽を演奏する。"
+      },
+      {
+        "es": "¿Qué tipo de música te gusta?",
+        "ja": "どんな音楽が好きですか？"
+      }
+    ]
+  },
+  {
+    "word": "película",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "映画",
+    "pron": "ペリクラ",
+    "examples": [
+      {
+        "es": "Vamos a ver una película esta noche.",
+        "ja": "今夜映画を見よう。"
+      },
+      {
+        "es": "Esa película fue muy interesante.",
+        "ja": "その映画はとても面白かった。"
+      },
+      {
+        "es": "Ella va al cine cada fin de semana.",
+        "ja": "彼女は毎週末映画を見に行く。"
+      }
+    ]
+  },
+  {
+    "word": "lluvia",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "雨",
+    "pron": "リュビア",
+    "examples": [
+      {
+        "es": "Está lloviendo afuera.",
+        "ja": "外は雨が降っている。"
+      },
+      {
+        "es": "La lluvia paró al mediodía.",
+        "ja": "雨は昼に止んだ。"
+      },
+      {
+        "es": "Lleva paraguas porque podría llover.",
+        "ja": "雨が降るかもしれないから傘を持っていって。"
+      }
+    ]
+  },
+  {
+    "word": "desayuno",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "朝食",
+    "pron": "デサユノ",
+    "examples": [
+      {
+        "es": "¿Qué desayunaste hoy?",
+        "ja": "朝食は何を食べましたか？"
+      },
+      {
+        "es": "Desayuno a las siete.",
+        "ja": "7時に朝食を食べる。"
+      },
+      {
+        "es": "Ella hizo panqueques para el desayuno.",
+        "ja": "彼女は朝食にパンケーキを作った。"
+      }
+    ]
+  },
+  {
+    "word": "almuerzo",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "昼食",
+    "pron": "アルエルソ",
+    "examples": [
+      {
+        "es": "Vamos a almorzar juntos.",
+        "ja": "一緒に昼食を食べよう。"
+      },
+      {
+        "es": "Normalmente almuerzo a las doce.",
+        "ja": "いつも12時に昼食を食べる。"
+      },
+      {
+        "es": "Ella trajo el almuerzo de casa.",
+        "ja": "彼女はお昼を持参した。"
+      }
+    ]
+  },
+  {
+    "word": "cena",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "夕食",
+    "pron": "セナ",
+    "examples": [
+      {
+        "es": "¿Qué hay para cenar esta noche?",
+        "ja": "今夜の夕食は何ですか？"
+      },
+      {
+        "es": "Tuvimos una cena deliciosa.",
+        "ja": "おいしい夕食を食べた。"
+      },
+      {
+        "es": "Ella está cocinando la cena ahora.",
+        "ja": "彼女は今夕食を作っている。"
+      }
+    ]
+  },
+  {
+    "word": "café",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "コーヒー",
+    "pron": "カフェ",
+    "examples": [
+      {
+        "es": "Bebo café cada mañana.",
+        "ja": "毎朝コーヒーを飲む。"
+      },
+      {
+        "es": "¿Quieres un poco de café?",
+        "ja": "コーヒーはいかがですか？"
+      },
+      {
+        "es": "Este café está muy caliente.",
+        "ja": "このコーヒーは熱すぎる。"
+      }
+    ]
+  },
+  {
+    "word": "pan",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "パン",
+    "pron": "パン",
+    "examples": [
+      {
+        "es": "Comí pan para el desayuno.",
+        "ja": "朝食にパンを食べた。"
+      },
+      {
+        "es": "Ella compró pan fresco en la panadería.",
+        "ja": "彼女はパン屋で焼きたてのパンを買った。"
+      },
+      {
+        "es": "¿Puedes pasarme el pan?",
+        "ja": "パンを渡してください。"
+      }
+    ]
+  },
+  {
+    "word": "arroz",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "米",
+    "pron": "アロス",
+    "examples": [
+      {
+        "es": "Como arroz todos los días.",
+        "ja": "毎日ご飯を食べる。"
+      },
+      {
+        "es": "Ella cocinó arroz para la cena.",
+        "ja": "彼女は夕食にご飯を炊いた。"
+      },
+      {
+        "es": "¿Quieres más arroz?",
+        "ja": "ご飯のおかわりはいりますか？"
+      }
+    ]
+  },
+  {
+    "word": "fruta",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "果物",
+    "pron": "フルータ",
+    "examples": [
+      {
+        "es": "Me gusta la fruta tropical.",
+        "ja": "熱帯の果物が好きだ。"
+      },
+      {
+        "es": "Ella come fruta cada mañana.",
+        "ja": "彼女は毎朝果物を食べる。"
+      },
+      {
+        "es": "La fruta está muy fresca.",
+        "ja": "その果物はとても新鮮だ。"
+      }
+    ]
+  },
+  {
+    "word": "carne",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "肉",
+    "pron": "カルネ",
+    "examples": [
+      {
+        "es": "No como carne roja.",
+        "ja": "赤身の肉は食べない。"
+      },
+      {
+        "es": "La carne está muy tierna.",
+        "ja": "肉がとても柔らかい。"
+      },
+      {
+        "es": "Compramos carne en el mercado.",
+        "ja": "市場で肉を買った。"
+      }
+    ]
+  },
+  {
+    "word": "pescado",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "魚",
+    "pron": "ペスカド",
+    "examples": [
+      {
+        "es": "El pescado está fresco.",
+        "ja": "魚は新鮮だ。"
+      },
+      {
+        "es": "Me gusta comer pescado.",
+        "ja": "魚を食べるのが好きだ。"
+      },
+      {
+        "es": "Ella preparó pescado al horno.",
+        "ja": "彼女は焼き魚を作った。"
+      }
+    ]
+  },
+  {
+    "word": "gato",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "猫",
+    "pron": "ガト",
+    "examples": [
+      {
+        "es": "Tengo un gato bonito.",
+        "ja": "可愛い猫を飼っている。"
+      },
+      {
+        "es": "El gato está durmiendo en el sofá.",
+        "ja": "猫がソファで寝ている。"
+      },
+      {
+        "es": "A ella le gustan más los gatos que los perros.",
+        "ja": "彼女は犬より猫が好きだ。"
+      }
+    ]
+  },
+  {
+    "word": "perro",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "犬",
+    "pron": "ペロ",
+    "examples": [
+      {
+        "es": "Mi perro es muy amigable.",
+        "ja": "私の犬はとてもフレンドリーだ。"
+      },
+      {
+        "es": "Él pasea a su perro cada mañana.",
+        "ja": "彼は毎朝犬を散歩させる。"
+      },
+      {
+        "es": "El perro ladró al desconocido.",
+        "ja": "犬は知らない人に吠えた。"
+      }
+    ]
+  },
+  {
+    "word": "madre",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "お母さん",
+    "pron": "マドレ",
+    "examples": [
+      {
+        "es": "Mi madre cocina comidas deliciosas.",
+        "ja": "私のお母さんはおいしいご飯を作る。"
+      },
+      {
+        "es": "Ella se convirtió en madre el año pasado.",
+        "ja": "彼女は昨年お母さんになった。"
+      },
+      {
+        "es": "Llamé a mi madre por teléfono.",
+        "ja": "母に電話をかけた。"
+      }
+    ]
+  },
+  {
+    "word": "padre",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "お父さん",
+    "pron": "パドレ",
+    "examples": [
+      {
+        "es": "Mi padre trabaja en una oficina.",
+        "ja": "私のお父さんはオフィスで働いている。"
+      },
+      {
+        "es": "Ella está muy unida a su padre.",
+        "ja": "彼女は父ととても仲が良い。"
+      },
+      {
+        "es": "Su padre es médico.",
+        "ja": "彼の父は医者だ。"
+      }
+    ]
+  },
+  {
+    "word": "niño",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "子供",
+    "pron": "ニーニョ",
+    "examples": [
+      {
+        "es": "El niño está jugando en el jardín.",
+        "ja": "子供が庭で遊んでいる。"
+      },
+      {
+        "es": "Todo niño merece educación.",
+        "ja": "すべての子供に教育が必要だ。"
+      },
+      {
+        "es": "Le encanta trabajar con niños.",
+        "ja": "彼女は子供と働くのが好きだ。"
+      }
+    ]
+  },
+  {
+    "word": " playa",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "海辺",
+    "pron": "プラヤ",
+    "examples": [
+      {
+        "es": "Fuimos a la playa ayer.",
+        "ja": "昨日海辺に行った。"
+      },
+      {
+        "es": "La playa está muy concurrida.",
+        "ja": "海辺はとても混んでいる。"
+      },
+      {
+        "es": "Nos encanta la playa.",
+        "ja": "私たちは海辺が大好きだ。"
+      }
+    ]
+  },
+  {
+    "word": "ciudad",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "都市",
+    "pron": "シウダード",
+    "examples": [
+      {
+        "es": "Madrid es una ciudad grande.",
+        "ja": "マドリードは大きな都市だ。"
+      },
+      {
+        "es": "Ella vive en una ciudad pequeña.",
+        "ja": "彼女は小さな都市に住んでいる。"
+      },
+      {
+        "es": "Quiero conocer la ciudad.",
+        "ja": "その都市を知りたい。"
+      }
+    ]
+  },
+  {
+    "word": "calle",
+    "lang": "es",
+    "level": "A1",
+    "pos": "noun",
+    "meaning": "通り、道",
+    "pron": "カージェ",
+    "examples": [
+      {
+        "es": "La tienda está en la calle principal.",
+        "ja": "店はメインストリートにある。"
+      },
+      {
+        "es": "Cruzamos la calle con cuidado.",
+        "ja": "注意して通りを渡った。"
+      },
+      {
+        "es": "Ella vive en esta calle.",
+        "ja": "彼女はこの通りに住んでいる。"
+      }
+    ]
+  },
+  {
+    "word": "cita",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "予約、約束",
+    "pron": "シタ",
+    "examples": [
+      {
+        "es": "Tengo una cita a las tres.",
+        "ja": "3時に予約がある。"
+      },
+      {
+        "es": "Ella hizo una cita con el doctor.",
+        "ja": "彼女は医者の予約をした。"
+      },
+      {
+        "es": "Olvidé mi cita.",
+        "ja": "予約を忘れていた。"
+      }
+    ]
+  },
+  {
+    "word": "vecino",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "隣人",
+    "pron": "ベシノ",
+    "examples": [
+      {
+        "es": "Nuestro vecino es muy amable.",
+        "ja": "私たちの隣人はとても親切だ。"
+      },
+      {
+        "es": "Habló con el vecino sobre el ruido.",
+        "ja": "彼女は隣人に騒音について話した。"
+      },
+      {
+        "es": "Invitamos a nuestros vecinos a la fiesta.",
+        "ja": "隣人をパーティーに招待した。"
+      }
+    ]
+  },
+  {
+    "word": "invitación",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "招待",
+    "pron": "インビタシオン",
+    "examples": [
+      {
+        "es": "Recibí una invitación a la boda.",
+        "ja": "結婚式の招待状を受け取った。"
+      },
+      {
+        "es": "Me envió una invitación por correo.",
+        "ja": "彼女はメールで招待状を送ってくれた。"
+      },
+      {
+        "es": "Gracias por la invitación.",
+        "ja": "招待ありがとうございます。"
+      }
+    ]
+  },
+  {
+    "word": "experiencia",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "経験",
+    "pron": "エクスペリエンシア",
+    "examples": [
+      {
+        "es": "Fue una gran experiencia.",
+        "ja": "それは素晴らしい経験だった。"
+      },
+      {
+        "es": "Ella tiene mucha experiencia en enseñanza.",
+        "ja": "彼女は教育の経験が豊富だ。"
+      },
+      {
+        "es": "Quiero experimentar diferentes culturas.",
+        "ja": "色々な文化を体験したい。"
+      }
+    ]
+  },
+  {
+    "word": "consejo",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "アドバイス、助言",
+    "pron": "コンセホ",
+    "examples": [
+      {
+        "es": "¿Puedes darme un consejo?",
+        "ja": "アドバイスをくれますか？"
+      },
+      {
+        "es": "Me dio un buen consejo.",
+        "ja": "彼女は良いアドバイスをくれた。"
+      },
+      {
+        "es": "Seguí el consejo de mi profesor.",
+        "ja": "先生のアドバイスに従った。"
+      }
+    ]
+  },
+  {
+    "word": "decisión",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "決定",
+    "pron": "デシシオン",
+    "examples": [
+      {
+        "es": "Esa fue una decisión difícil.",
+        "ja": "それは難しい決定だった。"
+      },
+      {
+        "es": "Ella tomó la decisión correcta.",
+        "ja": "彼女は正しい決定をした。"
+      },
+      {
+        "es": "Necesitamos tomar una decisión pronto.",
+        "ja": "すぐに決定する必要がある。"
+      }
+    ]
+  },
+  {
+    "word": "problema",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "問題",
+    "pron": "プロブレマ",
+    "examples": [
+      {
+        "es": "Tenemos un gran problema.",
+        "ja": "大きな問題がある。"
+      },
+      {
+        "es": "¿Puedes ayudarme a resolver este problema?",
+        "ja": "この問題を解決するのを手伝ってくれますか？"
+      },
+      {
+        "es": "El problema es más complejo de lo que pensaba.",
+        "ja": "問題は思ったより複雑だ。"
+      }
+    ]
+  },
+  {
+    "word": "oportunidad",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "機会",
+    "pron": "オポルトゥニダード",
+    "examples": [
+      {
+        "es": "Esta es una gran oportunidad.",
+        "ja": "これは素晴らしい機会だ。"
+      },
+      {
+        "es": "Ella no perdió la oportunidad.",
+        "ja": "彼女はその機会を逃さなかった。"
+      },
+      {
+        "es": "Espero tener la oportunidad de trabajar en el extranjero.",
+        "ja": "海外で働く機会が欲しい。"
+      }
+    ]
+  },
+  {
+    "word": "relación",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "関係",
+    "pron": "レラシオン",
+    "examples": [
+      {
+        "es": "Su relación es muy fuerte.",
+        "ja": "彼らの関係はとても強い。"
+      },
+      {
+        "es": "Tenemos una buena relación de trabajo.",
+        "ja": "良い仕事関係がある。"
+      },
+      {
+        "es": "Ella valora su relación con su familia.",
+        "ja": "彼女は家族との関係を大切にしている。"
+      }
+    ]
+  },
+  {
+    "word": "ambiente",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "環境",
+    "pron": "アンビエンテ",
+    "examples": [
+      {
+        "es": "Debemos proteger el ambiente.",
+        "ja": "環境を守らなければならない。"
+      },
+      {
+        "es": "El ambiente de trabajo es muy importante.",
+        "ja": "労働環境はとても重要だ。"
+      },
+      {
+        "es": "Le importa el medio ambiente.",
+        "ja": "彼女は環境問題に関心がある。"
+      }
+    ]
+  },
+  {
+    "word": "información",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "情報",
+    "pron": "インフォルマシオン",
+    "examples": [
+      {
+        "es": "Necesito más información.",
+        "ja": "もっと情報が必要だ。"
+      },
+      {
+        "es": "¿Puede darme información sobre el hotel?",
+        "ja": "ホテルについての情報をくれますか？"
+      },
+      {
+        "es": "La información está en el sitio web.",
+        "ja": "情報はウェブサイトにあります。"
+      }
+    ]
+  },
+  {
+    "word": "mejorar",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "改善する、上達する",
+    "pron": "メホラール",
+    "examples": [
+      {
+        "es": "Quiero mejorar mi español.",
+        "ja": "スペイン語を上達させたい。"
+      },
+      {
+        "es": "Está intentando mejorar sus habilidades.",
+        "ja": "彼女はスキルの向上に努めている。"
+      },
+      {
+        "es": "Necesitamos mejorar nuestro servicio.",
+        "ja": "サービスを改善する必要がある。"
+      }
+    ]
+  },
+  {
+    "word": "explicar",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "説明する",
+    "pron": "エクスプリカール",
+    "examples": [
+      {
+        "es": "¿Puede explicarme esto?",
+        "ja": "これを説明してくれますか？"
+      },
+      {
+        "es": "Ella explicó las reglas claramente.",
+        "ja": "彼女はルールを明確に説明した。"
+      },
+      {
+        "es": "Explique por qué llegó tarde.",
+        "ja": "なぜ遅刻したのか説明してください。"
+      }
+    ]
+  },
+  {
+    "word": "describir",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "描写する、説明する",
+    "pron": "デスクリビール",
+    "examples": [
+      {
+        "es": "¿Puede describir a la persona?",
+        "ja": "その人を描写できますか？"
+      },
+      {
+        "es": "Ella describió la vista desde la montaña.",
+        "ja": "彼女は山からの景色を描写した。"
+      },
+      {
+        "es": "Describió su experiencia en detalle.",
+        "ja": "彼は経験を詳しく説明した。"
+      }
+    ]
+  },
+  {
+    "word": "recordar",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "覚えている、思い出す",
+    "pron": "レコルダール",
+    "examples": [
+      {
+        "es": "Recuerdo su nombre.",
+        "ja": "名前を覚えている。"
+      },
+      {
+        "es": "¿Recuerdas la primera vez que nos vimos?",
+        "ja": "初めて会った時を覚えていますか？"
+      },
+      {
+        "es": "No pudo recordar la contraseña.",
+        "ja": "彼女はパスワードを思い出せなかった。"
+      }
+    ]
+  },
+  {
+    "word": "creer",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "信じる",
+    "pron": "クレエール",
+    "examples": [
+      {
+        "es": "Creo en ti.",
+        "ja": "あなたを信じています。"
+      },
+      {
+        "es": "Ella cree en el trabajo duro.",
+        "ja": "彼女は努力を信じている。"
+      },
+      {
+        "es": "¿Crees en los fantasmas?",
+        "ja": "幽霊を信じますか？"
+      }
+    ]
+  },
+  {
+    "word": "llegar",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "到着する",
+    "pron": "ジェガール",
+    "examples": [
+      {
+        "es": "El tren llega a las diez.",
+        "ja": "電車は10時に到着する。"
+      },
+      {
+        "es": "Ella llegó al aeropuerto temprano.",
+        "ja": "彼女は空港に早く到着した。"
+      },
+      {
+        "es": "Llegamos justo a tiempo.",
+        "ja": "間に合って到着した。"
+      }
+    ]
+  },
+  {
+    "word": "preparar",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "準備する",
+    "pron": "プレパラール",
+    "examples": [
+      {
+        "es": "Ella está preparando la cena.",
+        "ja": "彼女は夕食の準備をしている。"
+      },
+      {
+        "es": "Necesitamos preparar para el examen.",
+        "ja": "試験の準備が必要だ。"
+      },
+      {
+        "es": "Él preparó una presentación para la reunión.",
+        "ja": "彼は会議のためにプレゼンを準備した。"
+      }
+    ]
+  },
+  {
+    "word": "continuar",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "続ける、継続する",
+    "pron": "コンティヌアール",
+    "examples": [
+      {
+        "es": "Por favor, continúa tu trabajo.",
+        "ja": "作業を続けてください。"
+      },
+      {
+        "es": "La lluvia continuó todo el día.",
+        "ja": "雨は一日中降り続いた。"
+      },
+      {
+        "es": "Ella decidió continuar estudiando.",
+        "ja": "彼女は勉強を続けることにした。"
+      }
+    ]
+  },
+  {
+    "word": "desarrollar",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "発展させる、開発する",
+    "pron": "デサロジャール",
+    "examples": [
+      {
+        "es": "La empresa está desarrollando un nuevo producto.",
+        "ja": "会社は新製品を開発している。"
+      },
+      {
+        "es": "Desarrolló sus habilidades durante muchos años.",
+        "ja": "彼女は長年スキルを発展させた。"
+      },
+      {
+        "es": "La ciudad se está desarrollando rápidamente.",
+        "ja": "都市は急速に発展している。"
+      }
+    ]
+  },
+  {
+    "word": "gestionar",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "管理する",
+    "pron": "ヘスティオナール",
+    "examples": [
+      {
+        "es": "Ella gestiona el equipo bien.",
+        "ja": "彼女はチームをうまく管理している。"
+      },
+      {
+        "es": "Necesito gestionar mejor mi tiempo.",
+        "ja": "時間をうまく管理する必要がある。"
+      },
+      {
+        "es": "Él gestiona un pequeño restaurante.",
+        "ja": "彼は小さなレストランを経営している。"
+      }
+    ]
+  },
+  {
+    "word": "discutir",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "議論する",
+    "pron": "ディスクティール",
+    "examples": [
+      {
+        "es": "Discutimos el plan en detalle.",
+        "ja": "計画について詳しく議論した。"
+      },
+      {
+        "es": "Ella quiere discutir el tema.",
+        "ja": "彼女はその問題を議論したい。"
+      },
+      {
+        "es": "Discutieron sus ideas durante horas.",
+        "ja": "彼らは何時間もアイデアを議論した。"
+      }
+    ]
+  },
+  {
+    "word": "recibir",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "受け取る",
+    "pron": "レシビール",
+    "examples": [
+      {
+        "es": "Recibí una carta de ella.",
+        "ja": "彼女から手紙を受け取った。"
+      },
+      {
+        "es": "Ella recibió un premio por su trabajo.",
+        "ja": "彼女は仕事の成果で賞を受けた。"
+      },
+      {
+        "es": "Recibimos buenas noticias hoy.",
+        "ja": "今日良い知らせを受け取った。"
+      }
+    ]
+  },
+  {
+    "word": "elegir",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "選ぶ",
+    "pron": "エレヒール",
+    "examples": [
+      {
+        "es": "Puedes elegir cualquier color.",
+        "ja": "好きな色を選んでいいよ。"
+      },
+      {
+        "es": "Ella eligió el vestido rojo.",
+        "ja": "彼女は赤いドレスを選んだ。"
+      },
+      {
+        "es": "Es difícil elegir entre los dos.",
+        "ja": "2つの間で選ぶのは難しい。"
+      }
+    ]
+  },
+  {
+    "word": "descubrir",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "発見する",
+    "pron": "デスクブリール",
+    "examples": [
+      {
+        "es": "Científicos descubrieron un nuevo planeta.",
+        "ja": "科学者たちは新しい惑星を発見した。"
+      },
+      {
+        "es": "Descubrió su pasión por la pintura.",
+        "ja": "彼女は絵画への情熱を発見した。"
+      },
+      {
+        "es": "Descubrí un buen restaurante cerca de casa.",
+        "ja": "家の近くに良いレストランを発見した。"
+      }
+    ]
+  },
+  {
+    "word": "disfrutar",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "楽しむ",
+    "pron": "ディスフルタール",
+    "examples": [
+      {
+        "es": "Disfruto leer libros.",
+        "ja": "本を読むのを楽しむ。"
+      },
+      {
+        "es": "Ella realmente disfrutó la película.",
+        "ja": "彼女はその映画をとても楽しんだ。"
+      },
+      {
+        "es": "Disfrutamos nuestro viaje a Sevilla.",
+        "ja": "セビリアへの旅行を楽しんだ。"
+      }
+    ]
+  },
+  {
+    "word": "viajar",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "旅行する",
+    "pron": "ビアハール",
+    "examples": [
+      {
+        "es": "Me encanta viajar a nuevos lugares.",
+        "ja": "新しい場所へ旅行するのが好きだ。"
+      },
+      {
+        "es": "Ella viaja por trabajo cada mes.",
+        "ja": "彼女は毎月出張で旅行する。"
+      },
+      {
+        "es": "Planeamos viajar a Europa el próximo año.",
+        "ja": "来年ヨーロッパへ旅行する予定だ。"
+      }
+    ]
+  },
+  {
+    "word": "presentar",
+    "lang": "es",
+    "level": "A2",
+    "pos": "verb",
+    "meaning": "紹介する、提出する",
+    "pron": "プレセンタール",
+    "examples": [
+      {
+        "es": "Permítame presentarme.",
+        "ja": "自己紹介させてください。"
+      },
+      {
+        "es": "Ella me presentó a su amigo.",
+        "ja": "彼女は私を友達に紹介した。"
+      },
+      {
+        "es": "Presentó un nuevo tema en la reunión.",
+        "ja": "彼は会議で新しいトピックを紹介した。"
+      }
+    ]
+  },
+  {
+    "word": "cómodo",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "快適な",
+    "pron": "コモド",
+    "examples": [
+      {
+        "es": "Esta silla es muy cómoda.",
+        "ja": "この椅子はとても快適だ。"
+      },
+      {
+        "es": "Me siento cómodo en este hotel.",
+        "ja": "このホテルは快適だ。"
+      },
+      {
+        "es": "Ella se siente cómoda hablando en público.",
+        "ja": "彼女は人前で話すのに慣れている。"
+      }
+    ]
+  },
+  {
+    "word": "difícil",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "難しい",
+    "pron": "ディフィシル",
+    "examples": [
+      {
+        "es": "El examen fue muy difícil.",
+        "ja": "試験はとても難しかった。"
+      },
+      {
+        "es": "Es difícil aprender un nuevo idioma.",
+        "ja": "新しい言語を学ぶのは難しい。"
+      },
+      {
+        "es": "Ella está en una situación difícil.",
+        "ja": "彼女は困難な状況にある。"
+      }
+    ]
+  },
+  {
+    "word": "diferente",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "違う、異なる",
+    "pron": "ディフェレンテ",
+    "examples": [
+      {
+        "es": "Tenemos opiniones diferentes.",
+        "ja": "意見が違う。"
+      },
+      {
+        "es": "Este es un enfoque diferente.",
+        "ja": "これは違うアプローチだ。"
+      },
+      {
+        "es": "La vida es muy diferente ahora.",
+        "ja": "今は生活がとても違う。"
+      }
+    ]
+  },
+  {
+    "word": "importante",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "重要な",
+    "pron": "インポルタンテ",
+    "examples": [
+      {
+        "es": "Esto es muy importante para mí.",
+        "ja": "これは私にとってとても重要だ。"
+      },
+      {
+        "es": "La educación es importante para los niños.",
+        "ja": "教育は子供にとって重要だ。"
+      },
+      {
+        "es": "Es importante ser puntual.",
+        "ja": "時間通りに行動することが重要だ。"
+      }
+    ]
+  },
+  {
+    "word": "interesante",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "面白い",
+    "pron": "インテレサンテ",
+    "examples": [
+      {
+        "es": "El libro es muy interesante.",
+        "ja": "その本はとても面白い。"
+      },
+      {
+        "es": "Nos contó una historia interesante.",
+        "ja": "面白い話をしてくれた。"
+      },
+      {
+        "es": "Es interesante aprender sobre otras culturas.",
+        "ja": "他の文化について学ぶのは面白い。"
+      }
+    ]
+  },
+  {
+    "word": "posible",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "可能な",
+    "pron": "ポシブレ",
+    "examples": [
+      {
+        "es": "¿Es posible cambiar la fecha?",
+        "ja": "日付を変更することは可能ですか？"
+      },
+      {
+        "es": "Haremos todo lo posible para ayudar.",
+        "ja": "できる限りのことを手伝います。"
+      },
+      {
+        "es": "No es posible ahora mismo.",
+        "ja": "今はそれは不可能だ。"
+      }
+    ]
+  },
+  {
+    "word": "peligroso",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "危険な",
+    "pron": "ペリグロソ",
+    "examples": [
+      {
+        "es": "Esa carretera es muy peligrosa.",
+        "ja": "あの道はとても危険だ。"
+      },
+      {
+        "es": "Es peligroso nadar aquí.",
+        "ja": "ここで泳ぐのは危険だ。"
+      },
+      {
+        "es": "Ella estaba en una situación peligrosa.",
+        "ja": "彼女は危険な状況にいた。"
+      }
+    ]
+  },
+  {
+    "word": "exitoso",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "成功した",
+    "pron": "エキトソ",
+    "examples": [
+      {
+        "es": "Ella es una empresaria exitosa.",
+        "ja": "彼女は成功したビジネスウーマンだ。"
+      },
+      {
+        "es": "El evento fue muy exitoso.",
+        "ja": "イベントはとても成功した。"
+      },
+      {
+        "es": "Tuvimos una reunión exitosa.",
+        "ja": "成功した会議だった。"
+      }
+    ]
+  },
+  {
+    "word": "popular",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "人気のある",
+    "pron": "ポプラール",
+    "examples": [
+      {
+        "es": "Este restaurante es muy popular.",
+        "ja": "このレストランはとても人気がある。"
+      },
+      {
+        "es": "Ella es popular entre sus compañeros.",
+        "ja": "彼女はクラスメートに人気がある。"
+      },
+      {
+        "es": "El café es una bebida popular en todo el mundo.",
+        "ja": "コーヒーは世界中で人気の飲み物だ。"
+      }
+    ]
+  },
+  {
+    "word": "saludable",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "健康な",
+    "pron": "サルダブレ",
+    "examples": [
+      {
+        "es": "Ella come una dieta saludable.",
+        "ja": "彼女は健康的な食事をする。"
+      },
+      {
+        "es": "El ejercicio es importante para una vida saludable.",
+        "ja": "運動は健康な生活に重要だ。"
+      },
+      {
+        "es": "Los niños se ven muy saludables.",
+        "ja": "子供たちはとても健康そうだ。"
+      }
+    ]
+  },
+  {
+    "word": "nervioso",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "緊張した",
+    "pron": "ネルビオソ",
+    "examples": [
+      {
+        "es": "Me siento nervioso antes de los exámenes.",
+        "ja": "試験の前は緊張する。"
+      },
+      {
+        "es": "Ella estaba nerviosa por la entrevista.",
+        "ja": "彼女は面接について緊張していた。"
+      },
+      {
+        "es": "No estés nervioso.",
+        "ja": "緊張しないで。"
+      }
+    ]
+  },
+  {
+    "word": "emocionado",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "ワクワクした",
+    "pron": "エモシオナド",
+    "examples": [
+      {
+        "es": "Estoy emocionado por el viaje.",
+        "ja": "旅行にワクワクしている。"
+      },
+      {
+        "es": "Los niños estaban muy emocionados.",
+        "ja": "子供たちはとてもワクワクしていた。"
+      },
+      {
+        "es": "Ella estaba emocionada de ver a sus viejos amigos.",
+        "ja": "彼女は古い友達に会えてワクワクした。"
+      }
+    ]
+  },
+  {
+    "word": "preocupado",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "心配した",
+    "pron": "プレオクパド",
+    "examples": [
+      {
+        "es": "Estoy preocupado por el examen.",
+        "ja": "試験が心配だ。"
+      },
+      {
+        "es": "Ella se veía preocupada.",
+        "ja": "彼女は心配そうだった。"
+      },
+      {
+        "es": "No estés preocupado.",
+        "ja": "心配しないで。"
+      }
+    ]
+  },
+  {
+    "word": "decepcionado",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "がっかりした",
+    "pron": "デセプシオナド",
+    "examples": [
+      {
+        "es": "Estaba decepcionado con el resultado.",
+        "ja": "結果にがっかりした。"
+      },
+      {
+        "es": "Ella se sintió decepcionada.",
+        "ja": "彼女はがっかりした。"
+      },
+      {
+        "es": "No estés decepcionado.",
+        "ja": "がっかりしないで。"
+      }
+    ]
+  },
+  {
+    "word": "sorprendido",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "驚いた",
+    "pron": "ソルプレンディド",
+    "examples": [
+      {
+        "es": "Estaba sorprendido por las noticias.",
+        "ja": "ニュースに驚いた。"
+      },
+      {
+        "es": "Ella estaba sorprendida de verlo.",
+        "ja": "彼に会って驚いた。"
+      },
+      {
+        "es": "Todos estaban sorprendidos por el resultado.",
+        "ja": "誰もが結果に驚いた。"
+      }
+    ]
+  },
+  {
+    "word": "enfadado",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "怒った",
+    "pron": "エンファダド",
+    "examples": [
+      {
+        "es": "Ella estaba enfadada conmigo.",
+        "ja": "彼女は私に怒っていた。"
+      },
+      {
+        "es": "No estés enfadado.",
+        "ja": "怒らないで。"
+      },
+      {
+        "es": "Él se enfada fácilmente.",
+        "ja": "彼はすぐ怒る。"
+      }
+    ]
+  },
+  {
+    "word": "cansado",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "疲れた",
+    "pron": "カンサド",
+    "examples": [
+      {
+        "es": "Estoy muy cansado hoy.",
+        "ja": "今日はとても疲れた。"
+      },
+      {
+        "es": "Ella se sentía cansada después del trabajo.",
+        "ja": "彼女は仕事後に疲れた。"
+      },
+      {
+        "es": "Él estaba demasiado cansado para estudiar.",
+        "ja": "彼は疲れすぎて勉強できなかった。"
+      }
+    ]
+  },
+  {
+    "word": "hambriento",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "空腹の",
+    "pron": "アンブリエント",
+    "examples": [
+      {
+        "es": "Tengo mucha hambre.",
+        "ja": "とてもお腹が空いた。"
+      },
+      {
+        "es": "Los niños tenían hambre después de jugar.",
+        "ja": "子供たちは遊んだ後お腹が空いた。"
+      },
+      {
+        "es": "¿Tienes hambre?",
+        "ja": "お腹が空きましたか？"
+      }
+    ]
+  },
+  {
+    "word": "caro",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "高価な",
+    "pron": "カロ",
+    "examples": [
+      {
+        "es": "Este restaurante es caro.",
+        "ja": "このレストランは高い。"
+      },
+      {
+        "es": "El bolso era demasiado caro.",
+        "ja": "そのバッグは高すぎた。"
+      },
+      {
+        "es": "Vivir en Madrid es caro.",
+        "ja": "マドリードでの生活は高い。"
+      }
+    ]
+  },
+  {
+    "word": "barato",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "安い",
+    "pron": "バラト",
+    "examples": [
+      {
+        "es": "Esto es muy barato.",
+        "ja": "これはとても安い。"
+      },
+      {
+        "es": "Ella compró un teléfono barato.",
+        "ja": "彼女は安い携帯を買った。"
+      },
+      {
+        "es": "La comida aquí es barata y buena.",
+        "ja": "ここの食べ物は安くておいしい。"
+      }
+    ]
+  },
+  {
+    "word": "hermoso",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "美しい",
+    "pron": "エルモソ",
+    "examples": [
+      {
+        "es": "El jardín es hermoso.",
+        "ja": "庭は美しい。"
+      },
+      {
+        "es": "Ella llevaba un vestido hermoso.",
+        "ja": "彼女は美しいドレスを着ていた。"
+      },
+      {
+        "es": "¡Qué hermoso atardecer!",
+        "ja": "なんて美しい夕焼けだろう！"
+      }
+    ]
+  },
+  {
+    "word": "maravilloso",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "素晴らしい",
+    "pron": "マラビジョソ",
+    "examples": [
+      {
+        "es": "Tuvimos un tiempo maravilloso.",
+        "ja": "素晴らしい時間を過ごした。"
+      },
+      {
+        "es": "El clima fue maravilloso.",
+        "ja": "天気は素晴らしかった。"
+      },
+      {
+        "es": "Ella es una persona maravillosa.",
+        "ja": "彼女は素晴らしい人だ。"
+      }
+    ]
+  },
+  {
+    "word": "terrible",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adjective",
+    "meaning": "ひどい",
+    "pron": "テリブレ",
+    "examples": [
+      {
+        "es": "La película fue terrible.",
+        "ja": "映画はひどかった。"
+      },
+      {
+        "es": "Ella tenía un dolor de cabeza terrible.",
+        "ja": "彼女はひどい頭痛だった。"
+      },
+      {
+        "es": "Esa es una idea terrible.",
+        "ja": "それはひどい考えだ。"
+      }
+    ]
+  },
+  {
+    "word": "especialmente",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adverb",
+    "meaning": "特に",
+    "pron": "エスペシアルメンテ",
+    "examples": [
+      {
+        "es": "Me gusta la comida mexicana, especialmente los tacos.",
+        "ja": "メキシコ料理が好きだ、特にタコス。"
+      },
+      {
+        "es": "Ella es especialmente buena en matemáticas.",
+        "ja": "彼女は特に数学が得意だ。"
+      },
+      {
+        "es": "Esto es especialmente importante.",
+        "ja": "これは特に重要だ。"
+      }
+    ]
+  },
+  {
+    "word": "probablemente",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adverb",
+    "meaning": "たぶん",
+    "pron": "プロバブレメンテ",
+    "examples": [
+      {
+        "es": "Probablemente lloverá mañana.",
+        "ja": "明日はたぶん雨が降るだろう。"
+      },
+      {
+        "es": "Ella probablemente está en casa.",
+        "ja": "彼女はたぶん家にいる。"
+      },
+      {
+        "es": "Probablemente olvidó eso.",
+        "ja": "彼はたぶん忘れたのだろう。"
+      }
+    ]
+  },
+  {
+    "word": "ya",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adverb",
+    "meaning": "すでに",
+    "pron": "ヤ",
+    "examples": [
+      {
+        "es": "Ya he terminado.",
+        "ja": "すでに終わりました。"
+      },
+      {
+        "es": "Ella ya se fue.",
+        "ja": "彼女はすでに出発した。"
+      },
+      {
+        "es": "¿Ya comiste?",
+        "ja": "もう食べましたか？"
+      }
+    ]
+  },
+  {
+    "word": "quizás",
+    "lang": "es",
+    "level": "A2",
+    "pos": "adverb",
+    "meaning": "たぶん",
+    "pron": "キサス",
+    "examples": [
+      {
+        "es": "Quizás deberíamos ir a casa.",
+        "ja": "たぶん帰るべきだ。"
+      },
+      {
+        "es": "Quizás ella sabe la respuesta.",
+        "ja": "たぶん彼女は答えを知っている。"
+      },
+      {
+        "es": "Quizás estará bien.",
+        "ja": "たぶん大丈夫だろう。"
+      }
+    ]
+  },
+  {
+    "word": "aunque",
+    "lang": "es",
+    "level": "A2",
+    "pos": "conjunction",
+    "meaning": "～だけれども",
+    "pron": "アウンケ",
+    "examples": [
+      {
+        "es": "Aunque estaba lloviendo, salimos.",
+        "ja": "雨が降っていたが、外出した。"
+      },
+      {
+        "es": "Aunque es joven, es muy talentosa.",
+        "ja": "若いけれど、とても才能がある。"
+      },
+      {
+        "es": "Aunque estaba cansado, terminó el trabajo.",
+        "ja": "疲れていたが、仕事を終えた。"
+      }
+    ]
+  },
+  {
+    "word": "porque",
+    "lang": "es",
+    "level": "A2",
+    "pos": "conjunction",
+    "meaning": "なぜなら",
+    "pron": "ポルケ",
+    "examples": [
+      {
+        "es": "Me quedé en casa porque estaba lloviendo.",
+        "ja": "雨が降っていたので家にいた。"
+      },
+      {
+        "es": "Ella llegó tarde por el tráfico.",
+        "ja": "渋滞で遅れた。"
+      },
+      {
+        "es": "Porque estaba enfermo, no pudo ir.",
+        "ja": "病気だったので行けなかった。"
+      }
+    ]
+  },
+  {
+    "word": "durante",
+    "lang": "es",
+    "level": "A2",
+    "pos": "preposition",
+    "meaning": "～の間に",
+    "pron": "ドゥランテ",
+    "examples": [
+      {
+        "es": "Se quedó dormida durante la película.",
+        "ja": "映画の間に眠ってしまった。"
+      },
+      {
+        "es": "Discutimos el plan durante la reunión.",
+        "ja": "会議中に計画を議論した。"
+      },
+      {
+        "es": "Llovió durante la noche.",
+        "ja": "夜の間に雨が降った。"
+      }
+    ]
+  },
+  {
+    "word": "sin",
+    "lang": "es",
+    "level": "A2",
+    "pos": "preposition",
+    "meaning": "～なしで",
+    "pron": "シン",
+    "examples": [
+      {
+        "es": "No puedo vivir sin música.",
+        "ja": "音楽なしでは生きられない。"
+      },
+      {
+        "es": "Ella se fue sin decir adiós.",
+        "ja": "彼女は別れを告げずに去った。"
+      },
+      {
+        "es": "Trabajó sin descanso.",
+        "ja": "彼は休憩なしで働いた。"
+      }
+    ]
+  },
+  {
+    "word": "contra",
+    "lang": "es",
+    "level": "A2",
+    "pos": "preposition",
+    "meaning": "～に反対して",
+    "pron": "コントラ",
+    "examples": [
+      {
+        "es": "Ella está en contra del plan.",
+        "ja": "彼女はその計画に反対している。"
+      },
+      {
+        "es": "Él se apoyó contra la pared.",
+        "ja": "彼は壁にもたれた。"
+      },
+      {
+        "es": "Jugamos contra el otro equipo.",
+        "ja": "他のチームと対戦した。"
+      }
+    ]
+  },
+  {
+    "word": "cocina",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "台所",
+    "pron": "コシナ",
+    "examples": [
+      {
+        "es": "Ella está cocinando en la cocina.",
+        "ja": "彼女はキッチンで料理している。"
+      },
+      {
+        "es": "La cocina está muy limpia.",
+        "ja": "キッチンはとても清潔だ。"
+      },
+      {
+        "es": "Necesitamos renovar la cocina.",
+        "ja": "キッチンを改装する必要がある。"
+      }
+    ]
+  },
+  {
+    "word": "dormitorio",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "寝室",
+    "pron": "ドルミトリオ",
+    "examples": [
+      {
+        "es": "Mi dormitorio está en el segundo piso.",
+        "ja": "私の寝室は2階にある。"
+      },
+      {
+        "es": "Ella pintó su dormitorio de azul.",
+        "ja": "彼女は寝室を青く塗った。"
+      },
+      {
+        "es": "El dormitorio es muy pequeño.",
+        "ja": "寝室はとても小さい。"
+      }
+    ]
+  },
+  {
+    "word": "jardín",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "庭",
+    "pron": "ハルディン",
+    "examples": [
+      {
+        "es": "Ella cultiva flores en el jardín.",
+        "ja": "彼女は庭で花を育てている。"
+      },
+      {
+        "es": "Cenamos en el jardín.",
+        "ja": "庭で夕食をとった。"
+      },
+      {
+        "es": "El jardín se ve hermoso en primavera.",
+        "ja": "春の庭は美しい。"
+      }
+    ]
+  },
+  {
+    "word": "supermercado",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "スーパーマーケット",
+    "pron": "スペルメルカド",
+    "examples": [
+      {
+        "es": "Compro alimentos en el supermercado.",
+        "ja": "スーパーで食料品を買う。"
+      },
+      {
+        "es": "El supermercado está abierto hasta las diez.",
+        "ja": "スーパーは10時まで開いている。"
+      },
+      {
+        "es": "Ella trabaja a tiempo parcial en un supermercado.",
+        "ja": "彼女はスーパーでバイトをしている。"
+      }
+    ]
+  },
+  {
+    "word": "pasajero",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "乗客",
+    "pron": "パサヘロ",
+    "examples": [
+      {
+        "es": "El pasajero pidió indicaciones.",
+        "ja": "乗客が道を聞いた。"
+      },
+      {
+        "es": "Había muchos pasajeros en el autobús.",
+        "ja": "バスにはたくさんの乗客がいた。"
+      },
+      {
+        "es": "El pasajero perdió su boleto.",
+        "ja": "乗客がチケットをなくした。"
+      }
+    ]
+  },
+  {
+    "word": "equipaje",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "荷物",
+    "pron": "キパヘ",
+    "examples": [
+      {
+        "es": "Por favor espere su equipaje.",
+        "ja": "荷物をお待ちください。"
+      },
+      {
+        "es": "Ella preparó su equipaje para el viaje.",
+        "ja": "彼女は旅行の荷物をまとめた。"
+      },
+      {
+        "es": "El equipaje es demasiado pesado.",
+        "ja": "荷物が重すぎる。"
+      }
+    ]
+  },
+  {
+    "word": "vacaciones",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "休暇",
+    "pron": "バカシオネス",
+    "examples": [
+      {
+        "es": "Fuimos de vacaciones a Barcelona.",
+        "ja": "バルセロナに休暇で行った。"
+      },
+      {
+        "es": "Ella está de vacaciones esta semana.",
+        "ja": "彼女は今週休暇だ。"
+      },
+      {
+        "es": "Necesito vacaciones.",
+        "ja": "休暇が必要だ。"
+      }
+    ]
+  },
+  {
+    "word": "temperatura",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "温度",
+    "pron": "テンペラトゥラ",
+    "examples": [
+      {
+        "es": "La temperatura es de treinta grados hoy.",
+        "ja": "今日は30度だ。"
+      },
+      {
+        "es": "Ella revisó la temperatura del paciente.",
+        "ja": "彼女は患者の体温を測った。"
+      },
+      {
+        "es": "La temperatura bajó durante la noche.",
+        "ja": "一晩で気温が下がった。"
+      }
+    ]
+  },
+  {
+    "word": "ejercicio",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "運動",
+    "pron": "エヘルシシオ",
+    "examples": [
+      {
+        "es": "El ejercicio es bueno para la salud.",
+        "ja": "運動は健康に良い。"
+      },
+      {
+        "es": "Ella hace ejercicio cada mañana.",
+        "ja": "彼女は毎朝運動する。"
+      },
+      {
+        "es": "¿Qué tipo de ejercicio haces?",
+        "ja": "どんな運動をしますか？"
+      }
+    ]
+  },
+  {
+    "word": "enfermedad",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "病気",
+    "pron": "エンフェルメダード",
+    "examples": [
+      {
+        "es": "Ella se recuperó de su enfermedad rápidamente.",
+        "ja": "彼女は病気から早く回復した。"
+      },
+      {
+        "es": "El estrés puede causar enfermedades.",
+        "ja": "ストレスは病気の原因になる。"
+      },
+      {
+        "es": "Él se quedó en casa por enfermedad.",
+        "ja": "彼は病気で家にいた。"
+      }
+    ]
+  },
+  {
+    "word": "pensión",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "年金、宿泊所",
+    "pron": "ペンシオン",
+    "examples": [
+      {
+        "es": "Recibe una pensión del gobierno.",
+        "ja": "政府から年金を受けている。"
+      },
+      {
+        "es": "Nos alojamos en una pequeña pensión.",
+        "ja": "小さな宿に泊まった。"
+      },
+      {
+        "es": "La pensión aumenta cada año.",
+        "ja": "年金は毎年増える。"
+      }
+    ]
+  },
+  {
+    "word": "sueño",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "夢、眠気",
+    "pron": "スエーニョ",
+    "examples": [
+      {
+        "es": "Tuve un sueño extraño.",
+        "ja": "奇妙な夢を見た。"
+      },
+      {
+        "es": "Tengo mucho sueño.",
+        "ja": "とても眠い。"
+      },
+      {
+        "es": "Ella persiguió su sueño.",
+        "ja": "彼女は夢を追いかけた。"
+      }
+    ]
+  },
+  {
+    "word": "recuerdo",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "記憶、お土産",
+    "pron": "レクエルド",
+    "examples": [
+      {
+        "es": "Tengo un buen recuerdo de ese viaje.",
+        "ja": "その旅行の良い思い出がある。"
+      },
+      {
+        "es": "Compré un recuerdo para mi madre.",
+        "ja": "母にお土産を買った。"
+      },
+      {
+        "es": "El recuerdo de su abuela es muy especial.",
+        "ja": "おばあちゃんの思い出はとても特別だ。"
+      }
+    ]
+  },
+  {
+    "word": "salida",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "出口、出発",
+    "pron": "サリダ",
+    "examples": [
+      {
+        "es": "¿Dónde está la salida?",
+        "ja": "出口はどこですか？"
+      },
+      {
+        "es": "La salida del autobús es a las ocho.",
+        "ja": "バスの出発は8時だ。"
+      },
+      {
+        "es": "Ella esperó en la salida del aeropuerto.",
+        "ja": "彼女は空港の出口で待った。"
+      }
+    ]
+  },
+  {
+    "word": "entrada",
+    "lang": "es",
+    "level": "A2",
+    "pos": "noun",
+    "meaning": "入口、入場料",
+    "pron": "エントラダ",
+    "examples": [
+      {
+        "es": "La entrada está al lado del restaurante.",
+        "ja": "入口はレストランの隣だ。"
+      },
+      {
+        "es": "La entrada al museo cuesta cinco euros.",
+        "ja": "美術館の入場料は5ユーロだ。"
+      },
+      {
+        "es": "Ella compró la entrada con anticipación.",
+        "ja": "彼女は入場券を事前に買った。"
+      }
+    ]
+  },
+  {
+    "word": "eficiente",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "効率的な",
+    "pron": "エフィシエンテ",
+    "examples": [
+      {
+        "es": "Ella trabaja muy eficientemente.",
+        "ja": "彼女はとても効率的に働く。"
+      },
+      {
+        "es": "Necesitamos un sistema más eficiente.",
+        "ja": "もっと効率的なシステムが必要だ。"
+      },
+      {
+        "es": "El uso eficiente del tiempo es importante.",
+        "ja": "時間の効率的な使い方は重要だ。"
+      }
+    ]
+  },
+  {
+    "word": "lograr",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "達成する",
+    "pron": "ログラール",
+    "examples": [
+      {
+        "es": "Ella logró su objetivo.",
+        "ja": "彼女は目標を達成した。"
+      },
+      {
+        "es": "¿Qué quieres lograr este año?",
+        "ja": "今年何を達成したいですか？"
+      },
+      {
+        "es": "Se necesita mucho trabajo para lograr el éxito.",
+        "ja": "成功を達成するには努力が必要だ。"
+      }
+    ]
+  },
+  {
+    "word": "ventaja",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "利点",
+    "pron": "ベンタハ",
+    "examples": [
+      {
+        "es": "Aprender español tiene muchas ventajas.",
+        "ja": "スペイン語を学ぶことには多くの利点がある。"
+      },
+      {
+        "es": "Ella aprovechó la oportunidad.",
+        "ja": "彼女はその機会を利用した。"
+      },
+      {
+        "es": "¿Cuál es la ventaja de este método?",
+        "ja": "この方法の利点は何ですか？"
+      }
+    ]
+  },
+  {
+    "word": "enfoque",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "アプローチ、焦点",
+    "pron": "エンフォケ",
+    "examples": [
+      {
+        "es": "Necesitamos un enfoque diferente.",
+        "ja": "違うアプローチが必要だ。"
+      },
+      {
+        "es": "Su enfoque de la enseñanza es único.",
+        "ja": "彼女の教育アプローチはユニークだ。"
+      },
+      {
+        "es": "Abordó el problema con cuidado.",
+        "ja": "彼は問題に慎重に取り組んだ。"
+      }
+    ]
+  },
+  {
+    "word": "conciencia",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "認識、意識",
+    "pron": "コンシエンシア",
+    "examples": [
+      {
+        "es": "La conciencia ambiental está aumentando.",
+        "ja": "環境への意識が高まっている。"
+      },
+      {
+        "es": "Tiene una fuerte conciencia de las diferencias culturales.",
+        "ja": "文化の違いに対する意識が強い。"
+      },
+      {
+        "es": "Debemos aumentar la conciencia sobre este tema.",
+        "ja": "この問題についての認識を高める必要がある。"
+      }
+    ]
+  },
+  {
+    "word": "desafío",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "挑戦、課題",
+    "pron": "デサフィオ",
+    "examples": [
+      {
+        "es": "Aprender un nuevo idioma es un desafío.",
+        "ja": "新しい言語を学ぶのは挑戦だ。"
+      },
+      {
+        "es": "Ella aceptó el desafío.",
+        "ja": "彼女はその挑戦を受け入れた。"
+      },
+      {
+        "es": "El mayor desafío es la gestión del tiempo.",
+        "ja": "最大の課題は時間管理だ。"
+      }
+    ]
+  },
+  {
+    "word": "competente",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "有能な",
+    "pron": "コンペテンテ",
+    "examples": [
+      {
+        "es": "Ella es una gerente muy competente.",
+        "ja": "彼女はとても有能なマネージャーだ。"
+      },
+      {
+        "es": "Él es competente en tres idiomas.",
+        "ja": "彼は3つの言語に堪能だ。"
+      },
+      {
+        "es": "Necesitamos personas competentes para este proyecto.",
+        "ja": "このプロジェクトには有能な人が必要だ。"
+      }
+    ]
+  },
+  {
+    "word": "consecuencia",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "結果、影響",
+    "pron": "コンセクエンシア",
+    "examples": [
+      {
+        "es": "Piensa en las consecuencias antes de actuar.",
+        "ja": "行動する前に結果を考えなさい。"
+      },
+      {
+        "es": "La consecuencia de la contaminación es grave.",
+        "ja": "汚染の結果は深刻だ。"
+      },
+      {
+        "es": "Ella sufrió las consecuencias de su decisión.",
+        "ja": "彼女は自分の決定の結果を被った。"
+      }
+    ]
+  },
+  {
+    "word": "considerar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "考慮する",
+    "pron": "コンシデラール",
+    "examples": [
+      {
+        "es": "Por favor considera mi propuesta.",
+        "ja": "私の提案を検討してください。"
+      },
+      {
+        "es": "Ella está considerando cambiar de trabajo.",
+        "ja": "彼女は転職を考えている。"
+      },
+      {
+        "es": "Deberíamos considerar todas las opciones.",
+        "ja": "すべての選択肢を検討すべきだ。"
+      }
+    ]
+  },
+  {
+    "word": "contribuir",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "貢献する",
+    "pron": "コントリブイール",
+    "examples": [
+      {
+        "es": "Ella contribuyó al éxito del proyecto.",
+        "ja": "彼女はプロジェクトの成功に貢献した。"
+      },
+      {
+        "es": "Todos deberían contribuir a la sociedad.",
+        "ja": "誰もが社会に貢献すべきだ。"
+      },
+      {
+        "es": "Él contribuyó dinero a la caridad.",
+        "ja": "彼は慈善団体に寄付した。"
+      }
+    ]
+  },
+  {
+    "word": "creativo",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "創造的な",
+    "pron": "クレアティボ",
+    "examples": [
+      {
+        "es": "Ella es una persona muy creativa.",
+        "ja": "彼女はとても創造的な人だ。"
+      },
+      {
+        "es": "Necesitamos soluciones creativas a este problema.",
+        "ja": "この問題には創造的な解決策が必要だ。"
+      },
+      {
+        "es": "Los niños mostraron talento creativo.",
+        "ja": "子供たちは創造的な才能を見せた。"
+      }
+    ]
+  },
+  {
+    "word": "fecha límite",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "締め切り",
+    "pron": "フェチャリミテ",
+    "examples": [
+      {
+        "es": "La fecha límite es el próximo viernes.",
+        "ja": "締め切りは来週の金曜日だ。"
+      },
+      {
+        "es": "Ella perdió la fecha límite.",
+        "ja": "彼女は締め切りに遅れた。"
+      },
+      {
+        "es": "Necesitamos cumplir con la fecha límite.",
+        "ja": "締め切りを守る必要がある。"
+      }
+    ]
+  },
+  {
+    "word": "demostrar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "実証する、示す",
+    "pron": "デモストラール",
+    "examples": [
+      {
+        "es": "Ella demostró sus habilidades.",
+        "ja": "彼女はスキルを実証した。"
+      },
+      {
+        "es": "El informe demuestra el problema.",
+        "ja": "報告書は問題を示している。"
+      },
+      {
+        "es": "¿Puede demostrar cómo usar esto?",
+        "ja": "使い方を示してくれますか？"
+      }
+    ]
+  },
+  {
+    "word": "evaluar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "評価する",
+    "pron": "エバルアル",
+    "examples": [
+      {
+        "es": "Necesitamos evaluar los resultados.",
+        "ja": "結果を評価する必要がある。"
+      },
+      {
+        "es": "Fue evaluada por su rendimiento.",
+        "ja": "彼女はパフォーマンスで評価された。"
+      },
+      {
+        "es": "Es importante evaluar los riesgos.",
+        "ja": "リスクを評価することが重要だ。"
+      }
+    ]
+  },
+  {
+    "word": "evidencia",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "証拠",
+    "pron": "エビデンシア",
+    "examples": [
+      {
+        "es": "No hay evidencia para apoyar esta afirmación.",
+        "ja": "この主張を裏付ける証拠はない。"
+      },
+      {
+        "es": "La evidencia muestra que ella tenía razón.",
+        "ja": "証拠は彼女が正しかったことを示している。"
+      },
+      {
+        "es": "Necesitamos más evidencia antes de tomar una decisión.",
+        "ja": "決定前にさらなる証拠が必要だ。"
+      }
+    ]
+  },
+  {
+    "word": "flexible",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "柔軟な",
+    "pron": "フレクシブレ",
+    "examples": [
+      {
+        "es": "Ella tiene un horario flexible.",
+        "ja": "彼女は柔軟なスケジュールを持っている。"
+      },
+      {
+        "es": "Necesitamos un enfoque flexible.",
+        "ja": "柔軟なアプローチが必要だ。"
+      },
+      {
+        "es": "Él es muy flexible con el horario de trabajo.",
+        "ja": "彼は勤務時間について柔軟だ。"
+      }
+    ]
+  },
+  {
+    "word": "fundamental",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "基本的な",
+    "pron": "フンダメンタール",
+    "examples": [
+      {
+        "es": "Este es un problema fundamental.",
+        "ja": "これは基本的な問題だ。"
+      },
+      {
+        "es": "La educación es un derecho fundamental.",
+        "ja": "教育は基本的な権利だ。"
+      },
+      {
+        "es": "Hay diferencias fundamentales entre los dos.",
+        "ja": "2つの間には基本的な違いがある。"
+      }
+    ]
+  },
+  {
+    "word": "garantía",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "保証",
+    "pron": "ガランティア",
+    "examples": [
+      {
+        "es": "El producto viene con garantía.",
+        "ja": "製品には保証が付いている。"
+      },
+      {
+        "es": "No puedo garantizar el éxito.",
+        "ja": "成功を保証できない。"
+      },
+      {
+        "es": "Garantizamos la calidad de nuestro servicio.",
+        "ja": "サービスの品質を保証します。"
+      }
+    ]
+  },
+  {
+    "word": "identificar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "特定する、識別する",
+    "pron": "イデンティフィカール",
+    "examples": [
+      {
+        "es": "¿Puede identificar el problema?",
+        "ja": "問題を特定できますか？"
+      },
+      {
+        "es": "Ella identificó la causa del error.",
+        "ja": "彼女はエラーの原因を特定した。"
+      },
+      {
+        "es": "Es importante identificar tus fortalezas.",
+        "ja": "自分の強みを特定することが重要だ。"
+      }
+    ]
+  },
+  {
+    "word": "implementar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "実施する",
+    "pron": "インプレメンタール",
+    "examples": [
+      {
+        "es": "Planeamos implementar el nuevo sistema el próximo mes.",
+        "ja": "来月新しいシステムを実施する予定だ。"
+      },
+      {
+        "es": "El gobierno implementó nuevas políticas.",
+        "ja": "政府は新しい政策を実施した。"
+      },
+      {
+        "es": "Es difícil implementar cambios rápidamente.",
+        "ja": "急速な変化の実施は難しい。"
+      }
+    ]
+  },
+  {
+    "word": "invertir",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "投資する",
+    "pron": "インベルティール",
+    "examples": [
+      {
+        "es": "Ella invirtió en la bolsa de valores.",
+        "ja": "彼女は株式市場に投資した。"
+      },
+      {
+        "es": "Necesitamos invertir en educación.",
+        "ja": "教育に投資する必要がある。"
+      },
+      {
+        "es": "Él invirtió mucho tiempo en este proyecto.",
+        "ja": "彼はこのプロジェクトに多くの時間を投資した。"
+      }
+    ]
+  },
+  {
+    "word": "involucrar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "含む、関わる",
+    "pron": "インボルクラール",
+    "examples": [
+      {
+        "es": "El proyecto involucra a muchas personas.",
+        "ja": "プロジェクトには多くの人が関わっている。"
+      },
+      {
+        "es": "Ella no quería involucrarse.",
+        "ja": "彼女は関わりたくなかった。"
+      },
+      {
+        "es": "¿Qué incluye este trabajo?",
+        "ja": "その仕事は何を含みますか？"
+      }
+    ]
+  },
+  {
+    "word": "mantener",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "維持する",
+    "pron": "マンテネール",
+    "examples": [
+      {
+        "es": "Ella mantiene un estilo de vida saludable.",
+        "ja": "彼女は健康的なライフスタイルを維持している。"
+      },
+      {
+        "es": "Es importante mantener buenas relaciones.",
+        "ja": "良い関係を維持することが重要だ。"
+      },
+      {
+        "es": "Necesitamos mantener el equipo regularmente.",
+        "ja": "定期的に設備を維持する必要がある。"
+      }
+    ]
+  },
+  {
+    "word": "negociar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "交渉する",
+    "pron": "ネゴシアール",
+    "examples": [
+      {
+        "es": "Ella negoció un mejor salario.",
+        "ja": "彼女はより良い給与を交渉した。"
+      },
+      {
+        "es": "Necesitamos negociar los términos.",
+        "ja": "条件を交渉する必要がある。"
+      },
+      {
+        "es": "Él negoció el acuerdo con éxito.",
+        "ja": "彼は取引を成功裏に交渉した。"
+      }
+    ]
+  },
+  {
+    "word": "obtener",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "入手する",
+    "pron": "オブテネール",
+    "examples": [
+      {
+        "es": "Ella obtuvo una beca.",
+        "ja": "彼女は奨学金を入手した。"
+      },
+      {
+        "es": "Necesitamos obtener permiso primero.",
+        "ja": "まず許可を得る必要がある。"
+      },
+      {
+        "es": "Él obtuvo experiencia valiosa.",
+        "ja": "彼は貴重な経験を得た。"
+      }
+    ]
+  },
+  {
+    "word": "perspectiva",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "視点、観点",
+    "pron": "スペクティバ",
+    "examples": [
+      {
+        "es": "Intenta ver las cosas desde una perspectiva diferente.",
+        "ja": "違う視点から物事を見てみよう。"
+      },
+      {
+        "es": "Su perspectiva sobre la vida cambió.",
+        "ja": "彼女の人生観が変わった。"
+      },
+      {
+        "es": "Necesitamos una perspectiva global.",
+        "ja": "グローバルな視点が必要だ。"
+      }
+    ]
+  },
+  {
+    "word": "predecir",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "予測する",
+    "pron": "プレデシール",
+    "examples": [
+      {
+        "es": "Es difícil predecir el futuro.",
+        "ja": "未来を予測するのは難しい。"
+      },
+      {
+        "es": "Los expertos predicen un crecimiento económico.",
+        "ja": "専門家は経済成長を予測している。"
+      },
+      {
+        "es": "Ella predijo el resultado correctamente.",
+        "ja": "彼女は結果を正しく予測した。"
+      }
+    ]
+  },
+  {
+    "word": "anterior",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "以前の",
+    "pron": "アンテリオール",
+    "examples": [
+      {
+        "es": "No tenía experiencia anterior.",
+        "ja": "以前の経験がなかった。"
+      },
+      {
+        "es": "La reunión anterior fue muy productiva.",
+        "ja": "前回の会議はとても生産的だった。"
+      },
+      {
+        "es": "Leí el capítulo anterior.",
+        "ja": "前の章を読んだ。"
+      }
+    ]
+  },
+  {
+    "word": "prioridad",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "優先事項",
+    "pron": "プリオリダード",
+    "examples": [
+      {
+        "es": "La salud es mi máxima prioridad.",
+        "ja": "健康は私の最優先事項だ。"
+      },
+      {
+        "es": "Necesitamos establecer prioridades claras.",
+        "ja": "明確な優先順位を設定する必要がある。"
+      },
+      {
+        "es": "La educación debería ser una prioridad.",
+        "ja": "教育は優先事項であるべきだ。"
+      }
+    ]
+  },
+  {
+    "word": "propuesta",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "提案",
+    "pron": "プロプエスタ",
+    "examples": [
+      {
+        "es": "Ella presentó una propuesta para el proyecto.",
+        "ja": "彼女はプロジェクトの提案を提出した。"
+      },
+      {
+        "es": "Discutimos la propuesta en detalle.",
+        "ja": "提案について詳しく議論した。"
+      },
+      {
+        "es": "La propuesta fue rechazada.",
+        "ja": "提案は却下された。"
+      }
+    ]
+  },
+  {
+    "word": "perseguir",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "追求する",
+    "pron": "ペルセギール",
+    "examples": [
+      {
+        "es": "Ella decidió perseguir una carrera en medicina.",
+        "ja": "彼女は医学の道を追求することにした。"
+      },
+      {
+        "es": "Quiere perseguir su sueño.",
+        "ja": "彼は夢を追求したい。"
+      },
+      {
+        "es": "Deberíamos perseguir todas las opciones posibles.",
+        "ja": "すべての可能な選択肢を追求すべきだ。"
+      }
+    ]
+  },
+  {
+    "word": "recomendar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "推薦する",
+    "pron": "レコメンダール",
+    "examples": [
+      {
+        "es": "Recomiendo este restaurante.",
+        "ja": "このレストランをお勧めします。"
+      },
+      {
+        "es": "Ella me recomendó un buen libro.",
+        "ja": "彼女は私に良い本を推薦した。"
+      },
+      {
+        "es": "El médico recomendó más ejercicio.",
+        "ja": "医者はもっと運動するよう勧めた。"
+      }
+    ]
+  },
+  {
+    "word": "requerir",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "必要とする",
+    "pron": "レケレール",
+    "examples": [
+      {
+        "es": "Este trabajo requiere paciencia.",
+        "ja": "この仕事は忍耐が必要だ。"
+      },
+      {
+        "es": "Se le requiere trabajar horas extras.",
+        "ja": "彼女は残業が必要とされる。"
+      },
+      {
+        "es": "¿Qué calificaciones se requieren?",
+        "ja": "どんな資格が必要ですか？"
+      }
+    ]
+  },
+  {
+    "word": "investigación",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "研究",
+    "pron": "インベスティガシオン",
+    "examples": [
+      {
+        "es": "Ella está haciendo una investigación sobre el cambio climático.",
+        "ja": "彼女は気候変動について研究している。"
+      },
+      {
+        "es": "Se necesita más investigación.",
+        "ja": "さらなる研究が必要だ。"
+      },
+      {
+        "es": "La investigación muestra resultados interesantes.",
+        "ja": "研究は興味深い結果を示している。"
+      }
+    ]
+  },
+  {
+    "word": "responsabilidad",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "責任",
+    "pron": "レスポンサビリダード",
+    "examples": [
+      {
+        "es": "Es mi responsabilidad terminar esto.",
+        "ja": "これを終えるのは私の責任だ。"
+      },
+      {
+        "es": "Ella toma sus responsabilidades en serio.",
+        "ja": "彼女は自分の責任を真剣に受け止めている。"
+      },
+      {
+        "es": "Los padres tienen una responsabilidad con sus hijos.",
+        "ja": "親には子供に対する責任がある。"
+      }
+    ]
+  },
+  {
+    "word": "significativo",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "重要な、著しい",
+    "pron": "シグニフィカティボ",
+    "examples": [
+      {
+        "es": "Hubo una mejora significativa.",
+        "ja": "著しい改善があった。"
+      },
+      {
+        "es": "Este es un descubrimiento significativo.",
+        "ja": "これは重要な発見だ。"
+      },
+      {
+        "es": "La decisión tuvo un impacto significativo.",
+        "ja": "その決定は重要な影響を与えた。"
+      }
+    ]
+  },
+  {
+    "word": "solución",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "解決策",
+    "pron": "ソルシオン",
+    "examples": [
+      {
+        "es": "Necesitamos encontrar una solución.",
+        "ja": "解決策を見つける必要がある。"
+      },
+      {
+        "es": "Ella propuso una solución creativa.",
+        "ja": "彼女は創造的な解決策を提案した。"
+      },
+      {
+        "es": "No hay una solución simple a este problema.",
+        "ja": "この問題には簡単な解決策はない。"
+      }
+    ]
+  },
+  {
+    "word": "estrategia",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "戦略",
+    "pron": "エストラテヒア",
+    "examples": [
+      {
+        "es": "Necesitamos una nueva estrategia de marketing.",
+        "ja": "新しいマーケティング戦略が必要だ。"
+      },
+      {
+        "es": "Ella desarrolló una buena estrategia para el proyecto.",
+        "ja": "彼女はプロジェクトの良い戦略を立てた。"
+      },
+      {
+        "es": "La estrategia fue efectiva.",
+        "ja": "その戦略は効果的だった。"
+      }
+    ]
+  },
+  {
+    "word": "suficiente",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "十分な",
+    "pron": "スフィシエンテ",
+    "examples": [
+      {
+        "es": "Tenemos tiempo suficiente.",
+        "ja": "十分な時間がある。"
+      },
+      {
+        "es": "¿Es suficiente la evidencia?",
+        "ja": "証拠は十分ですか？"
+      },
+      {
+        "es": "Ella tiene suficiente experiencia para el trabajo.",
+        "ja": "彼女はその仕事に十分な経験を持っている。"
+      }
+    ]
+  },
+  {
+    "word": "técnica",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "技術、手法",
+    "pron": "テクニカ",
+    "examples": [
+      {
+        "es": "Ella usa una técnica especial para pintar.",
+        "ja": "彼女は絵画に特殊な手法を使う。"
+      },
+      {
+        "es": "Aprender la técnica adecuada es importante.",
+        "ja": "正しい技術を学ぶことが重要だ。"
+      },
+      {
+        "es": "Mejoró su técnica de escritura.",
+        "ja": "彼は執筆技術を向上させた。"
+      }
+    ]
+  },
+  {
+    "word": "temporal",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "一時的な",
+    "pron": "テンポラール",
+    "examples": [
+      {
+        "es": "Esta es solo una solución temporal.",
+        "ja": "これは一時的な解決策にすぎない。"
+      },
+      {
+        "es": "Ella encontró un trabajo temporal.",
+        "ja": "彼女は一時的な仕事を見つけた。"
+      },
+      {
+        "es": "El cierre es temporal.",
+        "ja": "閉鎖は一時的なものだ。"
+      }
+    ]
+  },
+  {
+    "word": "tendencia",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "傾向",
+    "pron": "テンデンシア",
+    "examples": [
+      {
+        "es": "Ella tiene tendencia a preocuparse.",
+        "ja": "彼女は心配する傾向がある。"
+      },
+      {
+        "es": "Hay una tendencia hacia las compras en línea.",
+        "ja": "オンラインショッピングの傾向がある。"
+      },
+      {
+        "es": "Los precios muestran una tendencia al alza.",
+        "ja": "価格は上昇傾向を示している。"
+      }
+    ]
+  },
+  {
+    "word": "valor",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "価値",
+    "pron": "バロール",
+    "examples": [
+      {
+        "es": "La educación tiene un gran valor.",
+        "ja": "教育には大きな価値がある。"
+      },
+      {
+        "es": "Ella valora su amistad contigo.",
+        "ja": "彼女はあなたとの友情を大切にしている。"
+      },
+      {
+        "es": "El valor de la propiedad ha aumentado.",
+        "ja": "不動産の価値が上がった。"
+      }
+    ]
+  },
+  {
+    "word": "virtual",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "仮想の、実質的な",
+    "pron": "ビルトゥアル",
+    "examples": [
+      {
+        "es": "Tuvimos una reunión virtual.",
+        "ja": "仮想会議を開いた。"
+      },
+      {
+        "es": "La realidad virtual se está volviendo popular.",
+        "ja": "仮想現実が人気になっている。"
+      },
+      {
+        "es": "Ella hizo un recorrido virtual del museo.",
+        "ja": "彼女は美術館のバーチャルツアーを体験した。"
+      }
+    ]
+  },
+  {
+    "word": "adaptar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "適応する",
+    "pron": "アダプタール",
+    "examples": [
+      {
+        "es": "Ella se adaptó rápidamente al nuevo ambiente.",
+        "ja": "彼女は新しい環境にすぐ適応した。"
+      },
+      {
+        "es": "Toma tiempo adaptarse a una nueva cultura.",
+        "ja": "新しい文化に適応するには時間がかかる。"
+      },
+      {
+        "es": "Los animales se adaptan a su entorno.",
+        "ja": "動物は環境に適応する。"
+      }
+    ]
+  },
+  {
+    "word": "adecuado",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "適切な",
+    "pron": "アデクアド",
+    "examples": [
+      {
+        "es": "¿Es este vestido adecuado para el evento?",
+        "ja": "このドレスはイベントに適切ですか？"
+      },
+      {
+        "es": "Por favor usa un lenguaje adecuado.",
+        "ja": "適切な言葉を使ってください。"
+      },
+      {
+        "es": "Esa no fue una respuesta adecuada.",
+        "ja": "それは適切な対応ではなかった。"
+      }
+    ]
+  },
+  {
+    "word": "convencer",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "説得する",
+    "pron": "コンベンセール",
+    "examples": [
+      {
+        "es": "Ella me convenció de intentarlo.",
+        "ja": "彼女は試すよう私を説得した。"
+      },
+      {
+        "es": "No estoy convencido por su argumento.",
+        "ja": "彼の主張には納得できない。"
+      },
+      {
+        "es": "Convenció al equipo de cambiar el plan.",
+        "ja": "彼はチームに計画の変更を説得した。"
+      }
+    ]
+  },
+  {
+    "word": "entregar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "配達する、届ける",
+    "pron": "エントレガール",
+    "examples": [
+      {
+        "es": "El paquete fue entregado ayer.",
+        "ja": "荷物は昨日配達された。"
+      },
+      {
+        "es": "Ella entregó una excelente presentación.",
+        "ja": "彼女は素晴らしいプレゼンをした。"
+      },
+      {
+        "es": "¿Puede entregar esto antes del viernes?",
+        "ja": "金曜日までに届けてくれますか？"
+      }
+    ]
+  },
+  {
+    "word": "encontrar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "出会う、直面する",
+    "pron": "エントラール",
+    "examples": [
+      {
+        "es": "Se encontró con muchos desafíos.",
+        "ja": "彼女は多くの課題に直面した。"
+      },
+      {
+        "es": "Encontré a un viejo amigo en la estación.",
+        "ja": "駅で昔の友達に出会った。"
+      },
+      {
+        "es": "Encontramos algunos problemas en el camino.",
+        "ja": "途中でいくつかの問題に直面した。"
+      }
+    ]
+  },
+  {
+    "word": "establecer",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "確立する",
+    "pron": "エスタブレセル",
+    "examples": [
+      {
+        "es": "Ella estableció su propia empresa.",
+        "ja": "彼女は自分の会社を設立した。"
+      },
+      {
+        "es": "La empresa fue establecida en 1990.",
+        "ja": "会社は1990年に設立された。"
+      },
+      {
+        "es": "Necesitamos establecer reglas claras.",
+        "ja": "明確なルールを確立する必要がある。"
+      }
+    ]
+  },
+  {
+    "word": "generar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "生み出す、生成する",
+    "pron": "ヘネラール",
+    "examples": [
+      {
+        "es": "El proyecto generó mucho interés.",
+        "ja": "プロジェクトは多くの関心を集めた。"
+      },
+      {
+        "es": "Los paneles solares generan electricidad.",
+        "ja": "太陽光パネルは電気を生成する。"
+      },
+      {
+        "es": "Ella generó nuevas ideas para la campaña.",
+        "ja": "彼女はキャンペーンの新しいアイデアを出した。"
+      }
+    ]
+  },
+  {
+    "word": "influencia",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "影響",
+    "pron": "インフルエンシア",
+    "examples": [
+      {
+        "es": "Los padres tienen una gran influencia en sus hijos.",
+        "ja": "親は子供に大きな影響を与える。"
+      },
+      {
+        "es": "Las redes sociales tienen una fuerte influencia en los jóvenes.",
+        "ja": "ソーシャルメディアは若者に強い影響を与える。"
+      },
+      {
+        "es": "Ella fue influenciada por su profesora.",
+        "ja": "彼女は先生の影響を受けた。"
+      }
+    ]
+  },
+  {
+    "word": "tema",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "問題、課題、テーマ",
+    "pron": "テマ",
+    "examples": [
+      {
+        "es": "Este es un tema serio.",
+        "ja": "これは深刻な問題だ。"
+      },
+      {
+        "es": "Necesitamos abordar el tema.",
+        "ja": "この問題に対処する必要がある。"
+      },
+      {
+        "es": "Ella planteó un tema importante en la reunión.",
+        "ja": "彼女は会議で重要な問題を提起した。"
+      }
+    ]
+  },
+  {
+    "word": "motivar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "動機づける",
+    "pron": "モティバール",
+    "examples": [
+      {
+        "es": "¿Qué te motiva a trabajar duro?",
+        "ja": "何が一生懸命働く動機ですか？"
+      },
+      {
+        "es": "Ella motivó al equipo a dar lo mejor.",
+        "ja": "彼女はチームを最善を尽くすよう動機づけた。"
+      },
+      {
+        "es": "La recompensa lo motivó a estudiar más.",
+        "ja": "報酬は彼をより勉強するよう動機づけた。"
+      }
+    ]
+  },
+  {
+    "word": "resultado",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "結果",
+    "pron": "レスタルタド",
+    "examples": [
+      {
+        "es": "¿Cuál fue el resultado de la reunión?",
+        "ja": "会議の結果はどうでしたか？"
+      },
+      {
+        "es": "Estamos esperando el resultado.",
+        "ja": "結果を待っている。"
+      },
+      {
+        "es": "El resultado superó nuestras expectativas.",
+        "ja": "結果は期待を上回った。"
+      }
+    ]
+  },
+  {
+    "word": "relevante",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "関連のある",
+    "pron": "レレバンテ",
+    "examples": [
+      {
+        "es": "Por favor incluye solo información relevante.",
+        "ja": "関連する情報だけを含めてください。"
+      },
+      {
+        "es": "Su experiencia es muy relevante para este trabajo.",
+        "ja": "彼女の経験はこの仕事にとても関連している。"
+      },
+      {
+        "es": "¿Esta información sigue siendo relevante?",
+        "ja": "この情報はまだ関連がありますか？"
+      }
+    ]
+  },
+  {
+    "word": "colaborar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "協力する",
+    "pron": "コラボラール",
+    "examples": [
+      {
+        "es": "Necesitamos colaborar en este proyecto.",
+        "ja": "このプロジェクトで協力する必要がある。"
+      },
+      {
+        "es": "Ella colaboró con su colega en la investigación.",
+        "ja": "彼女は同僚と研究で協力した。"
+      },
+      {
+        "es": "Las dos empresas decidieron colaborar.",
+        "ja": "2つの会社は協力することに決めた。"
+      }
+    ]
+  },
+  {
+    "word": "interpretar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "解釈する、通訳する",
+    "pron": "インテルプレタール",
+    "examples": [
+      {
+        "es": "¿Cómo interpretas estos datos?",
+        "ja": "このデータをどう解釈しますか？"
+      },
+      {
+        "es": "Ella interpretó el poema bellamente.",
+        "ja": "彼女は詩を美しく解釈した。"
+      },
+      {
+        "es": "Él interpretó para el invitado extranjero.",
+        "ja": "彼は外国のお客様の通訳をした。"
+      }
+    ]
+  },
+  {
+    "word": "distribuir",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "配布する、分配する",
+    "pron": "ディストリブイール",
+    "examples": [
+      {
+        "es": "Ella distribuyó los documentos a todos.",
+        "ja": "彼女は書類を全員に配った。"
+      },
+      {
+        "es": "La empresa distribuye productos en todo el mundo.",
+        "ja": "会社は世界中に製品を配布している。"
+      },
+      {
+        "es": "Se distribuyó comida a las víctimas.",
+        "ja": "食料が被災者に配られた。"
+      }
+    ]
+  },
+  {
+    "word": "voluntario",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "自発的な",
+    "pron": "ボルンタリオ",
+    "examples": [
+      {
+        "es": "La participación es voluntaria.",
+        "ja": "参加は自由意志だ。"
+      },
+      {
+        "es": "Ella hace trabajo voluntario en el hospital.",
+        "ja": "彼女は病院でボランティアをしている。"
+      },
+      {
+        "es": "La contribución fue voluntaria.",
+        "ja": "寄付は自発的なものだった。"
+      }
+    ]
+  },
+  {
+    "word": "paradigma",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "パラダイム、範例",
+    "pron": "パラディグマ",
+    "examples": [
+      {
+        "es": "Esto representa un cambio de paradigma.",
+        "ja": "これはパラダイムシフトを表している。"
+      },
+      {
+        "es": "El nuevo enfoque desafía el paradigma existente.",
+        "ja": "新しいアプローチは既存のパラダイムに挑戦する。"
+      },
+      {
+        "es": "Necesitamos un nuevo paradigma para la educacion.",
+        "ja": "教育に新しいパラダイムが必要だ。"
+      }
+    ]
+  },
+  {
+    "word": "racionalizar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "合理化する",
+    "pron": "ラシオナリサール",
+    "examples": [
+      {
+        "es": "Ella intento racionalizar su decision.",
+        "ja": "彼女は自分の決定を合理化しようとした。"
+      },
+      {
+        "es": "Necesitamos racionalizar nuestros procesos de negocio.",
+        "ja": "ビジネスプロセスを合理化する必要がある。"
+      },
+      {
+        "es": "El racionalizo su comportamiento despues del hecho.",
+        "ja": "彼は事後に行動を合理化した。"
+      }
+    ]
+  },
+  {
+    "word": "estipular",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "規定する",
+    "pron": "エスティプラール",
+    "examples": [
+      {
+        "es": "El contrato estipula un calendario de pago.",
+        "ja": "契約は支払いスケジュールを規定している。"
+      },
+      {
+        "es": "La ley estipula que todos los ciudadanos deben votar.",
+        "ja": "法律はすべての市民が投票することを規定している。"
+      },
+      {
+        "es": "El acuerdo estipula los terminos claramente.",
+        "ja": "合意は条件を明確に規定している。"
+      }
+    ]
+  },
+  {
+    "word": "tangible",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "触れられる、具体的な",
+    "pron": "タンシブレ",
+    "examples": [
+      {
+        "es": "Necesitamos resultados tangibles.",
+        "ja": "具体的な結果が必要だ。"
+      },
+      {
+        "es": "No hay evidencia tangible.",
+        "ja": "具体的な証拠はない。"
+      },
+      {
+        "es": "Ella hizo una contribucion tangible al proyecto.",
+        "ja": "彼女はプロジェクトに具体的な貢献をした。"
+      }
+    ]
+  },
+  {
+    "word": "unanimidad",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "全会一致",
+    "pron": "ウナニミダード",
+    "examples": [
+      {
+        "es": "La decision fue por unanimidad.",
+        "ja": "決定は全会一致だった。"
+      },
+      {
+        "es": "El voto fue unanime.",
+        "ja": "投票は全会一致だった。"
+      },
+      {
+        "es": "Alcanzaron un acuerdo por unanimidad.",
+        "ja": "彼らは全会一致の合意に達した。"
+      }
+    ]
+  },
+  {
+    "word": "reivindicar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "正当化する",
+    "pron": "レイビンディカール",
+    "examples": [
+      {
+        "es": "La evidencia reivindico sus afirmaciones.",
+        "ja": "証拠は彼女の主張を正当化した。"
+      },
+      {
+        "es": "Ella fue finalmente reivindicada despues de anos.",
+        "ja": "彼女は数年後にようやく正当化された。"
+      },
+      {
+        "es": "La sentencia del tribunal reivindico su posicion.",
+        "ja": "裁判所の判決は彼の立場を正当化した。"
+      }
+    ]
+  },
+  {
+    "word": "justificar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "正当化する、保証する",
+    "pron": "フスティフィカール",
+    "examples": [
+      {
+        "es": "La situacion justifica una accion inmediata.",
+        "ja": "状況は即時の行動を正当化する。"
+      },
+      {
+        "es": "Este asunto justifica una investigacion adicional?",
+        "ja": "この問題はさらなる調査を正当化するか？"
+      },
+      {
+        "es": "Los resultados justifican una consideracion cuidadosa.",
+        "ja": "結果は慎重な検討を正当化する。"
+      }
+    ]
+  },
+  {
+    "word": "inadvertido",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "不注意な",
+    "pron": "インアドベルティド",
+    "examples": [
+      {
+        "es": "El error fue inadvertido.",
+        "ja": "そのエラーは不注意によるものだった。"
+      },
+      {
+        "es": "Ella cometio un error inadvertido.",
+        "ja": "彼女は不注意なミスをした。"
+      },
+      {
+        "es": "La divulgacion fue inadvertida.",
+        "ja": "情報開示は不注意によるものだった。"
+      }
+    ]
+  },
+  {
+    "word": "yuxtaponer",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "並置する",
+    "pron": "ユクスタポネール",
+    "examples": [
+      {
+        "es": "El artista yuxtapuso luz y oscuridad.",
+        "ja": "芸術家は光と闇を対比させた。"
+      },
+      {
+        "es": "El informe yuxtapone los dos enfoques.",
+        "ja": "報告書は2つのアプローチを対比している。"
+      },
+      {
+        "es": "Ella yuxtapuso tradicion con innovacion.",
+        "ja": "彼女は伝統と革新を並置した。"
+      }
+    ]
+  },
+  {
+    "word": "cuidadoso",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "精査、監視",
+    "pron": "クイダドソ",
+    "examples": [
+      {
+        "es": "La propuesta estuvo bajo escrutinio cuidadoso.",
+        "ja": "提案は厳密な精査を受けた。"
+      },
+      {
+        "es": "Su trabajo esta sujeto a escrutinio publico.",
+        "ja": "彼女の仕事は公の監視の対象だ。"
+      },
+      {
+        "es": "Los datos resistieron un escrutinio cuidadoso.",
+        "ja": "データは慎重な精査に耐えた。"
+      }
+    ]
+  },
+  {
+    "word": "desconocido",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "未知の、前例のない",
+    "pron": "デスコノシド",
+    "examples": [
+      {
+        "es": "Nadie lo habia visto antes; era completamente desconocido.",
+        "ja": "誰もそれを見たことがなかった。完全に未知だった。"
+      },
+      {
+        "es": "Un territorio desconocido para los exploradores.",
+        "ja": "探検家にとって未知の領域。"
+      },
+      {
+        "es": "El artista era completamente desconocido antes de su obra.",
+        "ja": "そのアーティストは作品の前は完全に無名だった。"
+      }
+    ]
+  },
+  {
+    "word": "sustancial",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "相当な",
+    "pron": "ススタンシアル",
+    "examples": [
+      {
+        "es": "Ha habido una mejora sustancial.",
+        "ja": "相当な改善があった。"
+      },
+      {
+        "es": "Ella recibio un aumento sustancial.",
+        "ja": "彼女は相当な昇給を受けた。"
+      },
+      {
+        "es": "El proyecto requiere una inversion sustancial.",
+        "ja": "プロジェクトには相当な投資が必要だ。"
+      }
+    ]
+  },
+  {
+    "word": "surgir",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "現れる",
+    "pron": "スルヒール",
+    "examples": [
+      {
+        "es": "Un nuevo lider surgio de la crisis.",
+        "ja": "危機から新しいリーダーが現れた。"
+      },
+      {
+        "es": "La verdad finalmente surgio.",
+        "ja": "真実がついに明らかになった。"
+      },
+      {
+        "es": "Nuevas tecnologias surgen constantemente.",
+        "ja": "新しい技術が絶えず現れている。"
+      }
+    ]
+  },
+  {
+    "word": "peculiar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "独特の",
+    "pron": "ペクリュリアール",
+    "examples": [
+      {
+        "es": "Ella tiene una forma peculiar de hablar.",
+        "ja": "彼女には独特の話し方がある。"
+      },
+      {
+        "es": "Habia un olor peculiar en la habitacion.",
+        "ja": "部屋には奇妙な匂いがした。"
+      },
+      {
+        "es": "Esta es una situacion peculiar.",
+        "ja": "これは独特な状況だ。"
+      }
+    ]
+  },
+  {
+    "word": "dedicar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "捧げる",
+    "pron": "デディカール",
+    "examples": [
+      {
+        "es": "Ella dedico su vida a la ciencia.",
+        "ja": "彼女は人生を科学に捧げた。"
+      },
+      {
+        "es": "El se dedico a su familia.",
+        "ja": "彼は家族に尽くした。"
+      },
+      {
+        "es": "Deberiamos dedicar mas tiempo a este proyecto.",
+        "ja": "このプロジェクトにもっと時間を捧げるべきだ。"
+      }
+    ]
+  },
+  {
+    "word": "comision",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "委員会、報酬",
+    "pron": "コミシオン",
+    "examples": [
+      {
+        "es": "Ella recibio una comision por la venta.",
+        "ja": "彼女は販売で報酬を受け取った。"
+      },
+      {
+        "es": "La comision investigo el problema.",
+        "ja": "委員会が問題を調査した。"
+      },
+      {
+        "es": "Gano una comision del cinco por ciento.",
+        "ja": "彼は5%の報酬を稼いだ。"
+      }
+    ]
+  },
+  {
+    "word": "cesar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "やめる",
+    "pron": "セサール",
+    "examples": [
+      {
+        "es": "La lluvia ceso al mediodia.",
+        "ja": "雨は昼にやんだ。"
+      },
+      {
+        "es": "Ella dejo de preocuparse por eso.",
+        "ja": "彼女はもう心配しなくなった。"
+      },
+      {
+        "es": "La produccion ceso debido a la huelga.",
+        "ja": "ストライキのため生産が中止された。"
+      }
+    ]
+  },
+  {
+    "word": "conflicto",
+    "lang": "es",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "衝突、対立",
+    "pron": "コンフリクト",
+    "examples": [
+      {
+        "es": "Hubo un conflicto entre los dos equipos.",
+        "ja": "2つのチームの間に対立があった。"
+      },
+      {
+        "es": "Ella intento evitar el conflicto.",
+        "ja": "彼女は対立を避けようとした。"
+      },
+      {
+        "es": "El conflicto se resolvio mediante el dialogo.",
+        "ja": "対立は対話を通じて解決した。"
+      }
+    ]
+  },
+  {
+    "word": "atribuir",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "帰する",
+    "pron": "アトリブイール",
+    "examples": [
+      {
+        "es": "Atribuyo su exito al trabajo duro.",
+        "ja": "彼女は成功を努力のおかげだと思っている。"
+      },
+      {
+        "es": "Podemos atribuir el retraso al mal clima.",
+        "ja": "遅延は悪天候のせいだ。"
+      },
+      {
+        "es": "El atribuye su salud al ejercicio regular.",
+        "ja": "彼は健康を規則的な運動のおかげだと思う。"
+      }
+    ]
+  },
+  {
+    "word": "convincente",
+    "lang": "es",
+    "level": "B1",
+    "pos": "adjective",
+    "meaning": "説得力のある",
+    "pron": "コンビンセンテ",
+    "examples": [
+      {
+        "es": "Ella hizo un argumento convincente.",
+        "ja": "彼女は説得力のある論理を展開した。"
+      },
+      {
+        "es": "El documental fue muy convincente.",
+        "ja": "ドキュメンタリーはとても説得力があった。"
+      },
+      {
+        "es": "Hay evidencia convincente en su contra.",
+        "ja": "彼に対する説得力のある証拠がある。"
+      }
+    ]
+  },
+  {
+    "word": "prosperar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "繁栄する",
+    "pron": "プロスペラール",
+    "examples": [
+      {
+        "es": "El negocio prospero bajo su liderazgo.",
+        "ja": "彼女のリーダーシップの下でビジネスが繁栄した。"
+      },
+      {
+        "es": "Las artes prosperaron durante ese periodo.",
+        "ja": "その時代に芸術が繁栄した。"
+      },
+      {
+        "es": "Ella prospero como escritora.",
+        "ja": "彼女は作家として活躍した。"
+      }
+    ]
+  },
+  {
+    "word": "anticipar",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "予想する",
+    "pron": "アンティシパール",
+    "examples": [
+      {
+        "es": "Anticipamos mucho interes.",
+        "ja": "多くの関心を予想している。"
+      },
+      {
+        "es": "Ella anticipo la pregunta.",
+        "ja": "彼女はその質問を予想していた。"
+      },
+      {
+        "es": "Anticipo algunos problemas.",
+        "ja": "いくつかの問題を予想する。"
+      }
+    ]
+  },
+  {
+    "word": "asumir",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "引き受ける",
+    "pron": "アスミール",
+    "examples": [
+      {
+        "es": "Ella asumio el cargo de directora.",
+        "ja": "彼女はディレクターの職に就いた。"
+      },
+      {
+        "es": "No asumas que tiene razon.",
+        "ja": "彼が正しいと仮定しないでください。"
+      },
+      {
+        "es": "Debemos asumir nuestra responsabilidad.",
+        "ja": "責任を引き受けるべきだ。"
+      }
+    ]
+  },
+  {
+    "word": "exigir",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "要求する",
+    "pron": "エクシヒール",
+    "examples": [
+      {
+        "es": "El trabajo exige paciencia.",
+        "ja": "この仕事は忍耐が必要だ。"
+      },
+      {
+        "es": "La situacion exige accion inmediata.",
+        "ja": "状況は即時の行動を要求する。"
+      },
+      {
+        "es": "Ella exige resultados.",
+        "ja": "彼女は結果を要求する。"
+      }
+    ]
+  },
+  {
+    "word": "emprender",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "着手する",
+    "pron": "エンプレンデール",
+    "examples": [
+      {
+        "es": "Ella emprendio un nuevo proyecto.",
+        "ja": "彼女は新しいプロジェクトに着手した。"
+      },
+      {
+        "es": "El decidio emprender su propio negocio.",
+        "ja": "彼は自分のビジネスを始めることにした。"
+      },
+      {
+        "es": "Vamos a emprender un viaje largo.",
+        "ja": "長い旅行に出発しよう。"
+      }
+    ]
+  },
+  {
+    "word": "exhaustivo",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "包括的な",
+    "pron": "エクサウスティボ",
+    "examples": [
+      {
+        "es": "Necesitamos un plan exhaustivo.",
+        "ja": "包括的な計画が必要だ。"
+      },
+      {
+        "es": "Ella escribio un informe exhaustivo.",
+        "ja": "彼女は包括的なレポートを書いた。"
+      },
+      {
+        "es": "La guia proporciona informacion exhaustiva.",
+        "ja": "ガイドは包括的な情報を提供している。"
+      }
+    ]
+  },
+  {
+    "word": "restriccion",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "制約、制限",
+    "pron": "レストリクシオン",
+    "examples": [
+      {
+        "es": "Las restricciones presupuestarias limitaron nuestras opciones.",
+        "ja": "予算の制約で選択肢が限られた。"
+      },
+      {
+        "es": "El tiempo es una restriccion importante.",
+        "ja": "時間は主要な制約だ。"
+      },
+      {
+        "es": "Debemos trabajar dentro de estas restricciones.",
+        "ja": "これらの制約の中で作業する必要がある。"
+      }
+    ]
+  },
+  {
+    "word": "deterioro",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "悪化、劣化",
+    "pron": "デテリオロ",
+    "examples": [
+      {
+        "es": "Su salud se ha deteriorado rapidamente.",
+        "ja": "彼の健康は急速に悪化した。"
+      },
+      {
+        "es": "La situacion economica continua deteriorandose.",
+        "ja": "経済状況は悪化し続けている。"
+      },
+      {
+        "es": "Las relaciones se han deteriorado.",
+        "ja": "関係が悪化した。"
+      }
+    ]
+  },
+  {
+    "word": "elaborado",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "入念な",
+    "pron": "エラボラド",
+    "examples": [
+      {
+        "es": "Ella hizo preparaciones elaboradas.",
+        "ja": "彼女は入念な準備をした。"
+      },
+      {
+        "es": "Podria elaborar sobre ese punto?",
+        "ja": "その点について詳しく説明してくれますか？"
+      },
+      {
+        "es": "La casa tenia decoraciones elaboradas.",
+        "ja": "家には入念な装飾があった。"
+      }
+    ]
+  },
+  {
+    "word": "superar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "超える",
+    "pron": "スペラール",
+    "examples": [
+      {
+        "es": "Los ingresos superaron las expectativas.",
+        "ja": "収益は期待を上回った。"
+      },
+      {
+        "es": "La temperatura supero los 40 grados.",
+        "ja": "気温は40度を超えた。"
+      },
+      {
+        "es": "No superes el limite de velocidad.",
+        "ja": "スピード制限を超えないでください。"
+      }
+    ]
+  },
+  {
+    "word": "facilitar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "促進する",
+    "pron": "ファシリタール",
+    "examples": [
+      {
+        "es": "La tecnologia facilita la comunicacion.",
+        "ja": "テクノロジーはコミュニケーションを促進する。"
+      },
+      {
+        "es": "Ella facilito el taller.",
+        "ja": "彼女はワークショップをファシリテートした。"
+      },
+      {
+        "es": "El nuevo sistema facilitara un procesamiento mas rapido.",
+        "ja": "新しいシステムはより速い処理を可能にする。"
+      }
+    ]
+  },
+  {
+    "word": "hipotesis",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "仮説",
+    "pron": "ヒポテシス",
+    "examples": [
+      {
+        "es": "La cientifica probo su hipotesis.",
+        "ja": "科学者は仮説をテストした。"
+      },
+      {
+        "es": "Necesitamos formar una hipotesis antes de experimentar.",
+        "ja": "実験の前に仮説を立てる必要がある。"
+      },
+      {
+        "es": "Los resultados apoyaron la hipotesis.",
+        "ja": "結果は仮説を支持した。"
+      }
+    ]
+  },
+  {
+    "word": "imperativo",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "不可欠な",
+    "pron": "インペラティボ",
+    "examples": [
+      {
+        "es": "Es imperativo que actuemos ahora.",
+        "ja": "今行動することが不可欠だ。"
+      },
+      {
+        "es": "Una accion inmediata es imperativa.",
+        "ja": "即時の行動が不可欠だ。"
+      },
+      {
+        "es": "Una comunicacion clara es imperativa.",
+        "ja": "明確なコミュニケーションは成功に不可欠だ。"
+      }
+    ]
+  },
+  {
+    "word": "inevitable",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "避けられない",
+    "pron": "イネビタブレ",
+    "examples": [
+      {
+        "es": "El cambio es inevitable.",
+        "ja": "変化は避けられない。"
+      },
+      {
+        "es": "El conflicto era inevitable.",
+        "ja": "衝突は避けられなかった。"
+      },
+      {
+        "es": "Era inevitable que los precios subieran.",
+        "ja": "価格上昇は避けられなかった。"
+      }
+    ]
+  },
+  {
+    "word": "infraestructura",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "インフラ",
+    "pron": "インフラエストラクチュラ",
+    "examples": [
+      {
+        "es": "El pais necesita mejor infraestructura.",
+        "ja": "その国はより良いインフラが必要だ。"
+      },
+      {
+        "es": "La inversion en infraestructura es crucial.",
+        "ja": "インフラ投資は重要だ。"
+      },
+      {
+        "es": "La infraestructura digital esta mejorando.",
+        "ja": "デジタルインフラは改善している。"
+      }
+    ]
+  },
+  {
+    "word": "legitimo",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "正当な",
+    "pron": "レヒティモ",
+    "examples": [
+      {
+        "es": "Ella tiene una preocupacion legitima.",
+        "ja": "彼女には正当な懸念がある。"
+      },
+      {
+        "es": "Es este un negocio legitimo?",
+        "ja": "これは正当なビジネスですか？"
+      },
+      {
+        "es": "Hizo una pregunta legitima.",
+        "ja": "彼は正当な質問をした。"
+      }
+    ]
+  },
+  {
+    "word": "merito",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "長所、功績",
+    "pron": "メリト",
+    "examples": [
+      {
+        "es": "Cada propuesta tiene sus meritos.",
+        "ja": "各提案には長所がある。"
+      },
+      {
+        "es": "La idea tiene cierto merito.",
+        "ja": "そのアイデアには長所がある。"
+      },
+      {
+        "es": "Deberiamos evaluar la propuesta por sus meritos.",
+        "ja": "提案をその長所で評価すべきだ。"
+      }
+    ]
+  },
+  {
+    "word": "fenomeno",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "現象",
+    "pron": "フェノメノ",
+    "examples": [
+      {
+        "es": "El calentamiento global es un fenomeno conocido.",
+        "ja": "地球温暖化はよく知られた現象だ。"
+      },
+      {
+        "es": "El fenomeno puede ser explicado por la ciencia.",
+        "ja": "この現象は科学で説明できる。"
+      },
+      {
+        "es": "Las redes sociales son un fenomeno nuevo.",
+        "ja": "ソーシャルメディアは新しい現象だ。"
+      }
+    ]
+  },
+  {
+    "word": "notable",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "注目すべき",
+    "pron": "ノタブレ",
+    "examples": [
+      {
+        "es": "Ha habido una mejora notable.",
+        "ja": "注目すべき改善があった。"
+      },
+      {
+        "es": "Ella es una cientifica notable.",
+        "ja": "彼女は注目すべき科学者だ。"
+      },
+      {
+        "es": "El proyecto tuvo varios logros notables.",
+        "ja": "プロジェクトには注目すべき成果があった。"
+      }
+    ]
+  },
+  {
+    "word": "prevaleciente",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "普及している",
+    "pron": "プレバレシエンテ",
+    "examples": [
+      {
+        "es": "Esta enfermedad es prevaleciente en regiones tropicales.",
+        "ja": "この病気は熱帯地域で普及している。"
+      },
+      {
+        "es": "Los smartphones son prevalecientes entre los jovenes.",
+        "ja": "スマホは若者の間で普及している。"
+      },
+      {
+        "es": "Las compras en linea son cada vez mas prevalecientes.",
+        "ja": "オンラインショッピングはますます普及している。"
+      }
+    ]
+  },
+  {
+    "word": "potencial",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "将来の、潜在的な",
+    "pron": "ポテンシアル",
+    "examples": [
+      {
+        "es": "Se reunio con clientes potenciales.",
+        "ja": "将来の顧客と会った。"
+      },
+      {
+        "es": "Estudiantes potenciales visitaron el campus.",
+        "ja": "志願者がキャンパスを訪問した。"
+      },
+      {
+        "es": "Cuales son los beneficios para los empleados potenciales?",
+        "ja": "将来の従業員へのメリットは何ですか？"
+      }
+    ]
+  },
+  {
+    "word": "renuente",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "消極的な",
+    "pron": "レヌエンテ",
+    "examples": [
+      {
+        "es": "Ella era renuente a cambiar de opinion.",
+        "ja": "彼女は考えを変えるのに消極的だった。"
+      },
+      {
+        "es": "El es renuente a pedir ayuda.",
+        "ja": "彼は助けを求めるのをためらう。"
+      },
+      {
+        "es": "Estaban renuentes a aceptar la oferta.",
+        "ja": "彼らはオファーを受け入れるのをためらった。"
+      }
+    ]
+  },
+  {
+    "word": "examinar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "精査する",
+    "pron": "エクサミナール",
+    "examples": [
+      {
+        "es": "El comite examinara la propuesta.",
+        "ja": "委員会は提案を精査する。"
+      },
+      {
+        "es": "Ella examino cada detalle del contrato.",
+        "ja": "彼女は契約のすべての詳細を精査した。"
+      },
+      {
+        "es": "La evidencia fue examinada cuidadosamente.",
+        "ja": "証拠は慎重に精査された。"
+      }
+    ]
+  },
+  {
+    "word": "simultaneamente",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adverb",
+    "meaning": "同時に",
+    "pron": "シムルタネアメンテ",
+    "examples": [
+      {
+        "es": "Los eventos ocurrieron simultaneamente.",
+        "ja": "出来事は同時に起こった。"
+      },
+      {
+        "es": "Ella traduo simultaneamente durante la reunion.",
+        "ja": "彼女は会議中に同時通訳した。"
+      },
+      {
+        "es": "Ambos proyectos se desarrollaron simultaneamente.",
+        "ja": "両方のプロジェクトは同時に開発された。"
+      }
+    ]
+  },
+  {
+    "word": "especular",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "推測する",
+    "pron": "スペクラール",
+    "examples": [
+      {
+        "es": "Solo podemos especular sobre la causa.",
+        "ja": "原因について推測することしかできない。"
+      },
+      {
+        "es": "Ella especulo que el mercado se recuperaria.",
+        "ja": "彼女は市場が回復すると推測した。"
+      },
+      {
+        "es": "Es inutil especular sin evidencia.",
+        "ja": "証拠なしに推測するのは無意味だ。"
+      }
+    ]
+  },
+  {
+    "word": "posterior",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "その後の",
+    "pron": "ポステリオール",
+    "examples": [
+      {
+        "es": "Eventos posteriores probaron que ella tenia razon.",
+        "ja": "その後の出来事は彼女が正しかったことを証明した。"
+      },
+      {
+        "es": "La reunion inicial y las discusiones posteriores fueron productivas.",
+        "ja": "最初の会議とその後の議論は生産的だった。"
+      },
+      {
+        "es": "La investigacion posterior confirmo los hallazgos.",
+        "ja": "その後の研究は発見を確認した。"
+      }
+    ]
+  },
+  {
+    "word": "enorme",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "莫大な",
+    "pron": "エノルメ",
+    "examples": [
+      {
+        "es": "Ella hizo un esfuerzo enorme.",
+        "ja": "彼女は莫大な努力をした。"
+      },
+      {
+        "es": "El proyecto fue un exito enorme.",
+        "ja": "プロジェクトは大成功だった。"
+      },
+      {
+        "es": "Ha habido un cambio enorme.",
+        "ja": "莫大な変化があった。"
+      }
+    ]
+  },
+  {
+    "word": "socavar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "弱める、損なう",
+    "pron": "ソカバール",
+    "examples": [
+      {
+        "es": "Su comportamiento socavo nuestra confianza.",
+        "ja": "彼の行動は信頼を損なった。"
+      },
+      {
+        "es": "El escandalo socavo la reputacion de la empresa.",
+        "ja": "スキャンダルは会社の評判を損なった。"
+      },
+      {
+        "es": "No dejes que la critica socave tu confianza.",
+        "ja": "批判で自信を損なわせないでください。"
+      }
+    ]
+  },
+  {
+    "word": "vulnerable",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "脆弱な",
+    "pron": "ブルネラブレ",
+    "examples": [
+      {
+        "es": "Los ninos son vulnerables a las enfermedades.",
+        "ja": "子供たちは病気に脆弱だ。"
+      },
+      {
+        "es": "El sistema es vulnerable a los ciberataques.",
+        "ja": "システムはサイバー攻撃に脆弱だ。"
+      },
+      {
+        "es": "Ella se sintio vulnerable despues del incidente.",
+        "ja": "彼女は事件後、脆弱に感じた。"
+      }
+    ]
+  },
+  {
+    "word": "aliviar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "軽減する",
+    "pron": "アリビアール",
+    "examples": [
+      {
+        "es": "La medicina puede aliviar el dolor.",
+        "ja": "薬は痛みを軽減できる。"
+      },
+      {
+        "es": "Se introdujeron nuevas politicas para aliviar la pobreza.",
+        "ja": "貧困を軽減するために新政策が導入された。"
+      },
+      {
+        "es": "El ejercicio ayuda a aliviar el estres.",
+        "ja": "運動はストレスの軽減に役立つ。"
+      }
+    ]
+  },
+  {
+    "word": "ambiguo",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "曖昧な",
+    "pron": "アンビグオ",
+    "examples": [
+      {
+        "es": "Las instrucciones eran ambiguas.",
+        "ja": "説明は曖昧だった。"
+      },
+      {
+        "es": "Su respuesta fue deliberadamente ambigua.",
+        "ja": "彼の回答は意図的に曖昧だった。"
+      },
+      {
+        "es": "La ley sobre este asunto es ambigua.",
+        "ja": "この問題の法律は曖昧だ。"
+      }
+    ]
+  },
+  {
+    "word": "coherente",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "一貫した",
+    "pron": "コエレンテ",
+    "examples": [
+      {
+        "es": "Ella presento un argumento coherente.",
+        "ja": "彼女は一貫した論理を提示した。"
+      },
+      {
+        "es": "Su historia no fue coherente.",
+        "ja": "彼の話は一貫していなかった。"
+      },
+      {
+        "es": "Necesitamos una estrategia coherente.",
+        "ja": "一貫した戦略が必要だ。"
+      }
+    ]
+  },
+  {
+    "word": "compensar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "補償する",
+    "pron": "コンペンサール",
+    "examples": [
+      {
+        "es": "La empresa compenso a las victimas.",
+        "ja": "会社は被害者に補償した。"
+      },
+      {
+        "es": "El trabajo duro compensa la falta de talento.",
+        "ja": "努力は才能の不足を埋め合わせる。"
+      },
+      {
+        "es": "Fue compensada por sus horas extras.",
+        "ja": "彼女は残業の補償を受けた。"
+      }
+    ]
+  },
+  {
+    "word": "contemplar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "熟考する",
+    "pron": "コンテンプラール",
+    "examples": [
+      {
+        "es": "Ella contemplo su futura carrera.",
+        "ja": "彼女は将来のキャリアを熟考した。"
+      },
+      {
+        "es": "El contemplo dejar su trabajo.",
+        "ja": "彼は仕事を辞めることを考えた。"
+      },
+      {
+        "es": "Necesito tiempo para contemplar esta decision.",
+        "ja": "この決定について熟考する時間が必要だ。"
+      }
+    ]
+  },
+  {
+    "word": "enganiar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "騙す",
+    "pron": "エンガニャール",
+    "examples": [
+      {
+        "es": "No intentes enganiarme.",
+        "ja": "私を騙そうとしないでください。"
+      },
+      {
+        "es": "Ella se dio cuenta de que habia sido enganada.",
+        "ja": "彼女は騙されていたことに気づいた。"
+      },
+      {
+        "es": "Las apariencias pueden enganar.",
+        "ja": "見かけに騙されることがある。"
+      }
+    ]
+  },
+  {
+    "word": "discrepancia",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "不一致",
+    "pron": "ディスクレパンシア",
+    "examples": [
+      {
+        "es": "Hay una discrepancia en los numeros.",
+        "ja": "数字に不一致がある。"
+      },
+      {
+        "es": "Ella noto una discrepancia entre los dos informes.",
+        "ja": "彼女は2つのレポートの不一致に気づいた。"
+      },
+      {
+        "es": "Necesitamos investigar la discrepancia.",
+        "ja": "不一致を調査する必要がある。"
+      }
+    ]
+  },
+  {
+    "word": "abarcar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "包含する",
+    "pron": "アバルカール",
+    "examples": [
+      {
+        "es": "El curso abarca muchos temas.",
+        "ja": "コースには多くのトピックが含まれる。"
+      },
+      {
+        "es": "Sus responsabilidades abarcan la gestion de proyectos.",
+        "ja": "彼女の責任にはプロジェクト管理が含まれる。"
+      },
+      {
+        "es": "El plan abarca objetivos a corto y largo plazo.",
+        "ja": "計画には短期と長期の目標が含まれる。"
+      }
+    ]
+  },
+  {
+    "word": "respaldar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "承認する、支持する",
+    "pron": "レスパルダール",
+    "examples": [
+      {
+        "es": "El comite respaldo la propuesta.",
+        "ja": "委員会は提案を承認した。"
+      },
+      {
+        "es": "Ella respaldo la nueva politica.",
+        "ja": "彼女は新しい政策を支持した。"
+      },
+      {
+        "es": "El famoso respaldo el producto.",
+        "ja": "有名人が製品を推薦した。"
+      }
+    ]
+  },
+  {
+    "word": "factible",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "実行可能な",
+    "pron": "ファクシブレ",
+    "examples": [
+      {
+        "es": "Es factible este plan?",
+        "ja": "この計画は実行可能ですか？"
+      },
+      {
+        "es": "Necesitamos encontrar una solucion factible.",
+        "ja": "実行可能な解決策を見つける必要がある。"
+      },
+      {
+        "es": "El proyecto resulto ser factible.",
+        "ja": "プロジェクトは実行可能であることが分かった。"
+      }
+    ]
+  },
+  {
+    "word": "jerarquia",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "階層",
+    "pron": "ヘラルキア",
+    "examples": [
+      {
+        "es": "La empresa tiene una jerarquia estricta.",
+        "ja": "会社には厳格な階層がある。"
+      },
+      {
+        "es": "Ella se movio rapidamente por la jerarquia.",
+        "ja": "彼女はすぐに階層を上った。"
+      },
+      {
+        "es": "Entender la jerarquia es importante.",
+        "ja": "階層を理解することが重要だ。"
+      }
+    ]
+  },
+  {
+    "word": "impedir",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "妨げる",
+    "pron": "インペディール",
+    "examples": [
+      {
+        "es": "El mal clima impidio nuestro progreso.",
+        "ja": "悪天候が進行を妨げた。"
+      },
+      {
+        "es": "La burocracia puede impedir la innovacion.",
+        "ja": "官僚主義はイノベーションを妨げる。"
+      },
+      {
+        "es": "Nada impedira nuestra determinacion.",
+        "ja": "何も決意を妨げない。"
+      }
+    ]
+  },
+  {
+    "word": "intrinseco",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "本質的な",
+    "pron": "イントリンセコ",
+    "examples": [
+      {
+        "es": "Ella cree en el valor intrinseco de la educacion.",
+        "ja": "彼女は教育の本質的な価値を信じている。"
+      },
+      {
+        "es": "El trabajo tiene recompensas intrinsecas.",
+        "ja": "仕事には本質的な報酬がある。"
+      },
+      {
+        "es": "Estas son propiedades intrinsecas del material.",
+        "ja": "これらは素材の本質的な特性だ。"
+      }
+    ]
+  },
+  {
+    "word": "ordinario",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "平凡な",
+    "pron": "オルディナリオ",
+    "examples": [
+      {
+        "es": "Estaba cansada de las tareas ordinarias.",
+        "ja": "彼女は平凡な日常の作業に疲れていた。"
+      },
+      {
+        "es": "Incluso las actividades ordinarias pueden ser significativas.",
+        "ja": "平凡な活動も意味を持つことがある。"
+      },
+      {
+        "es": "Intento agregar creatividad a las tareas ordinarias.",
+        "ja": "彼は平凡な家事に創造性を加えようとした。"
+      }
+    ]
+  },
+  {
+    "word": "precario",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "不安定な",
+    "pron": "プレカリオ",
+    "examples": [
+      {
+        "es": "Su situacion financiera era precaria.",
+        "ja": "彼の財政状況は不安定だった。"
+      },
+      {
+        "es": "La escalera estaba en una posicion precaria.",
+        "ja": "梯子は不安定な位置にあった。"
+      },
+      {
+        "es": "El futuro de la empresa se ve precario.",
+        "ja": "会社の将来は不安定に見える。"
+      }
+    ]
+  },
+  {
+    "word": "pragmatico",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "実用的な",
+    "pron": "プラグマティコ",
+    "examples": [
+      {
+        "es": "Necesitamos un enfoque pragmatico.",
+        "ja": "実用的なアプローチが必要だ。"
+      },
+      {
+        "es": "Ella es una lider pragmatica.",
+        "ja": "彼女は現実的なリーダーだ。"
+      },
+      {
+        "es": "La decision se baso en consideraciones pragmaticas.",
+        "ja": "決定は現実的な考慮に基づいていた。"
+      }
+    ]
+  },
+  {
+    "word": "rectificar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "修正する",
+    "pron": "レクティフィカール",
+    "examples": [
+      {
+        "es": "Necesitamos rectificar el error.",
+        "ja": "エラーを修正する必要がある。"
+      },
+      {
+        "es": "Ella prometio rectificar la situacion.",
+        "ja": "彼女は状況を修正すると約束した。"
+      },
+      {
+        "es": "El problema fue rectificado rapidamente.",
+        "ja": "問題はすぐに修正された。"
+      }
+    ]
+  },
+  {
+    "word": "resiliente",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "回復力のある",
+    "pron": "レシリエンテ",
+    "examples": [
+      {
+        "es": "Los ninos son notablemente resilientes.",
+        "ja": "子供たちは驚くほど回復力がある。"
+      },
+      {
+        "es": "La economia ha demostrado ser resiliente.",
+        "ja": "経済は回復力があることが証明された。"
+      },
+      {
+        "es": "Ella es una persona resiliente.",
+        "ja": "彼女は回復力のある人だ。"
+      }
+    ]
+  },
+  {
+    "word": "sustentar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "裏付ける",
+    "pron": "スステンタール",
+    "examples": [
+      {
+        "es": "Puede sustentar sus afirmaciones?",
+        "ja": "主張を実証できますか？"
+      },
+      {
+        "es": "La evidencia sustenta la teoria.",
+        "ja": "証拠は理論を裏付けている。"
+      },
+      {
+        "es": "Ella proporciono datos para sustentar su argumento.",
+        "ja": "彼女は主張を裏付けるデータを提供した。"
+      }
+    ]
+  },
+  {
+    "word": "versatil",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "多才な",
+    "pron": "ベルサティール",
+    "examples": [
+      {
+        "es": "Ella es una artista versatil.",
+        "ja": "彼女は多才なアーティストだ。"
+      },
+      {
+        "es": "Esta es una herramienta versatil.",
+        "ja": "これは多用途ツールだ。"
+      },
+      {
+        "es": "Demostro ser un jugador versatil.",
+        "ja": "彼は多才な選手であることが分かった。"
+      }
+    ]
+  },
+  {
+    "word": "resistir",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "耐える",
+    "pron": "レシスティール",
+    "examples": [
+      {
+        "es": "El edificio puede resistir terremotos.",
+        "ja": "その建物は地震に耐えることができる。"
+      },
+      {
+        "es": "Ella no pudo resistir la presion.",
+        "ja": "彼女は圧力に耐えられなかった。"
+      },
+      {
+        "es": "El material resiste temperaturas extremas.",
+        "ja": "その素材は極端な温度に耐える。"
+      }
+    ]
+  },
+  {
+    "word": "esfuerzo",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "努力",
+    "pron": "エスフェルソ",
+    "examples": [
+      {
+        "es": "Deberiamos apoyar los esfuerzos cientificos.",
+        "ja": "科学的努力を支援すべきだ。"
+      },
+      {
+        "es": "El esfuerzo requiere dedicacion.",
+        "ja": "その事業には献身が必要だ。"
+      },
+      {
+        "es": "Ella hizo todo esfuerzo posible para tener exito.",
+        "ja": "彼女は成功のためにあらゆる努力をした。"
+      }
+    ]
+  },
+  {
+    "word": "fluctuar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "変動する",
+    "pron": "フルクトゥアール",
+    "examples": [
+      {
+        "es": "Los precios fluctuan dependiendo de la demanda.",
+        "ja": "価格は需要に応じて変動する。"
+      },
+      {
+        "es": "Su peso ha estado fluctuando.",
+        "ja": "彼女の体重が変動している。"
+      },
+      {
+        "es": "La bolsa fluctuo durante todo el dia.",
+        "ja": "株価は一日中変動した。"
+      }
+    ]
+  },
+  {
+    "word": "indigena",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "先住民の",
+    "pron": "インディヘナ",
+    "examples": [
+      {
+        "es": "Los pueblos indigenas tienen una cultura rica.",
+        "ja": "先住民には豊かな文化がある。"
+      },
+      {
+        "es": "Esta planta es indigena de la region.",
+        "ja": "この植物はこの地域に固有だ。"
+      },
+      {
+        "es": "Debemos respetar los derechos indigenas.",
+        "ja": "先住民の権利を尊重しなければならない。"
+      }
+    ]
+  },
+  {
+    "word": "excluir",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "排除する",
+    "pron": "エスクルイール",
+    "examples": [
+      {
+        "es": "El mal clima excluyo el evento al aire libre.",
+        "ja": "悪天候が屋外イベントを妨げた。"
+      },
+      {
+        "es": "Esto no excluye una investigacion adicional.",
+        "ja": "これはさらなる調査を排除しない。"
+      },
+      {
+        "es": "Las restricciones financieras excluyeron la expansion.",
+        "ja": "財政的制約が拡大を妨げた。"
+      }
+    ]
+  },
+  {
+    "word": "repercusion",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "波及効果",
+    "pron": "レペルクシオン",
+    "examples": [
+      {
+        "es": "La decision tuvo serias repercusiones.",
+        "ja": "その決定は深刻な波及効果があった。"
+      },
+      {
+        "es": "Debemos considerar las repercusiones a largo plazo.",
+        "ja": "長期的な波及効果を考慮しなければならない。"
+      },
+      {
+        "es": "El escandalo tuvo repercusiones politicas.",
+        "ja": "スキャンダルは政治的な波及効果があった。"
+      }
+    ]
+  },
+  {
+    "word": "articular",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "明確に述べる",
+    "pron": "アルティクラール",
+    "examples": [
+      {
+        "es": "Ella articulo sus ideas claramente.",
+        "ja": "彼女は自分の考えを明確に述べた。"
+      },
+      {
+        "es": "El no pudo articular sus sentimientos.",
+        "ja": "彼は自分の感情を言葉にできなかった。"
+      },
+      {
+        "es": "El informe articula los principales problemas.",
+        "ja": "報告書は主要な問題を明確に述べている。"
+      }
+    ]
+  },
+  {
+    "word": "catalizador",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "触媒",
+    "pron": "カタリザドール",
+    "examples": [
+      {
+        "es": "El evento fue un catalizador para el cambio.",
+        "ja": "その出来事は変化の触媒となった。"
+      },
+      {
+        "es": "Ella sirvio como catalizador para la innovacion.",
+        "ja": "彼女はイノベーションの促進要因となった。"
+      },
+      {
+        "es": "La nueva politica actuo como catalizador para el crecimiento.",
+        "ja": "新政策は成長の触媒として機能した。"
+      }
+    ]
+  },
+  {
+    "word": "consenso",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "合意、総意",
+    "pron": "コンセンソ",
+    "examples": [
+      {
+        "es": "Llegamos a un consenso sobre el tema.",
+        "ja": "その問題について合意に達した。"
+      },
+      {
+        "es": "Hay un consenso creciente sobre el cambio climatico.",
+        "ja": "気候変動について総意が高まっている。"
+      },
+      {
+        "es": "Construir consenso lleva tiempo.",
+        "ja": "合意を築くには時間がかかる。"
+      }
+    ]
+  },
+  {
+    "word": "disuadir",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "思いとどまらせる",
+    "pron": "ディスアディール",
+    "examples": [
+      {
+        "es": "El precio alto no disuadio a los clientes.",
+        "ja": "高い価格は顧客を妨げなかった。"
+      },
+      {
+        "es": "Las leyes estrictas disuaden el crimen.",
+        "ja": "厳しい法律は犯罪を抑止する。"
+      },
+      {
+        "es": "Nada pudo disuadirla de su objetivo.",
+        "ja": "何も彼女を目的から思いとどまらせることはできなかった。"
+      }
+    ]
+  },
+  {
+    "word": "disposicion",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "性質、気性",
+    "pron": "ディスポシシオン",
+    "examples": [
+      {
+        "es": "Ella tiene una disposicion alegre.",
+        "ja": "彼女は明るい性格だ。"
+      },
+      {
+        "es": "Su disposicion hacia el proyecto fue positiva.",
+        "ja": "彼のプロジェクトに対する姿勢は前向きだった。"
+      },
+      {
+        "es": "El tribunal hizo una disposicion final del caso.",
+        "ja": "裁判所は事件の最終決定を下した。"
+      }
+    ]
+  },
+  {
+    "word": "mitigar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "緩和する",
+    "pron": "ミティガール",
+    "examples": [
+      {
+        "es": "Se tomaron medidas para mitigar el dano.",
+        "ja": "被害を緩和する措置が取られた。"
+      },
+      {
+        "es": "Necesitamos mitigar los riesgos.",
+        "ja": "リスクを緩和する必要がある。"
+      },
+      {
+        "es": "Plantar arboles ayuda a mitigar el cambio climatico.",
+        "ja": "植林は気候変動の緩和に役立つ。"
+      }
+    ]
+  },
+  {
+    "word": "cultivar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "育てる",
+    "pron": "クルティバール",
+    "examples": [
+      {
+        "es": "Ella cultivo su talento durante muchos anos.",
+        "ja": "彼女は長年才能を育てた。"
+      },
+      {
+        "es": "Los padres deberian cultivar la creatividad de sus hijos.",
+        "ja": "親は子供の創造力を育むべきだ。"
+      },
+      {
+        "es": "La empresa cultiva una cultura de innovacion.",
+        "ja": "会社はイノベーションの文化を育んでいる。"
+      }
+    ]
+  },
+  {
+    "word": "reunir",
+    "lang": "es",
+    "level": "B1",
+    "pos": "verb",
+    "meaning": "集める、集まる",
+    "pron": "レウニール",
+    "examples": [
+      {
+        "es": "Necesitamos reunir mas informacion.",
+        "ja": "もっと情報を集める必要がある。"
+      },
+      {
+        "es": "Ella reunio a todos en la sala.",
+        "ja": "彼女は全員を部屋に集めた。"
+      },
+      {
+        "es": "La familia se reunio para Navidad.",
+        "ja": "家族はクリスマスに集まった。"
+      }
+    ]
+  },
+  {
+    "word": "auspiciar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "後援する",
+    "pron": "アウスピシアール",
+    "examples": [
+      {
+        "es": "El gobierno auspicio el evento.",
+        "ja": "政府はそのイベントを後援した。"
+      },
+      {
+        "es": "La empresa auspicio el proyecto cultural.",
+        "ja": "会社は文化プロジェクトを支援した。"
+      },
+      {
+        "es": "El festival fue auspiciado por varias organizaciones.",
+        "ja": "フェスティバルは複数の組織の後援を受けた。"
+      }
+    ]
+  },
+  {
+    "word": "desgaste",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "摩耗、消耗",
+    "pron": "デスガステ",
+    "examples": [
+      {
+        "es": "El desgaste del equipo es normal.",
+        "ja": "機器の摩耗は正常だ。"
+      },
+      {
+        "es": "Hay un desgaste emocional considerable.",
+        "ja": "感情的な消耗がかなりある。"
+      },
+      {
+        "es": "El desgaste de la carretera es visible.",
+        "ja": "道路の摩耗が見える。"
+      }
+    ]
+  },
+  {
+    "word": "disenar",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "設計する",
+    "pron": "ディセニャール",
+    "examples": [
+      {
+        "es": "Ella diseno una pagina web hermosa.",
+        "ja": "彼女は美しいウェブページを設計した。"
+      },
+      {
+        "es": "El arquitecto diseno el edificio.",
+        "ja": "建築家が建物を設計した。"
+      },
+      {
+        "es": "Necesitamos disenar una estrategia mejor.",
+        "ja": "より良い戦略を設計する必要がある。"
+      }
+    ]
+  },
+  {
+    "word": "perenne",
+    "lang": "es",
+    "level": "B2",
+    "pos": "adjective",
+    "meaning": "永続的な、常緑の",
+    "pron": "ペレネ",
+    "examples": [
+      {
+        "es": "Es un problema perenne en la region.",
+        "ja": "それはその地域の永続的な問題だ。"
+      },
+      {
+        "es": "La planta es de hoja perenne.",
+        "ja": "その植物は常緑樹だ。"
+      },
+      {
+        "es": "Buscan una solucion perenne.",
+        "ja": "彼らは永続的な解決策を探している。"
+      }
+    ]
+  },
+  {
+    "word": "rebatir",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "反論する",
+    "pron": "レバティール",
+    "examples": [
+      {
+        "es": "Ella rebatio los argumentos del oponente.",
+        "ja": "彼女は相手の論点に反論した。"
+      },
+      {
+        "es": "No fue capaz de rebatir la teoria.",
+        "ja": "彼はその理論に反論できなかった。"
+      },
+      {
+        "es": "El abogado rebatio cada acusacion.",
+        "ja": "弁護士はすべての告発に反論した。"
+      }
+    ]
+  },
+  {
+    "word": "desahucio",
+    "lang": "es",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "立ち退き",
+    "pron": "デサウシオ",
+    "examples": [
+      {
+        "es": "La familia enfrento un desahucio.",
+        "ja": "家族は立ち退きに直面した。"
+      },
+      {
+        "es": "El desahucio fue ordenado por el juez.",
+        "ja": "立ち退きは裁判官によって命じられた。"
+      },
+      {
+        "es": "Las leyes de desahucio varian por region.",
+        "ja": "立ち退きの法律は地域によって異なる。"
+      }
+    ]
+  },
+  {
+    "word": "incautarse",
+    "lang": "es",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "押収する、没収する",
+    "pron": "インカウタールセ",
+    "examples": [
+      {
+        "es": "La policia se incauto de los bienes.",
+        "ja": "警察は財産を押収した。"
+      },
+      {
+        "es": "Se incautaron las drogas en la operacion.",
+        "ja": "作戦で麻薬が没収された。"
+      },
+      {
+        "es": "El juez ordeno incautarse de los documentos.",
+        "ja": "裁判官は文書の押収を命じた。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,5522 @@
+[
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'good morning' en español?",
+    "options": [
+      {
+        "text": "Buenos días",
+        "correct": true
+      },
+      {
+        "text": "Buenas noches",
+        "correct": false
+      },
+      {
+        "text": "Buenas tardes",
+        "correct": false
+      },
+      {
+        "text": "Buen provecho",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'good morning' はどう言いますか？\n【選択肢和訳】A: Buenos días（おはようございます） B: Buenas noches（おやすみなさい） C: Buenas tardes（こんにちは（午後）） D: Buen provecho（召し上がれ）\n【正解】Buenos días\n【ポイント】朝の挨拶は Buenos días。午後は Buenas tardes、夜は Buenas noches。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'good afternoon' en español?",
+    "options": [
+      {
+        "text": "Buenas tardes",
+        "correct": true
+      },
+      {
+        "text": "Buenos días",
+        "correct": false
+      },
+      {
+        "text": "Buenas noches",
+        "correct": false
+      },
+      {
+        "text": "Buen viaje",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'good afternoon' はどう言いますか？\n【選択肢和訳】A: Buenas tardes（こんにちは（午後）） B: Buenos días（おはようございます） C: Buenas noches（おやすみなさい） D: Buen viaje（良い旅を）\n【正解】Buenas tardes\n【ポイント】午後の挨拶は Buenas tardes。12時頃から日暮れまで使います。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'good night' en español?",
+    "options": [
+      {
+        "text": "Buenas noches",
+        "correct": true
+      },
+      {
+        "text": "Buenos días",
+        "correct": false
+      },
+      {
+        "text": "Buenas tardes",
+        "correct": false
+      },
+      {
+        "text": "Buen descanso",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'good night' はどう言いますか？\n【選択肢和訳】A: Buenas noches（おやすみなさい） B: Buenos días（おはようございます） C: Buenas tardes（こんにちは（午後）） D: Buen descanso（おやすみ）\n【正解】Buenas noches\n【ポイント】夜の挨拶と就寝時の挨拶の両方に Buenas noches。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'goodbye' en español?",
+    "options": [
+      {
+        "text": "Adiós",
+        "correct": true
+      },
+      {
+        "text": "Hola",
+        "correct": false
+      },
+      {
+        "text": "Buenas noches",
+        "correct": false
+      },
+      {
+        "text": "Por favor",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'goodbye' はどう言いますか？\n【選択肢和訳】A: Adiós（さようなら） B: Hola（こんにちは） C: Buenas noches（おやすみなさい） D: Por favor（お願いします）\n【正解】Adiós\n【ポイント】Adiós は「さようなら」。カジュアルなら Hasta luego。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'thank you' en español?",
+    "options": [
+      {
+        "text": "Gracias",
+        "correct": true
+      },
+      {
+        "text": "De nada",
+        "correct": false
+      },
+      {
+        "text": "Por favor",
+        "correct": false
+      },
+      {
+        "text": "Perdón",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'thank you' はどう言いますか？\n【選択肢和訳】A: Gracias（ありがとう） B: De nada（どういたしまして） C: Por favor（お願いします） D: Perdón（すみません）\n【正解】Gracias\n【ポイント】Gracias = ありがとう。De nada = どういたしまして。Por favor = お願いします。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'please' en español?",
+    "options": [
+      {
+        "text": "por favor",
+        "correct": true
+      },
+      {
+        "text": "perdón",
+        "correct": false
+      },
+      {
+        "text": "gracias",
+        "correct": false
+      },
+      {
+        "text": "de nada",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'please' はどう言いますか？\n【選択肢和訳】A: por favor（お願いします） B: perdón（すみません） C: gracias（ありがとう） D: de nada（どういたしまして）\n【正解】por favor\n【ポイント】por favor = お願いします/どうぞ。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'excuse me' en español?",
+    "options": [
+      {
+        "text": "Perdón",
+        "correct": true
+      },
+      {
+        "text": "Gracias",
+        "correct": false
+      },
+      {
+        "text": "Hola",
+        "correct": false
+      },
+      {
+        "text": "Adiós",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'excuse me' はどう言いますか？\n【選択肢和訳】A: Perdón（すみません） B: Gracias（ありがとう） C: Hola（こんにちは） D: Adiós（さようなら）\n【正解】Perdón\n【ポイント】Perdón = すみません。Disculpe はより丁寧。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'How are you?' (formal)?",
+    "options": [
+      {
+        "text": "¿Cómo está usted?",
+        "correct": true
+      },
+      {
+        "text": "¿Cómo estás?",
+        "correct": false
+      },
+      {
+        "text": "¿Qué tal?",
+        "correct": false
+      },
+      {
+        "text": "¿Quién es usted?",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'How are you?'（丁寧）はどう言いますか？\n【選択肢和訳】A: ¿Cómo está usted?（お元気ですか？（丁寧）） B: ¿Cómo estás?（元気？（カジュアル）） C: ¿Qué tal?（調子はどう？） D: ¿Quién es usted?（あなたは誰ですか？）\n【正解】¿Cómo está usted?\n【ポイント】丁寧形は ¿Cómo está usted?。友達には ¿Cómo estás?"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'What is your name?' (informal)?",
+    "options": [
+      {
+        "text": "¿Cómo te llamas?",
+        "correct": true
+      },
+      {
+        "text": "¿Cómo se llama?",
+        "correct": false
+      },
+      {
+        "text": "¿Qué es tu nombre?",
+        "correct": false
+      },
+      {
+        "text": "¿Cómo estás?",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'What is your name?'（カジュアル）はどう言いますか？\n【選択肢和訳】A: ¿Cómo te llamas?（お名前は？（カジュアル）） B: ¿Cómo se llama?（お名前は？（丁寧）） C: ¿Qué es tu nombre?（あなたの名前は何ですか？） D: ¿Cómo estás?（元気ですか？）\n【正解】¿Cómo te llamas?\n【ポイント】llamarse は再帰動詞。¿Cómo se llama? は丁寧形。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'I don't understand' en español?",
+    "options": [
+      {
+        "text": "No entiendo",
+        "correct": true
+      },
+      {
+        "text": "No sé",
+        "correct": false
+      },
+      {
+        "text": "No quiero",
+        "correct": false
+      },
+      {
+        "text": "No puedo",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'I don't understand' はどう言いますか？\n【選択肢和訳】A: No entiendo（わかりません） B: No sé（知りません） C: No quiero（したくないです） D: No puedo（できません）\n【正解】No entiendo\n【ポイント】entender(理解する)の yo 形は entiendo。No sé は「知らない」。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuánto es 'ten' en español?",
+    "options": [
+      {
+        "text": "diez",
+        "correct": true
+      },
+      {
+        "text": "doce",
+        "correct": false
+      },
+      {
+        "text": "once",
+        "correct": false
+      },
+      {
+        "text": "trece",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'ten' は何ですか？\n【選択肢和訳】A: diez（10（diez）） B: doce（12（doce）） C: once（11（once）） D: trece（13（trece））\n【正解】diez\n【ポイント】diez(10), once(11), doce(12), trece(13), catorce(14), quince(15)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuánto es 'twenty' en español?",
+    "options": [
+      {
+        "text": "veinte",
+        "correct": true
+      },
+      {
+        "text": "treinta",
+        "correct": false
+      },
+      {
+        "text": "doce",
+        "correct": false
+      },
+      {
+        "text": "dieciséis",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'twenty' は何ですか？\n【選択肢和訳】A: veinte（20（veinte）） B: treinta（30（treinta）） C: doce（12（doce）） D: dieciséis（16（dieciséis））\n【正解】veinte\n【ポイント】veinte(20), treinta(30), cuarenta(40), cincuenta(50)。21以降は veintiuno..."
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuánto es 'fifty' en español?",
+    "options": [
+      {
+        "text": "cincuenta",
+        "correct": true
+      },
+      {
+        "text": "quince",
+        "correct": false
+      },
+      {
+        "text": "cuarenta",
+        "correct": false
+      },
+      {
+        "text": "sesenta",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'fifty' は何ですか？\n【選択肢和訳】A: cincuenta（50（cincuenta）） B: quince（15（quince）） C: cuarenta（40（cuarenta）） D: sesenta（60（sesenta））\n【正解】cincuenta\n【ポイント】10の倍数：diez, veinte, treinta, cuarenta, cincuenta, sesenta。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuánto es 'one hundred' en español?",
+    "options": [
+      {
+        "text": "cien",
+        "correct": true
+      },
+      {
+        "text": "mil",
+        "correct": false
+      },
+      {
+        "text": "cincuenta",
+        "correct": false
+      },
+      {
+        "text": "doscientos",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'one hundred' は何ですか？\n【選択肢和訳】A: cien（100（cien）） B: mil（1000（mil）） C: cincuenta（50（cincuenta）） D: doscientos（200（doscientos））\n【正解】cien\n【ポイント】cien(100)は単独の形。200以上は doscientos, trescientos..."
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuánto es 'one thousand' en español?",
+    "options": [
+      {
+        "text": "mil",
+        "correct": true
+      },
+      {
+        "text": "cien",
+        "correct": false
+      },
+      {
+        "text": "millón",
+        "correct": false
+      },
+      {
+        "text": "diez mil",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'one thousand' は何ですか？\n【選択肢和訳】A: mil（1000（mil）） B: cien（100（cien）） C: millón（100万（millón）） D: diez mil（1万（diez mil））\n【正解】mil\n【ポイント】mil(1000), millón(100万)。mil は複数形にならず。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuánto es 'thirty-five' en español?",
+    "options": [
+      {
+        "text": "treinta y cinco",
+        "correct": true
+      },
+      {
+        "text": "treinta cinco",
+        "correct": false
+      },
+      {
+        "text": "treinticinco",
+        "correct": false
+      },
+      {
+        "text": "treinta y cuarto",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'thirty-five' は何ですか？\n【選択肢和訳】A: treinta y cinco（35（treinta y cinco）） B: treinta cinco（35（treinta cinco）） C: treinticinco（35（treinticinco）） D: treinta y cuarto（四つ半（treinta y cuarto））\n【正解】treinta y cinco\n【ポイント】30以降は treinta y cinco のように y で繋ぎます。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuánto es 'seventeen' en español?",
+    "options": [
+      {
+        "text": "diecisiete",
+        "correct": true
+      },
+      {
+        "text": "diez y siete",
+        "correct": false
+      },
+      {
+        "text": "dieciocho",
+        "correct": false
+      },
+      {
+        "text": "dieciséis",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'seventeen' は何ですか？\n【選択肢和訳】A: diecisiete（17（diecisiete）） B: diez y siete（17（diez y siete）） C: dieciocho（18（dieciocho）） D: dieciséis（16（dieciséis））\n【正解】diecisiete\n【ポイント】16-19は一語で書きます：dieciséis(16), diecisiete(17)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuál es el número 5 en español?",
+    "options": [
+      {
+        "text": "cinco",
+        "correct": true
+      },
+      {
+        "text": "siete",
+        "correct": false
+      },
+      {
+        "text": "tres",
+        "correct": false
+      },
+      {
+        "text": "cuatro",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で数字の5は何ですか？\n【選択肢和訳】A: cinco（5（cinco）） B: siete（7（siete）） C: tres（3（tres）） D: cuatro（4（cuatro））\n【正解】cinco\n【ポイント】uno(1), dos(2), tres(3), cuatro(4), cinco(5), seis(6), siete(7)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuánto es 'two hundred' en español?",
+    "options": [
+      {
+        "text": "doscientos",
+        "correct": true
+      },
+      {
+        "text": "dos cien",
+        "correct": false
+      },
+      {
+        "text": "doscientas",
+        "correct": false
+      },
+      {
+        "text": "dosciento",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'two hundred' は何ですか？\n【選択肢和訳】A: doscientos（200（doscientos）） B: dos cien（200（dos cien）） C: doscientas（200（doscientas）） D: dosciento（200（dosciento））\n【正解】doscientos\n【ポイント】200は doscientos。cien の複数形ではなく不規則形。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuánto es 'one million' en español?",
+    "options": [
+      {
+        "text": "un millón",
+        "correct": true
+      },
+      {
+        "text": "mil mil",
+        "correct": false
+      },
+      {
+        "text": "un mil",
+        "correct": false
+      },
+      {
+        "text": "milón",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'one million' は何ですか？\n【選択肢和訳】A: un millón（100万（un millón）） B: mil mil（100万×1000（mil mil）） C: un mil（1000（un mil）） D: milón（不明）\n【正解】un millón\n【ポイント】100万は un millón。複数形は millones。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'mother' en español?",
+    "options": [
+      {
+        "text": "madre",
+        "correct": true
+      },
+      {
+        "text": "padre",
+        "correct": false
+      },
+      {
+        "text": "hermana",
+        "correct": false
+      },
+      {
+        "text": "hija",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'mother' はどう言いますか？\n【選択肢和訳】A: madre（母） B: padre（父） C: hermana（姉妹） D: hija（娘）\n【正解】madre\n【ポイント】madre(母), padre(父), hermano(兄弟), hermana(姉妹)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'brother' en español?",
+    "options": [
+      {
+        "text": "hermano",
+        "correct": true
+      },
+      {
+        "text": "primo",
+        "correct": false
+      },
+      {
+        "text": "tío",
+        "correct": false
+      },
+      {
+        "text": "padre",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'brother' はどう言いますか？\n【選択肢和訳】A: hermano（兄弟） B: primo（いとこ） C: tío（叔父） D: padre（父）\n【正解】hermano\n【ポイント】hermano(兄弟), prima(従姉妹), tío(叔父)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'grandmother' en español?",
+    "options": [
+      {
+        "text": "abuela",
+        "correct": true
+      },
+      {
+        "text": "abuelo",
+        "correct": false
+      },
+      {
+        "text": "madre",
+        "correct": false
+      },
+      {
+        "text": "tía",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'grandmother' はどう言いますか？\n【選択肢和訳】A: abuela（祖母） B: abuelo（祖父） C: madre（母） D: tía（叔母）\n【正解】abuela\n【ポイント】abuela(祖母), abuelo(祖父)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'husband' en español?",
+    "options": [
+      {
+        "text": "esposo",
+        "correct": true
+      },
+      {
+        "text": "esposa",
+        "correct": false
+      },
+      {
+        "text": "padre",
+        "correct": false
+      },
+      {
+        "text": "hijo",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'husband' はどう言いますか？\n【選択肢和訳】A: esposo（夫） B: esposa（妻） C: padre（父） D: hijo（息子）\n【正解】esposo\n【ポイント】esposo(夫), esposa(妻)。marido/mujer も使われます。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'daughter' en español?",
+    "options": [
+      {
+        "text": "hija",
+        "correct": true
+      },
+      {
+        "text": "hijo",
+        "correct": false
+      },
+      {
+        "text": "hermana",
+        "correct": false
+      },
+      {
+        "text": "niña",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'daughter' はどう言いますか？\n【選択肢和訳】A: hija（娘） B: hijo（息子） C: hermana（姉妹） D: niña（女の子）\n【正解】hija\n【ポイント】hija(娘), hijo(息子)。niña は「女の子」一般。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'uncle' en español?",
+    "options": [
+      {
+        "text": "tío",
+        "correct": true
+      },
+      {
+        "text": "primo",
+        "correct": false
+      },
+      {
+        "text": "padre",
+        "correct": false
+      },
+      {
+        "text": "abuelo",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'uncle' はどう言いますか？\n【選択肢和訳】A: tío（叔父） B: primo（いとこ） C: padre（父） D: abuelo（祖父）\n【正解】tío\n【ポイント】tío(叔父), tía(叔母), primo(従兄弟)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'cousin' (female)?",
+    "options": [
+      {
+        "text": "prima",
+        "correct": true
+      },
+      {
+        "text": "primo",
+        "correct": false
+      },
+      {
+        "text": "hermana",
+        "correct": false
+      },
+      {
+        "text": "hija",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'cousin'（女性）はどう言いますか？\n【選択肢和訳】A: prima（いとこ（女性）） B: primo（いとこ（男性）） C: hermana（姉妹） D: hija（娘）\n【正解】prima\n【ポイント】primo(従兄弟-男), prima(従姉妹-女)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cómo se dice 'nephew' en español?",
+    "options": [
+      {
+        "text": "sobrino",
+        "correct": true
+      },
+      {
+        "text": "primo",
+        "correct": false
+      },
+      {
+        "text": "hijo",
+        "correct": false
+      },
+      {
+        "text": "hermano",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語で 'nephew' はどう言いますか？\n【選択肢和訳】A: sobrino（甥） B: primo（いとこ） C: hijo（息子） D: hermano（兄弟）\n【正解】sobrino\n【ポイント】sobrino(甥), sobrina(姪)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Quién es la esposa de tu padre?",
+    "options": [
+      {
+        "text": "tu madre",
+        "correct": true
+      },
+      {
+        "text": "tu hermana",
+        "correct": false
+      },
+      {
+        "text": "tu tía",
+        "correct": false
+      },
+      {
+        "text": "tu abuela",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】君の父の妻は誰？\n【選択肢和訳】A: tu madre（君の母） B: tu hermana（君の姉妹） C: tu tía（君の叔母） D: tu abuela（君の祖母）\n【正解】tu madre\n【ポイント】la esposa de tu padre = tu madre。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Quién es el hijo de tu tía?",
+    "options": [
+      {
+        "text": "tu primo",
+        "correct": true
+      },
+      {
+        "text": "tu hermano",
+        "correct": false
+      },
+      {
+        "text": "tu padre",
+        "correct": false
+      },
+      {
+        "text": "tu sobrino",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】君の叔母の息子は誰？\n【選択肢和訳】A: tu primo（君のいとこ） B: tu hermano（君の兄弟） C: tu padre（君の父） D: tu sobrino（君の甥）\n【正解】tu primo\n【ポイント】el hijo de tu tía = tu primo。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuál es la conjugación de 'ser' para 'yo'?",
+    "options": [
+      {
+        "text": "yo soy",
+        "correct": true
+      },
+      {
+        "text": "yo estoy",
+        "correct": false
+      },
+      {
+        "text": "yo tengo",
+        "correct": false
+      },
+      {
+        "text": "yo hago",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'ser' の 'yo'（私）の活用は？\n【選択肢和訳】A: yo soy（私は～です） B: yo estoy C: yo tengo D: yo hago\n【正解】yo soy\n【ポイント】ser(～である)：yo soy, tú eres, él/ella es, nosotros somos..."
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuál es la conjugación de 'estar' para 'tú'?",
+    "options": [
+      {
+        "text": "tú estás",
+        "correct": true
+      },
+      {
+        "text": "tú eres",
+        "correct": false
+      },
+      {
+        "text": "tú tienes",
+        "correct": false
+      },
+      {
+        "text": "tú vas",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'estar' の 'tú'（君）の活用は？\n【選択肢和訳】A: tú estás（君は～にいる/状態） B: tú eres C: tú tienes D: tú vas\n【正解】tú estás\n【ポイント】estar(～にいる/状態)：yo estoy, tú estás, él/ella está..."
+  },
+  {
+    "category": "A1 入門",
+    "question": "Complete: Yo ___ estudiante.",
+    "options": [
+      {
+        "text": "soy",
+        "correct": true
+      },
+      {
+        "text": "estoy",
+        "correct": false
+      },
+      {
+        "text": "tengo",
+        "correct": false
+      },
+      {
+        "text": "hago",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Yo ___ estudiante.\n【選択肢和訳】A: soy（私は学生です） B: estoy C: tengo D: hago\n【正解】soy\n【ポイント】職業・身分は ser。Yo soy estudiante. = 私は学生です。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "Complete: Yo ___ contento.",
+    "options": [
+      {
+        "text": "estoy",
+        "correct": true
+      },
+      {
+        "text": "soy",
+        "correct": false
+      },
+      {
+        "text": "tengo",
+        "correct": false
+      },
+      {
+        "text": "hago",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Yo ___ contento.\n【選択肢和訳】A: estoy（私は嬉しいです） B: soy C: tengo D: hago\n【正解】estoy\n【ポイント】感情や一時的な状態には estar。Estoy contento. = 私は嬉しい。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "Complete: Ella ___ de México.",
+    "options": [
+      {
+        "text": "es",
+        "correct": true
+      },
+      {
+        "text": "está",
+        "correct": false
+      },
+      {
+        "text": "tiene",
+        "correct": false
+      },
+      {
+        "text": "va",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Ella ___ de México.\n【選択肢和訳】A: es（彼女はメキシコ出身です） B: está C: tiene D: va\n【正解】es\n【ポイント】出身地は ser + de。Ella es de México. = 彼女はメキシコ出身。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuál es la conjugación de 'tener' para 'yo'?",
+    "options": [
+      {
+        "text": "yo tengo",
+        "correct": true
+      },
+      {
+        "text": "yo soy",
+        "correct": false
+      },
+      {
+        "text": "yo hago",
+        "correct": false
+      },
+      {
+        "text": "yo voy",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'tener' の 'yo'（私）の活用は？\n【選択肢和訳】A: yo tengo（私は持っている） B: yo soy C: yo hago D: yo voy\n【正解】yo tengo\n【ポイント】tener(持つ)：yo tengo, tú tienes, él tiene... 不規則動詞。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "Complete: Yo ___ 25 años.",
+    "options": [
+      {
+        "text": "tengo",
+        "correct": true
+      },
+      {
+        "text": "soy",
+        "correct": false
+      },
+      {
+        "text": "hago",
+        "correct": false
+      },
+      {
+        "text": "estoy",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Yo ___ 25 años.\n【選択肢和訳】A: tengo（私は25歳です） B: soy C: hago D: estoy\n【正解】tengo\n【ポイント】年齢は tener + 数字 + años。Tengo 25 años. = 25歳です。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuál es la conjugación de 'ir' para 'nosotros'?",
+    "options": [
+      {
+        "text": "nosotros vamos",
+        "correct": true
+      },
+      {
+        "text": "nosotros somos",
+        "correct": false
+      },
+      {
+        "text": "nosotros hacemos",
+        "correct": false
+      },
+      {
+        "text": "nosotros tenemos",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'ir' の 'nosotros'（私たち）の活用は？\n【選択肢和訳】A: nosotros vamos（私たちは行く） B: nosotros somos C: nosotros hacemos D: nosotros tenemos\n【正解】nosotros vamos\n【ポイント】ir(行く)：yo voy, tú vas, él va, nosotros vamos..."
+  },
+  {
+    "category": "A1 入門",
+    "question": "Complete: Nosotros ___ al parque.",
+    "options": [
+      {
+        "text": "vamos",
+        "correct": true
+      },
+      {
+        "text": "somos",
+        "correct": false
+      },
+      {
+        "text": "tenemos",
+        "correct": false
+      },
+      {
+        "text": "estamos",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Nosotros ___ al parque.\n【選択肢和訳】A: vamos（私たちは公園へ行きます） B: somos C: tenemos D: estamos\n【正解】vamos\n【ポイント】ir a + 場所 で「～へ行く」。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "Complete: Ellos ___ sed.",
+    "options": [
+      {
+        "text": "tienen",
+        "correct": true
+      },
+      {
+        "text": "son",
+        "correct": false
+      },
+      {
+        "text": "están",
+        "correct": false
+      },
+      {
+        "text": "van",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Ellos ___ sed.\n【選択肢和訳】A: tienen（彼らは喉が渇いています） B: son C: están D: van\n【正解】tienen\n【ポイント】tener sed = 喉が渇く。tener hambre = お腹が空く。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuál es el primer día de la semana en español?",
+    "options": [
+      {
+        "text": "lunes",
+        "correct": true
+      },
+      {
+        "text": "domingo",
+        "correct": false
+      },
+      {
+        "text": "martes",
+        "correct": false
+      },
+      {
+        "text": "sábado",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語の週の最初の曜日は何？\n【選択肢和訳】A: lunes（月曜日（lunes）） B: domingo（日曜日（domingo）） C: martes（火曜日（martes）） D: sábado（土曜日（sábado））\n【正解】lunes\n【ポイント】スペイン語の週は月曜日(lunes)から始まります。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuál es el sexto día de la semana?",
+    "options": [
+      {
+        "text": "sábado",
+        "correct": true
+      },
+      {
+        "text": "viernes",
+        "correct": false
+      },
+      {
+        "text": "domingo",
+        "correct": false
+      },
+      {
+        "text": "jueves",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】週の6番目の曜日は何？\n【選択肢和訳】A: sábado（土曜日（sábado）） B: viernes（金曜日（viernes）） C: domingo（日曜日（domingo）） D: jueves（木曜日（jueves））\n【正解】sábado\n【ポイント】lunes(1)...viernes(5), sábado(6), domingo(7)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuál es el primer mes del año?",
+    "options": [
+      {
+        "text": "enero",
+        "correct": true
+      },
+      {
+        "text": "febrero",
+        "correct": false
+      },
+      {
+        "text": "diciembre",
+        "correct": false
+      },
+      {
+        "text": "marzo",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】年の最初の月は何？\n【選択肢和訳】A: enero（1月（enero）） B: febrero（2月（febrero）） C: diciembre（12月（diciembre）） D: marzo（3月（marzo））\n【正解】enero\n【ポイント】enero(1月), febrero(2月), marzo(3月)...diciembre(12月)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿En qué mes se celebra Navidad?",
+    "options": [
+      {
+        "text": "diciembre",
+        "correct": true
+      },
+      {
+        "text": "noviembre",
+        "correct": false
+      },
+      {
+        "text": "enero",
+        "correct": false
+      },
+      {
+        "text": "octubre",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】ナビダッド（クリスマス）は何月に祝われる？\n【選択肢和訳】A: diciembre（12月（diciembre）） B: noviembre（11月（noviembre）） C: enero（1月（enero）） D: octubre（10月（octubre））\n【正解】diciembre\n【ポイント】Navidad は12月25日。La Navidad es el 25 de diciembre。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuántos días tiene una semana?",
+    "options": [
+      {
+        "text": "siete",
+        "correct": true
+      },
+      {
+        "text": "cinco",
+        "correct": false
+      },
+      {
+        "text": "seis",
+        "correct": false
+      },
+      {
+        "text": "ocho",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】1週間は何日？\n【選択肢和訳】A: siete（7日（siete）） B: cinco（5日（cinco）） C: seis（6日（seis）） D: ocho（8日（ocho））\n【正解】siete\n【ポイント】Una semana tiene siete días。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Qué significa 'rojo'?",
+    "options": [
+      {
+        "text": "赤",
+        "correct": true
+      },
+      {
+        "text": "青",
+        "correct": false
+      },
+      {
+        "text": "緑",
+        "correct": false
+      },
+      {
+        "text": "黄色",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'rojo' の意味は？\n【選択肢和訳】A: 赤 B: 青 C: 緑 D: 黄色\n【正解】赤\n【ポイント】rojo(赤), azul(青), verde(緑), amarillo(黄色)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿De qué color es el cielo?",
+    "options": [
+      {
+        "text": "Azul",
+        "correct": true
+      },
+      {
+        "text": "Rojo",
+        "correct": false
+      },
+      {
+        "text": "Verde",
+        "correct": false
+      },
+      {
+        "text": "Amarillo",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空は何色？\n【選択肢和訳】A: Azul（青（Azul）） B: Rojo（赤（Rojo）） C: Verde（緑（Verde）） D: Amarillo（黄色（Amarillo））\n【正解】Azul\n【ポイント】El cielo es azul.(空は青い)"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Qué significa 'amarillo'?",
+    "options": [
+      {
+        "text": "黄色",
+        "correct": true
+      },
+      {
+        "text": "赤",
+        "correct": false
+      },
+      {
+        "text": "オレンジ",
+        "correct": false
+      },
+      {
+        "text": "紫",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'amarillo' の意味は？\n【選択肢和訳】A: 黄色 B: 赤 C: オレンジ D: 紫\n【正解】黄色\n【ポイント】amarillo(黄色), naranja(オレンジ), morado(紫)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Qué color es la nieve?",
+    "options": [
+      {
+        "text": "Blanco",
+        "correct": true
+      },
+      {
+        "text": "Negro",
+        "correct": false
+      },
+      {
+        "text": "Gris",
+        "correct": false
+      },
+      {
+        "text": "Rojo",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】雪は何色？\n【選択肢和訳】A: Blanco（白（Blanco）） B: Negro（黒（Negro）） C: Gris（灰色（Gris）） D: Rojo（赤（Rojo））\n【正解】Blanco\n【ポイント】La nieve es blanca.(雪は白い) blanco は女性名詞に付くと blanca。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuál es el opuesto de 'grande'?",
+    "options": [
+      {
+        "text": "pequeño",
+        "correct": true
+      },
+      {
+        "text": "alto",
+        "correct": false
+      },
+      {
+        "text": "bonito",
+        "correct": false
+      },
+      {
+        "text": "feo",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'grande' の反対語は？\n【選択肢和訳】A: pequeño（小さい） B: alto（高い） C: bonito（きれい） D: feo（醜い）\n【正解】pequeño\n【ポイント】grande/pequeño(大/小)、alto/bajo(高/低)。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "Complete: Ella ___ una manzana.",
+    "options": [
+      {
+        "text": "come",
+        "correct": true
+      },
+      {
+        "text": "bebe",
+        "correct": false
+      },
+      {
+        "text": "lee",
+        "correct": false
+      },
+      {
+        "text": "escribe",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Ella ___ una manzana.\n【選択肢和訳】A: come（彼女はリンゴを食べます） B: bebe C: lee D: escribe\n【正解】come\n【ポイント】comer(食べる)の ella 形は come。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "Complete: Nosotros ___ español.",
+    "options": [
+      {
+        "text": "hablamos",
+        "correct": true
+      },
+      {
+        "text": "hablan",
+        "correct": false
+      },
+      {
+        "text": "hablas",
+        "correct": false
+      },
+      {
+        "text": "habla",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Nosotros ___ español.\n【選択肢和訳】A: hablamos（私たちはスペイン語を話します） B: hablan C: hablas D: habla\n【正解】hablamos\n【ポイント】hablar(話す)の nosotros 形は hablamos。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "Complete: Ellos ___ en Madrid.",
+    "options": [
+      {
+        "text": "viven",
+        "correct": true
+      },
+      {
+        "text": "son",
+        "correct": false
+      },
+      {
+        "text": "van",
+        "correct": false
+      },
+      {
+        "text": "comen",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Ellos ___ en Madrid.\n【選択肢和訳】A: viven（彼らはマドリードに住んでいます） B: son C: van D: comen\n【正解】viven\n【ポイント】vivir(住む)の ellos 形は viven。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "Complete: ¿Qué hora ___?",
+    "options": [
+      {
+        "text": "es",
+        "correct": true
+      },
+      {
+        "text": "está",
+        "correct": false
+      },
+      {
+        "text": "tiene",
+        "correct": false
+      },
+      {
+        "text": "hay",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Qué hora ___?\n【選択肢和訳】A: es（今何時？） B: está C: tiene D: hay\n【正解】es\n【ポイント】時間には ser。¿Qué hora es? Son las tres."
+  },
+  {
+    "category": "A1 入門",
+    "question": "Complete: ¿___ a la escuela en autobús?",
+    "options": [
+      {
+        "text": "Vas",
+        "correct": true
+      },
+      {
+        "text": "Haces",
+        "correct": false
+      },
+      {
+        "text": "Eres",
+        "correct": false
+      },
+      {
+        "text": "Tienes",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿___ a la escuela en autobús?\n【選択肢和訳】A: Vas（あなたはバスで学校に行きますか？） B: Haces C: Eres D: Tienes\n【正解】Vas\n【ポイント】ir の tú 形は vas。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Cuál es el plural de 'el niño'?",
+    "options": [
+      {
+        "text": "los niños",
+        "correct": true
+      },
+      {
+        "text": "las niñas",
+        "correct": false
+      },
+      {
+        "text": "los niñosas",
+        "correct": false
+      },
+      {
+        "text": "las niños",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'el niño' の複数形は？\n【選択肢和訳】A: los niños B: las niñas C: los niñosas D: las niños\n【正解】los niños\n【ポイント】el → los, niño → niños。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "Complete: ___ gusta comer paella.",
+    "options": [
+      {
+        "text": "Me",
+        "correct": true
+      },
+      {
+        "text": "Yo",
+        "correct": false
+      },
+      {
+        "text": "Mi",
+        "correct": false
+      },
+      {
+        "text": "Mí",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ___ gusta comer paella.\n【選択肢和訳】A: Me（私はパエリアを食べるのが好き） B: Yo C: Mi D: Mí\n【正解】Me\n【ポイント】gustar の間接目的語代名詞：me, te, le, nos。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿Qué significa '¿Dónde está el baño?'?",
+    "options": [
+      {
+        "text": "トイレはどこですか？",
+        "correct": true
+      },
+      {
+        "text": "バスルームはきれいですか？",
+        "correct": false
+      },
+      {
+        "text": "トイレに入ってもいいですか？",
+        "correct": false
+      },
+      {
+        "text": "お風呂はどこですか？",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'¿Dónde está el baño?' の意味は？\n【選択肢和訳】A: トイレはどこですか？ B: バスルームはきれいですか？ C: トイレに入ってもいいですか？ D: お風呂はどこですか？\n【正解】トイレはどこですか？\n【ポイント】el baño はトイレと浴室の両方。旅行で最も使えるフレーズ。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "¿En qué país se habla español como idioma oficial?",
+    "options": [
+      {
+        "text": "España",
+        "correct": true
+      },
+      {
+        "text": "Brasil",
+        "correct": false
+      },
+      {
+        "text": "Francia",
+        "correct": false
+      },
+      {
+        "text": "Italia",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペイン語が公用語の国は？\n【選択肢和訳】A: España（スペイン（España）） B: Brasil（ブラジル（Brasil）） C: Francia（フランス（Francia）） D: Italia（イタリア（Italia））\n【正解】España\n【ポイント】スペイン語はスペインの他、メキシコ等20カ国以上で公用語。ブラジルはポルトガル語。"
+  },
+  {
+    "category": "A1 入門",
+    "question": "Complete: Tú ___ muy inteligente.",
+    "options": [
+      {
+        "text": "eres",
+        "correct": true
+      },
+      {
+        "text": "estás",
+        "correct": false
+      },
+      {
+        "text": "tienes",
+        "correct": false
+      },
+      {
+        "text": "haces",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Tú ___ muy inteligente.\n【選択肢和訳】A: eres（あなたはとても賢いです） B: estás C: tienes D: haces\n【正解】eres\n【ポイント】性格や性質には ser。永続的な特徴なので ser。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: ¿Cuánto ___ esta camiseta?",
+    "options": [
+      {
+        "text": "cuesta",
+        "correct": true
+      },
+      {
+        "text": "gusta",
+        "correct": false
+      },
+      {
+        "text": "quiere",
+        "correct": false
+      },
+      {
+        "text": "tiene",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Cuánto ___ esta camiseta?\n【選択肢和訳】A: cuesta（このTシャツはいくらですか？） B: gusta C: quiere D: tiene\n【正解】cuesta\n【ポイント】costar(値段がする)の ella 形は cuesta。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "¿Qué significa 'barato'?",
+    "options": [
+      {
+        "text": "安い",
+        "correct": true
+      },
+      {
+        "text": "高い",
+        "correct": false
+      },
+      {
+        "text": "重い",
+        "correct": false
+      },
+      {
+        "text": "軽い",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'barato' の意味は？\n【選択肢和訳】A: 安い B: 高い C: 重い D: 軽い\n【正解】安い\n【ポイント】barato(安い) / caro(高い)。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Quiero comprar ___ pan.",
+    "options": [
+      {
+        "text": "algo de",
+        "correct": true
+      },
+      {
+        "text": "alguno",
+        "correct": false
+      },
+      {
+        "text": "un poco",
+        "correct": false
+      },
+      {
+        "text": "nada de",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Quiero comprar ___ pan.\n【選択肢和訳】A: algo de（少しのパンを買いたい） B: alguno C: un poco D: nada de\n【正解】algo de\n【ポイント】algo de + 名詞 で「少しの～」。不可算名詞の不確定な量。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "¿Dónde se puede comprar pan?",
+    "options": [
+      {
+        "text": "En la panadería",
+        "correct": true
+      },
+      {
+        "text": "En la librería",
+        "correct": false
+      },
+      {
+        "text": "En la farmacia",
+        "correct": false
+      },
+      {
+        "text": "En la carnicería",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】パンはどこで買えますか？\n【選択肢和訳】A: En la panadería（パン屋で（panadería）） B: En la librería（本屋で（librería）） C: En la farmacia（薬局で（farmacia）） D: En la carnicería（肉屋で（carnicería））\n【正解】En la panadería\n【ポイント】panadería(パン屋), librería(本屋), farmacia(薬局), carnicería(肉屋)。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: ¿Tiene usted ___ más grande?",
+    "options": [
+      {
+        "text": "una talla",
+        "correct": true
+      },
+      {
+        "text": "un número",
+        "correct": false
+      },
+      {
+        "text": "una forma",
+        "correct": false
+      },
+      {
+        "text": "un precio",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Tiene usted ___ más grande?\n【選択肢和訳】A: una talla（もっと大きいサイズはありますか？） B: un número C: una forma D: un precio\n【正解】una talla\n【ポイント】服のサイズは talla。¿Tiene usted una talla más grande?"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "¿Qué significa 'descuento'?",
+    "options": [
+      {
+        "text": "割引",
+        "correct": true
+      },
+      {
+        "text": "価格",
+        "correct": false
+      },
+      {
+        "text": "税金",
+        "correct": false
+      },
+      {
+        "text": "商品",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'descuento' の意味は？\n【選択肢和訳】A: 割引 B: 価格 C: 税金 D: 商品\n【正解】割引\n【ポイント】descuento は「割引」。rebaja も「セール」。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Voy a ___ al mercado.",
+    "options": [
+      {
+        "text": "comprar",
+        "correct": true
+      },
+      {
+        "text": "hablar",
+        "correct": false
+      },
+      {
+        "text": "dormir",
+        "correct": false
+      },
+      {
+        "text": "correr",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Voy a ___ al mercado.\n【選択肢和訳】A: comprar（市場に買いに行くつもり） B: hablar C: dormir D: correr\n【正解】comprar\n【ポイント】ir a + 不定形 で「～するつもり」。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "¿Cuál es el opuesto de 'caro'?",
+    "options": [
+      {
+        "text": "barato",
+        "correct": true
+      },
+      {
+        "text": "grande",
+        "correct": false
+      },
+      {
+        "text": "nuevo",
+        "correct": false
+      },
+      {
+        "text": "pequeño",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'caro' の反対語は？\n【選択肢和訳】A: barato（安い） B: grande（大きい） C: nuevo（新しい） D: pequeño（小さい）\n【正解】barato\n【ポイント】caro(高い) / barato(安い)。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "¿Qué significa 'la cajera'?",
+    "options": [
+      {
+        "text": "レジ係の女性",
+        "correct": true
+      },
+      {
+        "text": "料理人",
+        "correct": false
+      },
+      {
+        "text": "店長",
+        "correct": false
+      },
+      {
+        "text": "配達員",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'la cajera' の意味は？\n【選択肢和訳】A: レジ係の女性 B: 料理人 C: 店長 D: 配達員\n【正解】レジ係の女性\n【ポイント】cajera は女性のレジ係。cajero は男性形。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: ¿Puedo pagar ___ tarjeta?",
+    "options": [
+      {
+        "text": "con",
+        "correct": true
+      },
+      {
+        "text": "por",
+        "correct": false
+      },
+      {
+        "text": "para",
+        "correct": false
+      },
+      {
+        "text": "en",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Puedo pagar ___ tarjeta?\n【選択肢和訳】A: con（カードで払えますか？） B: por C: para D: en\n【正解】con\n【ポイント】支払い方法は con + 手段。pagar con tarjeta = カードで払う。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: El avión ___ a las tres.",
+    "options": [
+      {
+        "text": "sale",
+        "correct": true
+      },
+      {
+        "text": "entra",
+        "correct": false
+      },
+      {
+        "text": "llega",
+        "correct": false
+      },
+      {
+        "text": "sube",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El avión ___ a las tres.\n【選択肢和訳】A: sale（飛行機は3時に出発します） B: entra C: llega D: sube\n【正解】sale\n【ポイント】salir(出発する)の él 形は sale。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "¿Qué significa 'la maleta'?",
+    "options": [
+      {
+        "text": "スーツケース",
+        "correct": true
+      },
+      {
+        "text": "チケット",
+        "correct": false
+      },
+      {
+        "text": "パスポート",
+        "correct": false
+      },
+      {
+        "text": "ボーディングパス",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'la maleta' の意味は？\n【選択肢和訳】A: スーツケース B: チケット C: パスポート D: ボーディングパス\n【正解】スーツケース\n【ポイント】maleta は「スーツケース」。equipaje は「荷物」全般。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: ¿Dónde está ___ estación de tren?",
+    "options": [
+      {
+        "text": "la",
+        "correct": true
+      },
+      {
+        "text": "el",
+        "correct": false
+      },
+      {
+        "text": "los",
+        "correct": false
+      },
+      {
+        "text": "un",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Dónde está ___ estación de tren?\n【選択肢和訳】A: la（電車の駅はどこですか？） B: el C: los D: un\n【正解】la\n【ポイント】estación は女性名詞なので la estación。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "¿Qué documento necesitas para volar a otro país?",
+    "options": [
+      {
+        "text": "El pasaporte",
+        "correct": true
+      },
+      {
+        "text": "El carné de conducir",
+        "correct": false
+      },
+      {
+        "text": "El billete de autobús",
+        "correct": false
+      },
+      {
+        "text": "La carta de identidad",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】外国へ飛行機で行くのに必要な書類は？\n【選択肢和訳】A: El pasaporte（パスポート） B: El carné de conducir（運転免許証） C: El billete de autobús（バスの切符） D: La carta de identidad（身分証明書）\n【正解】El pasaporte\n【ポイント】国際線には pasaporte(パスポート)が必要。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: El hotel está ___ la playa.",
+    "options": [
+      {
+        "text": "cerca de",
+        "correct": true
+      },
+      {
+        "text": "lejos de",
+        "correct": false
+      },
+      {
+        "text": "delante de",
+        "correct": false
+      },
+      {
+        "text": "debajo de",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El hotel está ___ la playa.\n【選択肢和訳】A: cerca de（ホテルはビーチの近くです） B: lejos de C: delante de D: debajo de\n【正解】cerca de\n【ポイント】cerca de(～の近く)。El hotel está cerca de la playa。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "¿Qué significa 'la reserva' en un hotel?",
+    "options": [
+      {
+        "text": "予約",
+        "correct": true
+      },
+      {
+        "text": "部屋",
+        "correct": false
+      },
+      {
+        "text": "受付",
+        "correct": false
+      },
+      {
+        "text": "鍵",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】ホテルでの 'la reserva' の意味は？\n【選択肢和訳】A: 予約 B: 部屋 C: 受付 D: 鍵\n【正解】予約\n【ポイント】reserva は「予約」。Hacer una reserva = 予約する。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: El tren ___ a las ocho.",
+    "options": [
+      {
+        "text": "llega",
+        "correct": true
+      },
+      {
+        "text": "sale",
+        "correct": false
+      },
+      {
+        "text": "para",
+        "correct": false
+      },
+      {
+        "text": "va",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El tren ___ a las ocho.\n【選択肢和訳】A: llega（電車は8時に到着します） B: sale C: para D: va\n【正解】llega\n【ポイント】llegar(到着する)の él 形は llega。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "¿Cuál es el medio de transporte más rápido?",
+    "options": [
+      {
+        "text": "El avión",
+        "correct": true
+      },
+      {
+        "text": "El tren",
+        "correct": false
+      },
+      {
+        "text": "El autobús",
+        "correct": false
+      },
+      {
+        "text": "El barco",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】最も速い交通手段は？\n【選択肢和訳】A: El avión（飛行機（avión）） B: El tren（電車（tren）） C: El autobús（バス（autobús）） D: El barco（船（barco））\n【正解】El avión\n【ポイント】avión(飛行機)が最速。tren(電車)、autobús(バス)、barco(船)。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Quiero una habitación ___ doble.",
+    "options": [
+      {
+        "text": "con cama",
+        "correct": true
+      },
+      {
+        "text": "de cama",
+        "correct": false
+      },
+      {
+        "text": "para cama",
+        "correct": false
+      },
+      {
+        "text": "en cama",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Quiero una habitación ___ doble.\n【選択肢和訳】A: con cama（ダブルベッドの部屋が欲しい） B: de cama C: para cama D: en cama\n【正解】con cama\n【ポイント】habitación con cama doble = ダブルベッドの部屋。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "¿Qué significa 'ida y vuelta'?",
+    "options": [
+      {
+        "text": "往復",
+        "correct": true
+      },
+      {
+        "text": "片道",
+        "correct": false
+      },
+      {
+        "text": "直行",
+        "correct": false
+      },
+      {
+        "text": "乗り換え",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'ida y vuelta' の意味は？\n【選択肢和訳】A: 往復 B: 片道 C: 直行 D: 乗り換え\n【正解】往復\n【ポイント】ida y vuelta は「往復」。片道は solo ida。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Ayer yo ___ al cine.",
+    "options": [
+      {
+        "text": "fui",
+        "correct": true
+      },
+      {
+        "text": "iba",
+        "correct": false
+      },
+      {
+        "text": "voy",
+        "correct": false
+      },
+      {
+        "text": "iré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Ayer yo ___ al cine.\n【選択肢和訳】A: fui（昨日、映画を見に行った） B: iba C: voy D: iré\n【正解】fui\n【ポイント】ir の点過去形：yo fui。完了した過去の行動。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Ella ___ una carta la semana pasada.",
+    "options": [
+      {
+        "text": "escribió",
+        "correct": true
+      },
+      {
+        "text": "escribía",
+        "correct": false
+      },
+      {
+        "text": "escribe",
+        "correct": false
+      },
+      {
+        "text": "escribirá",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Ella ___ una carta la semana pasada.\n【選択肢和訳】A: escribió（彼女は先週手紙を書いた） B: escribía C: escribe D: escribirá\n【正解】escribió\n【ポイント】escribir(書く)の点過去 ella 形：escribió。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: ¿Dónde ___ tú ayer?",
+    "options": [
+      {
+        "text": "estuviste",
+        "correct": true
+      },
+      {
+        "text": "estabas",
+        "correct": false
+      },
+      {
+        "text": "estás",
+        "correct": false
+      },
+      {
+        "text": "estarás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Dónde ___ tú ayer?\n【選択肢和訳】A: estuviste（昨日はどこにいた？） B: estabas C: estás D: estarás\n【正解】estuviste\n【ポイント】estar の点過去 tú 形：estuviste。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Nosotros ___ una paella deliciosa.",
+    "options": [
+      {
+        "text": "comimos",
+        "correct": true
+      },
+      {
+        "text": "comíamos",
+        "correct": false
+      },
+      {
+        "text": "comemos",
+        "correct": false
+      },
+      {
+        "text": "comeremos",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Nosotros ___ una paella deliciosa.\n【選択肢和訳】A: comimos（私たちは美味しいパエリアを食べた） B: comíamos C: comemos D: comeremos\n【正解】comimos\n【ポイント】comer(食べる)の点過去 nosotros 形：comimos。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Ellos ___ mucho dinero.",
+    "options": [
+      {
+        "text": "ganaron",
+        "correct": true
+      },
+      {
+        "text": "ganaban",
+        "correct": false
+      },
+      {
+        "text": "ganan",
+        "correct": false
+      },
+      {
+        "text": "ganarán",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Ellos ___ mucho dinero.\n【選択肢和訳】A: ganaron（彼らは大金を稼いだ） B: ganaban C: ganan D: ganarán\n【正解】ganaron\n【ポイント】ganar(稼ぐ)の点過去 ellos 形：ganaron。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "¿Cuál es el pretérito de 'tener' para 'yo'?",
+    "options": [
+      {
+        "text": "tuve",
+        "correct": true
+      },
+      {
+        "text": "tenía",
+        "correct": false
+      },
+      {
+        "text": "tengo",
+        "correct": false
+      },
+      {
+        "text": "tendré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'tener' の 'yo' の点過去形は？\n【選択肢和訳】A: tuve B: tenía C: tengo D: tendré\n【正解】tuve\n【ポイント】tener の点過去：tuve, tuviste, tuvo, tuvimos, tuvieron。不規則。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Anoche yo ___ con mis amigos.",
+    "options": [
+      {
+        "text": "hablé",
+        "correct": true
+      },
+      {
+        "text": "hablaba",
+        "correct": false
+      },
+      {
+        "text": "hablo",
+        "correct": false
+      },
+      {
+        "text": "hablaré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Anoche yo ___ con mis amigos.\n【選択肢和訳】A: hablé（昨晩、友達と話した） B: hablaba C: hablo D: hablaré\n【正解】hablé\n【ポイント】hablar の点過去 yo 形：hablé。Anoche = 昨夜。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: ¿Qué ___ tú en el examen?",
+    "options": [
+      {
+        "text": "sacaste",
+        "correct": true
+      },
+      {
+        "text": "sacabas",
+        "correct": false
+      },
+      {
+        "text": "sacas",
+        "correct": false
+      },
+      {
+        "text": "sacarás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Qué ___ tú en el examen?\n【選択肢和訳】A: sacaste（試験で何点取った？） B: sacabas C: sacas D: sacarás\n【正解】sacaste\n【ポイント】sacar の点過去 tú 形：sacaste。¿Qué sacaste? = 何点取った？"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Mi abuelo ___ en 1990.",
+    "options": [
+      {
+        "text": "nació",
+        "correct": true
+      },
+      {
+        "text": "nacía",
+        "correct": false
+      },
+      {
+        "text": "nace",
+        "correct": false
+      },
+      {
+        "text": "nacerá",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Mi abuelo ___ in 1990.\n【選択肢和訳】A: nació（祖父は1990年に生まれた） B: nacía C: nace D: nacerá\n【正解】nació\n【ポイント】nacer の点過去：nació。具体的な年には点過去。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Ellos no ___ a la fiesta.",
+    "options": [
+      {
+        "text": "vinieron",
+        "correct": true
+      },
+      {
+        "text": "venían",
+        "correct": false
+      },
+      {
+        "text": "vienen",
+        "correct": false
+      },
+      {
+        "text": "vendrán",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Ellos no ___ a la fiesta.\n【選択肢和訳】A: vinieron（彼らはパーティーに来なかった） B: venían C: vienen D: vendrán\n【正解】vinieron\n【ポイント】venir の点過去 ellos 形：vinieron。不規則動詞。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Cuando era niño, yo ___ mucho chocolate.",
+    "options": [
+      {
+        "text": "comía",
+        "correct": true
+      },
+      {
+        "text": "comí",
+        "correct": false
+      },
+      {
+        "text": "como",
+        "correct": false
+      },
+      {
+        "text": "comeré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Cuando era niño, yo ___ mucho chocolate.\n【選択肢和訳】A: comía（子供の頃、たくさんチョコを食べた） B: comí C: como D: comeré\n【正解】comía\n【ポイント】線過去(習慣)：comía。Cuando era niño = 子供の時。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Mientras yo ___ , ella estudiaba.",
+    "options": [
+      {
+        "text": "dormía",
+        "correct": true
+      },
+      {
+        "text": "dormí",
+        "correct": false
+      },
+      {
+        "text": "duermo",
+        "correct": false
+      },
+      {
+        "text": "dormiré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Mientras yo ___ , ella estudiaba.\n【選択肢和訳】A: dormía（私が寝ている間、彼女は勉強していた） B: dormí C: duermo D: dormiré\n【正解】dormía\n【ポイント】mientras = ～する間。線過去と組み合わせる。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Hacía frío cuando ___ a la escuela.",
+    "options": [
+      {
+        "text": "iba",
+        "correct": true
+      },
+      {
+        "text": "fui",
+        "correct": false
+      },
+      {
+        "text": "voy",
+        "correct": false
+      },
+      {
+        "text": "iré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Hacía frío cuando ___ a la escuela.\n【選択肢和訳】A: iba（学校に行く時、寒かった） B: fui C: voy D: iré\n【正解】iba\n【ポイント】背景状態に線過去、完了行動に点過去。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Ellos ___ en Barcelona antes de venir.",
+    "options": [
+      {
+        "text": "vivían",
+        "correct": true
+      },
+      {
+        "text": "vivieron",
+        "correct": false
+      },
+      {
+        "text": "viven",
+        "correct": false
+      },
+      {
+        "text": "vivirán",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Ellos ___ en Barcelona antes de venir.\n【選択肢和訳】A: vivían（来る前、彼らはバルセロナに住んでいた） B: vivieron C: viven D: vivirán\n【正解】vivían\n【ポイント】antes de は過去の継続状態に線過去。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "¿Cuál es el imperfecto de 'ser' para 'yo'?",
+    "options": [
+      {
+        "text": "era",
+        "correct": true
+      },
+      {
+        "text": "fui",
+        "correct": false
+      },
+      {
+        "text": "soy",
+        "correct": false
+      },
+      {
+        "text": "seré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'ser' の 'yo' の線過去形は？\n【選択肢和訳】A: era B: fui C: soy D: seré\n【正解】era\n【ポイント】ser の線過去：yo era, tú eras, él era..."
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Mi madre siempre ___ tortillas los domingos.",
+    "options": [
+      {
+        "text": "hacía",
+        "correct": true
+      },
+      {
+        "text": "hizo",
+        "correct": false
+      },
+      {
+        "text": "hace",
+        "correct": false
+      },
+      {
+        "text": "hará",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Mi madre siempre ___ tortillas los domingos.\n【選択肢和訳】A: hacía（母は日曜にいつもトルティーヤを作っていた） B: hizo C: hace D: hará\n【正解】hacía\n【ポイント】siempre(いつも)は習慣を表し、線過去。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Nosotros ___ mucho cuando éramos jóvenes.",
+    "options": [
+      {
+        "text": "viajábamos",
+        "correct": true
+      },
+      {
+        "text": "viajamos",
+        "correct": false
+      },
+      {
+        "text": "viajaremos",
+        "correct": false
+      },
+      {
+        "text": "viajaremos",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Nosotros ___ mucho cuando éramos jóvenes.\n【選択肢和訳】A: viajábamos（若かった頃、たくさん旅行した） B: viajamos C: viajaremos D: viajaremos\n【正解】viajábamos\n【ポイント】若かった頃は過去の長期間の状態に線過去。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: ¿Qué ___ de pequeño?",
+    "options": [
+      {
+        "text": "hacías",
+        "correct": true
+      },
+      {
+        "text": "hiciste",
+        "correct": false
+      },
+      {
+        "text": "haces",
+        "correct": false
+      },
+      {
+        "text": "harás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Qué ___ de pequeño?\n【選択肢和訳】A: hacías（小さい頃は何をしていた？） B: hiciste C: haces D: harás\n【正解】hacías\n【ポイント】de pequeño = 小さい頃。過去の習慣に線過去。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Ella ___ guapa cuando era joven.",
+    "options": [
+      {
+        "text": "era",
+        "correct": true
+      },
+      {
+        "text": "fue",
+        "correct": false
+      },
+      {
+        "text": "es",
+        "correct": false
+      },
+      {
+        "text": "será",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Ella ___ guapa cuando era joven.\n【選択肢和訳】A: era（若かった頃、彼女は綺麗だった） B: fue C: es D: será\n【正解】era\n【ポイント】過去の描写には ser の線過去(era)。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Yo ___ español en la escuela.",
+    "options": [
+      {
+        "text": "estudiaba",
+        "correct": true
+      },
+      {
+        "text": "estudié",
+        "correct": false
+      },
+      {
+        "text": "estudio",
+        "correct": false
+      },
+      {
+        "text": "estudiaré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Yo ___ español en la escuela.\n【選択肢和訳】A: estudiaba（学校でスペイン語を勉強していた） B: estudié C: estudio D: estudiaré\n【正解】estudiaba\n【ポイント】学校での学習という過去の習慣に線過去。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: España es ___ que Japón.",
+    "options": [
+      {
+        "text": "más grande",
+        "correct": true
+      },
+      {
+        "text": "más pequeña",
+        "correct": false
+      },
+      {
+        "text": "tan grande",
+        "correct": false
+      },
+      {
+        "text": "menos grande",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: España es ___ que Japón.\n【選択肢和訳】A: más grande（スペインは日本より大きい） B: más pequeña C: tan grande D: menos grande\n【正解】más grande\n【ポイント】比較級：más + 形容詞 + que。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Este libro es ___ interesante ___ aquel.",
+    "options": [
+      {
+        "text": "tan ... como",
+        "correct": true
+      },
+      {
+        "text": "más ... que",
+        "correct": false
+      },
+      {
+        "text": "menos ... de",
+        "correct": false
+      },
+      {
+        "text": "muy ... para",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Este libro es ___ interesante ___ aquel.\n【選択肢和訳】A: tan ... como（この本はあの本と同じくらい面白い） B: más ... que C: menos ... de D: muy ... para\n【正解】tan ... como\n【ポイント】同級比較は tan + 形容詞 + como。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Ana es la ___ alumna de la clase.",
+    "options": [
+      {
+        "text": "mejor",
+        "correct": true
+      },
+      {
+        "text": "mejora",
+        "correct": false
+      },
+      {
+        "text": "más buena",
+        "correct": false
+      },
+      {
+        "text": "buena",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Ana es la ___ alumna de la clase.\n【選択肢和訳】A: mejor（アナはクラスで一番の生徒だ） B: mejora C: más buena D: buena\n【正解】mejor\n【ポイント】最上級は定冠詞 + mejor/peor。bueno の最上級は la mejor。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Hoy hace ___ frío que ayer.",
+    "options": [
+      {
+        "text": "menos",
+        "correct": true
+      },
+      {
+        "text": "más",
+        "correct": false
+      },
+      {
+        "text": "poco",
+        "correct": false
+      },
+      {
+        "text": "mucho",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Hoy hace ___ frío que ayer.\n【選択肢和訳】A: menos（今日は昨日より寒くない） B: más C: poco D: mucho\n【正解】menos\n【ポイント】menos + 形容詞 + que で「～より少ない」。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Me levanto a las siete ___ la mañana.",
+    "options": [
+      {
+        "text": "de",
+        "correct": true
+      },
+      {
+        "text": "en",
+        "correct": false
+      },
+      {
+        "text": "por",
+        "correct": false
+      },
+      {
+        "text": "a",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Me levanto a las siete ___ la mañana.\n【選択肢和訳】A: de（朝7時に起きます） B: en C: por D: a\n【正解】de\n【ポイント】de la mañana(午前中), de la tarde(午後), de la noche(夜)。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Después de ___ , me ducho.",
+    "options": [
+      {
+        "text": "levantarme",
+        "correct": true
+      },
+      {
+        "text": "levantar",
+        "correct": false
+      },
+      {
+        "text": "levantarme",
+        "correct": false
+      },
+      {
+        "text": "levantó",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Después de ___ , me ducho.\n【選択肢和訳】A: levantarme（起きた後、シャワーを浴びる） B: levantar C: levantarme D: levantó\n【正解】levantarme\n【ポイント】después de + 再帰不定形。después de levantarme。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: ¿Qué ___ en tus ratos libres?",
+    "options": [
+      {
+        "text": "haces",
+        "correct": true
+      },
+      {
+        "text": "hacías",
+        "correct": false
+      },
+      {
+        "text": "harás",
+        "correct": false
+      },
+      {
+        "text": "hiciste",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Qué ___ en tus ratos libres?\n【選択肢和訳】A: haces（空き時間は何をしていますか？） B: hacías C: harás D: hiciste\n【正解】haces\n【ポイント】現在の習慣的質問。¿Qué haces en tus ratos libres?"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Mi hermana siempre ___ el desayuno.",
+    "options": [
+      {
+        "text": "prepara",
+        "correct": true
+      },
+      {
+        "text": "preparaba",
+        "correct": false
+      },
+      {
+        "text": "preparará",
+        "correct": false
+      },
+      {
+        "text": "preparó",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Mi hermana siempre ___ el desayuno.\n【選択肢和訳】A: prepara（姉はいつも朝食を作る） B: preparaba C: preparará D: preparó\n【正解】prepara\n【ポイント】siempre は現在の習慣。prepara el desayuno = 朝食を準備する。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Antes de salir, ___ las luces.",
+    "options": [
+      {
+        "text": "apago",
+        "correct": true
+      },
+      {
+        "text": "apagué",
+        "correct": false
+      },
+      {
+        "text": "apagaré",
+        "correct": false
+      },
+      {
+        "text": "apagaba",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Antes de salir, ___ las luces.\n【選択肢和訳】A: apago（出かける前、電気を消す） B: apagué C: apagaré D: apagaba\n【正解】apago\n【ポイント】antes de + 不定形 で「～する前に」。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Por la noche, yo ___ televisión.",
+    "options": [
+      {
+        "text": "veo",
+        "correct": true
+      },
+      {
+        "text": "vi",
+        "correct": false
+      },
+      {
+        "text": "veré",
+        "correct": false
+      },
+      {
+        "text": "veía",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Por la noche, yo ___ televisión.\n【選択肢和訳】A: veo（夜はテレビを見ます） B: vi C: veré D: veía\n【正解】veo\n【ポイント】現在の習慣。Por la noche, veo televisión。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Para ir al banco, ___ a la derecha.",
+    "options": [
+      {
+        "text": "gira",
+        "correct": true
+      },
+      {
+        "text": "giras",
+        "correct": false
+      },
+      {
+        "text": "giras",
+        "correct": false
+      },
+      {
+        "text": "giran",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Para ir al banco, ___ a la derecha.\n【選択肢和訳】A: gira（銀行へ行くには右に曲がる） B: giras C: giras D: giran\n【正解】gira\n【ポイント】道案内の命令形(tú)：gira a la derecha = 右に曲がる。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: El museo está ___ la iglesia.",
+    "options": [
+      {
+        "text": "al lado de",
+        "correct": true
+      },
+      {
+        "text": "lejos de",
+        "correct": false
+      },
+      {
+        "text": "debajo de",
+        "correct": false
+      },
+      {
+        "text": "detrás de",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El museo está ___ la iglesia.\n【選択肢和訳】A: al lado de（美術館は教会の隣にある） B: lejos de C: debajo de D: detrás de\n【正解】al lado de\n【ポイント】al lado de(～の隣)。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Sigue ___ recto hasta el semáforo.",
+    "options": [
+      {
+        "text": "todo",
+        "correct": true
+      },
+      {
+        "text": "muy",
+        "correct": false
+      },
+      {
+        "text": "bastante",
+        "correct": false
+      },
+      {
+        "text": "mucho",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Sigue ___ recto hasta el semáforo.\n【選択肢和訳】A: todo（信号までまっすぐ進む） B: muy C: bastante D: mucho\n【正解】todo\n【ポイント】seguir todo recto = まっすぐ進む。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: ¿Cómo se ___ a la estación?",
+    "options": [
+      {
+        "text": "llega",
+        "correct": true
+      },
+      {
+        "text": "va",
+        "correct": false
+      },
+      {
+        "text": "llega",
+        "correct": false
+      },
+      {
+        "text": "viene",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Cómo se ___ a la estación?\n【選択肢和訳】A: llega（駅への行き方は？） B: va C: llega D: viene\n【正解】llega\n【ポイント】¿Cómo se llega a...? = ～へはどうやって行きますか？"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: El parque está ___ de la calle.",
+    "options": [
+      {
+        "text": "al final",
+        "correct": true
+      },
+      {
+        "text": "al principio",
+        "correct": false
+      },
+      {
+        "text": "en medio",
+        "correct": false
+      },
+      {
+        "text": "a la izquierda",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El parque está ___ de la calle.\n【選択肢和訳】A: al final（公園は通りの突き当たりにある） B: al principio C: en medio D: a la izquierda\n【正解】al final\n【ポイント】al final de(～の突き当たり)。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "¿Qué significa '¿Está lejos?'?",
+    "options": [
+      {
+        "text": "遠いですか？",
+        "correct": true
+      },
+      {
+        "text": "近いですか？",
+        "correct": false
+      },
+      {
+        "text": "どっちですか？",
+        "correct": false
+      },
+      {
+        "text": "何時ですか？",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'¿Está lejos?' の意味は？\n【選択肢和訳】A: 遠いですか？ B: 近いですか？ C: どっちですか？ D: 何時ですか？\n【正解】遠いですか？\n【ポイント】¿Está lejos? = 遠いですか？ ¿Está cerca? = 近いですか？"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: El supermercado ___ entre la farmacia y el banco.",
+    "options": [
+      {
+        "text": "está",
+        "correct": true
+      },
+      {
+        "text": "es",
+        "correct": false
+      },
+      {
+        "text": "tiene",
+        "correct": false
+      },
+      {
+        "text": "hay",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El supermercado ___ entre la farmacia y el banco.\n【選択肢和訳】A: está（スーパーは薬局と銀行の間にある） B: es C: tiene D: hay\n【正解】está\n【ポイント】場所を表すには estar。entre A y B = AとBの間。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: ¿Puede decirme dónde está ___ correos?",
+    "options": [
+      {
+        "text": "la oficina de",
+        "correct": true
+      },
+      {
+        "text": "la tienda de",
+        "correct": false
+      },
+      {
+        "text": "el parque de",
+        "correct": false
+      },
+      {
+        "text": "la escuela de",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Puede decirme dónde está ___ correos?\n【選択肢和訳】A: la oficina de（郵便局はどこですか？） B: la tienda de C: el parque de D: la escuela de\n【正解】la oficina de\n【ポイント】la oficina de correos = 郵便局。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: Hay que ___ la primera calle a la izquierda.",
+    "options": [
+      {
+        "text": "coger",
+        "correct": true
+      },
+      {
+        "text": "comer",
+        "correct": false
+      },
+      {
+        "text": "leer",
+        "correct": false
+      },
+      {
+        "text": "dormir",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Hay que ___ la primera calle a la izquierda.\n【選択肢和訳】A: coger（最初の通りを左に曲がらなければならない） B: comer C: leer D: dormir\n【正解】coger\n【ポイント】hay que + 不定形 = ～しなければならない。"
+  },
+  {
+    "category": "A2 基礎",
+    "question": "Complete: El hospital está ___ la colina.",
+    "options": [
+      {
+        "text": "encima de",
+        "correct": true
+      },
+      {
+        "text": "debajo de",
+        "correct": false
+      },
+      {
+        "text": "al lado de",
+        "correct": false
+      },
+      {
+        "text": "delante de",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El hospital está ___ la colina.\n【選択肢和訳】A: encima de（病院は丘の上にある） B: debajo de C: al lado de D: delante de\n【正解】encima de\n【ポイント】encima de(～の上に)。El hospital está encima de la colina。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Quiero que tú ___ conmigo.",
+    "options": [
+      {
+        "text": "vengas",
+        "correct": true
+      },
+      {
+        "text": "viene",
+        "correct": false
+      },
+      {
+        "text": "venir",
+        "correct": false
+      },
+      {
+        "text": "vendrás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Quiero que tú ___ conmigo.\n【選択肢和訳】A: vengas（君と一緒に来てほしい） B: viene C: venir D: vendrás\n【正解】vengas\n【ポイント】querer que + 接続法現在。venir の接続法 tú 形：vengas。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Es posible que ellos ___ mañana.",
+    "options": [
+      {
+        "text": "lleguen",
+        "correct": true
+      },
+      {
+        "text": "llegan",
+        "correct": false
+      },
+      {
+        "text": "llegar",
+        "correct": false
+      },
+      {
+        "text": "llegarán",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Es posible que ellos ___ mañana.\n【選択肢和訳】A: lleguen（明日彼らが着く可能性がある） B: llegan C: llegar D: llegarán\n【正解】lleguen\n【ポイント】es posible que + 接続法。llegar の接続法 ellos 形：lleguen。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Ojalá ___ buen tiempo mañana.",
+    "options": [
+      {
+        "text": "haga",
+        "correct": true
+      },
+      {
+        "text": "hace",
+        "correct": false
+      },
+      {
+        "text": "hará",
+        "correct": false
+      },
+      {
+        "text": "hiciere",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Ojalá ___ buen tiempo mañana.\n【選択肢和訳】A: haga（明日いい天気でありますように） B: hace C: hará D: hiciere\n【正解】haga\n【ポイント】ojalá + 接続法現在で「～でありますように」。hacer → haga。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Dudo que María ___ la verdad.",
+    "options": [
+      {
+        "text": "diga",
+        "correct": true
+      },
+      {
+        "text": "dice",
+        "correct": false
+      },
+      {
+        "text": "dirá",
+        "correct": false
+      },
+      {
+        "text": "decía",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Dudo que María ___ la verdad.\n【選択肢和訳】A: diga（マリアが真実を言っているか疑わしい） B: dice C: dirá D: decía\n【正解】diga\n【ポイント】dudar que + 接続法。decir の接続法 ella 形：diga。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Te recomiendo que ___ más ejercicio.",
+    "options": [
+      {
+        "text": "hagas",
+        "correct": true
+      },
+      {
+        "text": "haces",
+        "correct": false
+      },
+      {
+        "text": "harás",
+        "correct": false
+      },
+      {
+        "text": "hacías",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Te recomiendo que ___ más ejercicio.\n【選択肢和訳】A: hagas（もっと運動するよう勧める） B: haces C: harás D: hacías\n【正解】hagas\n【ポイント】recomendar que + 接続法。hacer → hagas。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: No creo que él ___ español.",
+    "options": [
+      {
+        "text": "hable",
+        "correct": true
+      },
+      {
+        "text": "habla",
+        "correct": false
+      },
+      {
+        "text": "hablará",
+        "correct": false
+      },
+      {
+        "text": "habló",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: No creo que él ___ español.\n【選択肢和訳】A: hable（彼がスペイン語を話せるとは思えない） B: habla C: hablará D: habló\n【正解】hable\n【ポイント】no creer que + 接続法。hablar → hable。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Es importante que nosotros ___ el medio ambiente.",
+    "options": [
+      {
+        "text": "protejamos",
+        "correct": true
+      },
+      {
+        "text": "protegemos",
+        "correct": false
+      },
+      {
+        "text": "proteger",
+        "correct": false
+      },
+      {
+        "text": "protegeremos",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Es importante que nosotros ___ el medio ambiente.\n【選択肢和訳】A: protejamos（私たちが環境を保護することが重要だ） B: protegemos C: proteger D: protegeremos\n【正解】protejamos\n【ポイント】es importante que + 接続法。proteger → protejamos。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Prefiero que tú ___ temprano.",
+    "options": [
+      {
+        "text": "vuelvas",
+        "correct": true
+      },
+      {
+        "text": "vuelves",
+        "correct": false
+      },
+      {
+        "text": "volver",
+        "correct": false
+      },
+      {
+        "text": "volverás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Prefiero que tú ___ temprano.\n【選択肢和訳】A: vuelvas（君に早く帰ってほしい） B: vuelves C: volver D: volverás\n【正解】vuelvas\n【ポイント】preferir que + 接続法。volver → vuelvas。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Busco un apartamento que ___ cerca del centro.",
+    "options": [
+      {
+        "text": "esté",
+        "correct": true
+      },
+      {
+        "text": "está",
+        "correct": false
+      },
+      {
+        "text": "estará",
+        "correct": false
+      },
+      {
+        "text": "estuvo",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Busco un apartamento que ___ cerca del centro.\n【選択肢和訳】A: esté（中心部に近いアパートを探している） B: está C: estará D: estuvo\n【正解】esté\n【ポイント】関係節でまだ特定できないものには接続法。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Me sorprende que no ___ a la reunión.",
+    "options": [
+      {
+        "text": "venga",
+        "correct": true
+      },
+      {
+        "text": "viene",
+        "correct": false
+      },
+      {
+        "text": "vendrá",
+        "correct": false
+      },
+      {
+        "text": "vino",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Me sorprende que no ___ a la reunión.\n【選択肢和訳】A: venga（会議に来ないとは驚きだ） B: viene C: vendrá D: vino\n【正解】venga\n【ポイント】sorprender que + 接続法。感情動詞 + que に接続法。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Si tuviera dinero, ___ un coche.",
+    "options": [
+      {
+        "text": "compraría",
+        "correct": true
+      },
+      {
+        "text": "compré",
+        "correct": false
+      },
+      {
+        "text": "compro",
+        "correct": false
+      },
+      {
+        "text": "compraré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Si tuviera dinero, ___ un coche.\n【選択肢和訳】A: compraría（お金があったら車を買うのに） B: compré C: compro D: compraré\n【正解】compraría\n【ポイント】不実現の条件：Si + 過去不完全 + 条件法。compraría = 買うだろう。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Si ___ , no iría a la fiesta.",
+    "options": [
+      {
+        "text": "lloviera",
+        "correct": true
+      },
+      {
+        "text": "llueve",
+        "correct": false
+      },
+      {
+        "text": "llovió",
+        "correct": false
+      },
+      {
+        "text": "lloverá",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Si ___ , no iría a la fiesta.\n【選択肢和訳】A: lloviera（もし雨が降ったら、パーティーに行かないのに） B: llueve C: llovió D: lloverá\n【正解】lloviera\n【ポイント】Si + 接続法過去 + 条件法。Si lloviera = もし雨が降ったら。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Yo te ___ si pudiera.",
+    "options": [
+      {
+        "text": "ayudaría",
+        "correct": true
+      },
+      {
+        "text": "ayudé",
+        "correct": false
+      },
+      {
+        "text": "ayudo",
+        "correct": false
+      },
+      {
+        "text": "ayudaré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Yo te ___ si pudiera.\n【選択肢和訳】A: ayudaría（できたら君を助けるのに） B: ayudé C: ayudo D: ayudaré\n【正解】ayudaría\n【ポイント】条件法は助動詞ía。ayudaría = 助けるだろう。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: ¿Qué ___ si ganaras la lotería?",
+    "options": [
+      {
+        "text": "harías",
+        "correct": true
+      },
+      {
+        "text": "haces",
+        "correct": false
+      },
+      {
+        "text": "hiciste",
+        "correct": false
+      },
+      {
+        "text": "harás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Qué ___ si ganaras la lotería?\n【選択肢和訳】A: harías（宝くじに当たったら何をする？） B: haces C: hiciste D: harás\n【正解】harías\n【ポイント】仮想の質問。Si + 接続法過去 + 条件法。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Me gustaría ___ contigo, pero no puedo.",
+    "options": [
+      {
+        "text": "salir",
+        "correct": true
+      },
+      {
+        "text": "salo",
+        "correct": false
+      },
+      {
+        "text": "saliera",
+        "correct": false
+      },
+      {
+        "text": "saldré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Me gustaría ___ contigo, pero no puedo.\n【選択肢和訳】A: salir（君と出かけたいけど、無理） B: salo C: saliera D: saldré\n【正解】salir\n【ポイント】gustaría + 不定形 は丁寧な希望。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Si yo ___ presidente, reduciría los impuestos.",
+    "options": [
+      {
+        "text": "fuera",
+        "correct": true
+      },
+      {
+        "text": "soy",
+        "correct": false
+      },
+      {
+        "text": "fui",
+        "correct": false
+      },
+      {
+        "text": "seré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Si yo ___ presidente, reduciría los impuestos.\n【選択肢和訳】A: fuera（もし私が大統領なら、税金を減らすのに） B: soy C: fui D: seré\n【正解】fuera\n【ポイント】Si + 接続法過去(ser → fuera) + 条件法。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: ¿Podrías ___ la ventana, por favor?",
+    "options": [
+      {
+        "text": "abrir",
+        "correct": true
+      },
+      {
+        "text": "abres",
+        "correct": false
+      },
+      {
+        "text": "abrías",
+        "correct": false
+      },
+      {
+        "text": "abrirás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Podrías ___ la ventana, por favor?\n【選択肢和訳】A: abrir（窓を開けてくれますか？） B: abres C: abrías D: abrirás\n【正解】abrir\n【ポイント】条件法は丁寧な依頼にも使う。¿Podrías abrir...?"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Deberías ___ más agua.",
+    "options": [
+      {
+        "text": "beber",
+        "correct": true
+      },
+      {
+        "text": "bebes",
+        "correct": false
+      },
+      {
+        "text": "bebiste",
+        "correct": false
+      },
+      {
+        "text": "beberás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Deberías ___ más agua.\n【選択肢和訳】A: beber（もっと水を飲むべきだ） B: bebes C: bebiste D: beberás\n【正解】beber\n【ポイント】debería(s) + 不定形 で「～すべき」。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Si estudiaras más, ___ mejores notas.",
+    "options": [
+      {
+        "text": "sacarías",
+        "correct": true
+      },
+      {
+        "text": "sacas",
+        "correct": false
+      },
+      {
+        "text": "sacaste",
+        "correct": false
+      },
+      {
+        "text": "sacarás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Si estudiaras más, ___ mejores notas.\n【選択肢和訳】A: sacarías（もっと勉強したら良い点を取れるのに） B: sacas C: sacaste D: sacarás\n【正解】sacarías\n【ポイント】Si + 接続法過去 + 条件法。sacar → sacarías。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Me ___ vivir en España.",
+    "options": [
+      {
+        "text": "gustaría",
+        "correct": true
+      },
+      {
+        "text": "gusta",
+        "correct": false
+      },
+      {
+        "text": "gustó",
+        "correct": false
+      },
+      {
+        "text": "gustará",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Me ___ vivir en España.\n【選択肢和訳】A: gustaría（スペインに住みたい） B: gusta C: gustó D: gustará\n【正解】gustaría\n【ポイント】gustaría + 不定形 で「～したい」。条件法現在は控えめな希望。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Este regalo es ___ ti.",
+    "options": [
+      {
+        "text": "para",
+        "correct": true
+      },
+      {
+        "text": "por",
+        "correct": false
+      },
+      {
+        "text": "con",
+        "correct": false
+      },
+      {
+        "text": "sin",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Este regalo es ___ ti.\n【選択肢和訳】A: para（このプレゼントは君のために） B: por C: con D: sin\n【正解】para\n【ポイント】para + 人 は「～のために」（受取人）。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Gracias ___ tu ayuda.",
+    "options": [
+      {
+        "text": "por",
+        "correct": true
+      },
+      {
+        "text": "para",
+        "correct": false
+      },
+      {
+        "text": "con",
+        "correct": false
+      },
+      {
+        "text": "de",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Gracias ___ tu ayuda.\n【選択肢和訳】A: por（手伝ってくれてありがとう） B: para C: con D: de\n【正解】por\n【ポイント】gracias por + 名詞/不定形 で「～の理由でありがとう」。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: El autobús pasa ___ la ciudad.",
+    "options": [
+      {
+        "text": "por",
+        "correct": true
+      },
+      {
+        "text": "para",
+        "correct": false
+      },
+      {
+        "text": "a",
+        "correct": false
+      },
+      {
+        "text": "en",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El autobús pasa ___ la ciudad.\n【選択肢和訳】A: por（バスは市内を通る） B: para C: a D: en\n【正解】por\n【ポイント】por は「～を通って」。El autobús pasa por la ciudad。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Tengo que estudiar ___ el examen.",
+    "options": [
+      {
+        "text": "para",
+        "correct": true
+      },
+      {
+        "text": "por",
+        "correct": false
+      },
+      {
+        "text": "a",
+        "correct": false
+      },
+      {
+        "text": "con",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Tengo que estudiar ___ el examen.\n【選択肢和訳】A: para（試験のために勉強しなければならない） B: por C: a D: con\n【正解】para\n【ポイント】para は「～の目的で」。para el examen = 試験のために。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Vamos ___ avión.",
+    "options": [
+      {
+        "text": "por",
+        "correct": true
+      },
+      {
+        "text": "para",
+        "correct": false
+      },
+      {
+        "text": "en",
+        "correct": false
+      },
+      {
+        "text": "con",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Vamos ___ avión.\n【選択肢和訳】A: por（飛行機で行く） B: para C: en D: con\n【正解】por\n【ポイント】交通手段は por。ir por avión = 飛行機で行く。en avión でも可。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Pago ___ internet.",
+    "options": [
+      {
+        "text": "por",
+        "correct": true
+      },
+      {
+        "text": "para",
+        "correct": false
+      },
+      {
+        "text": "con",
+        "correct": false
+      },
+      {
+        "text": "a",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Pago ___ internet.\n【選択肢和訳】A: por（インターネット代を払う） B: para C: con D: a\n【正解】por\n【ポイント】por は交換・対価。Pagar por algo = ～の代金を払う。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: El libro es ___ leer mañana.",
+    "options": [
+      {
+        "text": "para",
+        "correct": true
+      },
+      {
+        "text": "por",
+        "correct": false
+      },
+      {
+        "text": "a",
+        "correct": false
+      },
+      {
+        "text": "en",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El libro es ___ leer mañana.\n【選択肢和訳】A: para（この本は明日読むためのもの） B: por C: a D: en\n【正解】para\n【ポイント】para + 不定形 は「～するための（期限）」。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Caminamos ___ la playa.",
+    "options": [
+      {
+        "text": "por",
+        "correct": true
+      },
+      {
+        "text": "para",
+        "correct": false
+      },
+      {
+        "text": "a",
+        "correct": false
+      },
+      {
+        "text": "en",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Caminamos ___ la playa.\n【選択肢和訳】A: por（ビーチを散歩した） B: para C: a D: en\n【正解】por\n【ポイント】por は「～に沿って」。Caminamos por la playa。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Lo hice ___ amor.",
+    "options": [
+      {
+        "text": "por",
+        "correct": true
+      },
+      {
+        "text": "para",
+        "correct": false
+      },
+      {
+        "text": "de",
+        "correct": false
+      },
+      {
+        "text": "con",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Lo hice ___ amor.\n【選択肢和訳】A: por（愛のためにした） B: para C: de D: con\n【正解】por\n【ポイント】por は「～の理由で」。por amor = 愛のために。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Necesito esto ___ mañana.",
+    "options": [
+      {
+        "text": "para",
+        "correct": true
+      },
+      {
+        "text": "por",
+        "correct": false
+      },
+      {
+        "text": "a",
+        "correct": false
+      },
+      {
+        "text": "hasta",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Necesito esto ___ mañana.\n【選択肢和訳】A: para（これを明日までに必要としている） B: por C: a D: hasta\n【正解】para\n【ポイント】para は期限。para mañana = 明日までに。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "¿Cuál es la profesión de la persona que atiende pacientes?",
+    "options": [
+      {
+        "text": "Médico",
+        "correct": true
+      },
+      {
+        "text": "Profesor",
+        "correct": false
+      },
+      {
+        "text": "Abogado",
+        "correct": false
+      },
+      {
+        "text": "Ingeniero",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】患者を診る職業は？\n【選択肢和訳】A: Médico（医者（Médico）） B: Profesor（教師（Profesor）） C: Abogado（弁護士（Abogado）） D: Ingeniero（エンジニア（Ingeniero））\n【正解】Médico\n【ポイント】médico(医者), profesor(教師), abogado(弁護士), ingeniero(エンジニア)。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Me ___ la cabeza desde ayer.",
+    "options": [
+      {
+        "text": "duele",
+        "correct": true
+      },
+      {
+        "text": "duelo",
+        "correct": false
+      },
+      {
+        "text": "dueles",
+        "correct": false
+      },
+      {
+        "text": "dolemos",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Me ___ la cabeza desde ayer.\n【選択肢和訳】A: duele（昨日から頭が痛い） B: duelo C: dueles D: dolemos\n【正解】duele\n【ポイント】doler は gusta と同じ構文。Me duele la cabeza = 頭が痛い。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "¿Qué significa 'tengo tos'?",
+    "options": [
+      {
+        "text": "咳が出る",
+        "correct": true
+      },
+      {
+        "text": "熱がある",
+        "correct": false
+      },
+      {
+        "text": "お腹が痛い",
+        "correct": false
+      },
+      {
+        "text": "鼻水が出る",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'tengo tos' の意味は？\n【選択肢和訳】A: 咳が出る B: 熱がある C: お腹が痛い D: 鼻水が出る\n【正解】咳が出る\n【ポイント】tener tos = 咳が出る。tener fiebre = 熱がある。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: El ___ me recetó antibióticos.",
+    "options": [
+      {
+        "text": "médico",
+        "correct": true
+      },
+      {
+        "text": "profesor",
+        "correct": false
+      },
+      {
+        "text": "abogado",
+        "correct": false
+      },
+      {
+        "text": "mecánico",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El ___ me recetó antibióticos.\n【選択肢和訳】A: médico（医者が抗生物質を処方した） B: profesor C: abogado D: mecánico\n【正解】médico\n【ポイント】médico が処方箋を書く。recetar antibióticos = 抗生物質を処方。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Tienes que tomar la medicina tres ___ al día.",
+    "options": [
+      {
+        "text": "veces",
+        "correct": true
+      },
+      {
+        "text": "días",
+        "correct": false
+      },
+      {
+        "text": "horas",
+        "correct": false
+      },
+      {
+        "text": "meses",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Tienes que tomar la medicina tres ___ al día.\n【選択肢和訳】A: veces（1日3回薬を飲まなければならない） B: días C: horas D: meses\n【正解】veces\n【ポイント】tres veces al día = 1日3回。una vez al día = 1日1回。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: El dentista me dijo que ___ menos dulces.",
+    "options": [
+      {
+        "text": "comiera",
+        "correct": true
+      },
+      {
+        "text": "como",
+        "correct": false
+      },
+      {
+        "text": "comeré",
+        "correct": false
+      },
+      {
+        "text": "comí",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El dentista me dijo que ___ menos dulces.\n【選択肢和訳】A: comiera（歯医者は甘いものを控えるように言った） B: como C: comeré D: comí\n【正解】comiera\n【ポイント】decir que + 接続法過去（間接命令）。comer → comiera。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "¿Qué significa 'estirar los músculos'?",
+    "options": [
+      {
+        "text": "筋肉を伸ばす",
+        "correct": true
+      },
+      {
+        "text": "筋肉を鍛える",
+        "correct": false
+      },
+      {
+        "text": "骨を治す",
+        "correct": false
+      },
+      {
+        "text": "関節を動かす",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'estirar los músculos' の意味は？\n【選択肢和訳】A: 筋肉を伸ばす B: 筋肉を鍛える C: 骨を治す D: 関節を動かす\n【正解】筋肉を伸ばす\n【ポイント】estirar = 伸ばす。estiramientos = ストレッチ。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Fui al hospital porque me ___ el tobillo.",
+    "options": [
+      {
+        "text": "torcí",
+        "correct": true
+      },
+      {
+        "text": "torcía",
+        "correct": false
+      },
+      {
+        "text": "tuerzo",
+        "correct": false
+      },
+      {
+        "text": "torceré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Fui al hospital porque me ___ el tobillo.\n【選択肢和訳】A: torcí（足首を捻挫して病院に行った） B: torcía C: tuerzo D: torceré\n【正解】torcí\n【ポイント】torcerse(捻挫する)の点過去 yo 形：me torcí。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: La ___ revisó la receta.",
+    "options": [
+      {
+        "text": "farmacéutica",
+        "correct": true
+      },
+      {
+        "text": "médica",
+        "correct": false
+      },
+      {
+        "text": "enfermera",
+        "correct": false
+      },
+      {
+        "text": "paciente",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: La ___ revisó la receta.\n【選択肢和訳】A: farmacéutica（薬剤師が処方箋を確認した） B: médica C: enfermera D: paciente\n【正解】farmacéutica\n【ポイント】farmacéutica は薬剤師。処方箋に基づいて薬を調剤。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "¿Cuál es el femenino de 'el abogado'?",
+    "options": [
+      {
+        "text": "la abogada",
+        "correct": true
+      },
+      {
+        "text": "la abogado",
+        "correct": false
+      },
+      {
+        "text": "la abogadora",
+        "correct": false
+      },
+      {
+        "text": "el abogada",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'el abogado' の女性形は？\n【選択肢和訳】A: la abogada B: la abogado C: la abogadora D: el abogada\n【正解】la abogada\n【ポイント】-ado/-ada で女性形。el abogado → la abogada。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: El hombre ___ vive aquí es mi vecino.",
+    "options": [
+      {
+        "text": "que",
+        "correct": true
+      },
+      {
+        "text": "quien",
+        "correct": false
+      },
+      {
+        "text": "cual",
+        "correct": false
+      },
+      {
+        "text": "cuyo",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El hombre ___ vive aquí es mi vecino.\n【選択肢和訳】A: que（ここに住んでいる男の人は私の隣人です） B: quien C: cual D: cuyo\n【正解】que\n【ポイント】関係代名詞 que は人にも物にも使える。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: La casa ___ compramos es muy grande.",
+    "options": [
+      {
+        "text": "que",
+        "correct": true
+      },
+      {
+        "text": "quien",
+        "correct": false
+      },
+      {
+        "text": "donde",
+        "correct": false
+      },
+      {
+        "text": "cual",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: La casa ___ compramos es muy grande.\n【選択肢和訳】A: que（私たちが買った家はとても大きい） B: quien C: donde D: cual\n【正解】que\n【ポイント】物の先行詞に続く関係代名詞は que が一般的。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Es un lugar ___ se puede nadar.",
+    "options": [
+      {
+        "text": "donde",
+        "correct": true
+      },
+      {
+        "text": "que",
+        "correct": false
+      },
+      {
+        "text": "quien",
+        "correct": false
+      },
+      {
+        "text": "cual",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Es un lugar ___ se puede nadar.\n【選択肢和訳】A: donde（泳げる場所です） B: que C: quien D: cual\n【正解】donde\n【ポイント】場所の先行詞には donde。donde = en el que。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: La mujer ___ hijo estudia aquí es profesora.",
+    "options": [
+      {
+        "text": "cuyo",
+        "correct": true
+      },
+      {
+        "text": "que",
+        "correct": false
+      },
+      {
+        "text": "donde",
+        "correct": false
+      },
+      {
+        "text": "quien",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: La mujer ___ hijo estudia aquí es profesora.\n【選択肢和訳】A: cuyo（息子がここで勉強している女性は先生です） B: que C: donde D: quien\n【正解】cuyo\n【ポイント】cuyo は「所有」の関係代名詞。cuyo hijo = 彼女の息子。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: No sé ___ ha llamado.",
+    "options": [
+      {
+        "text": "quién",
+        "correct": true
+      },
+      {
+        "text": "que",
+        "correct": false
+      },
+      {
+        "text": "cual",
+        "correct": false
+      },
+      {
+        "text": "donde",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: No sé ___ ha llamado.\n【選択肢和訳】A: quién（誰が電話したかわからない） B: que C: cual D: donde\n【正解】quién\n【ポイント】間接疑問：No sé quién ha llamado = 誰が電話したか分からない。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Esto es ___ te dije ayer.",
+    "options": [
+      {
+        "text": "lo que",
+        "correct": true
+      },
+      {
+        "text": "que",
+        "correct": false
+      },
+      {
+        "text": "lo cual",
+        "correct": false
+      },
+      {
+        "text": "quien",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Esto es ___ te dije ayer.\n【選択肢和訳】A: lo que（これが昨日言ったことだ） B: que C: lo cual D: quien\n【正解】lo que\n【ポイント】lo que は「～こと」を指す中性の関係代名詞。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: El artículo ___ leí era interesante.",
+    "options": [
+      {
+        "text": "que",
+        "correct": true
+      },
+      {
+        "text": "donde",
+        "correct": false
+      },
+      {
+        "text": "quien",
+        "correct": false
+      },
+      {
+        "text": "cuyo",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El artículo ___ leí era interesante.\n【選択肢和訳】A: que（読んだ記事は面白かった） B: donde C: quien D: cuyo\n【正解】que\n【ポイント】直接目的語の関係代名詞として que。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: La ciudad ___ nací es Barcelona.",
+    "options": [
+      {
+        "text": "donde",
+        "correct": true
+      },
+      {
+        "text": "que",
+        "correct": false
+      },
+      {
+        "text": "quien",
+        "correct": false
+      },
+      {
+        "text": "cual",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: La ciudad ___ nací es Barcelona.\n【選択肢和訳】A: donde（生まれた街はバルセロナだ） B: que C: quien D: cual\n【正解】donde\n【ポイント】都市のような場所の先行詞には donde。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Todo ___ dijo era mentira.",
+    "options": [
+      {
+        "text": "lo que",
+        "correct": true
+      },
+      {
+        "text": "que",
+        "correct": false
+      },
+      {
+        "text": "lo cual",
+        "correct": false
+      },
+      {
+        "text": "quien",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Todo ___ dijo era mentira.\n【選択肢和訳】A: lo que（彼が言ったことすべては嘘だった） B: que C: lo cual D: quien（quion）\n【正解】lo que\n【ポイント】「彼が言ったことすべて」は lo que。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Se ___ que va a llover.",
+    "options": [
+      {
+        "text": "dice",
+        "correct": true
+      },
+      {
+        "text": "habla",
+        "correct": false
+      },
+      {
+        "text": "cuenta",
+        "correct": false
+      },
+      {
+        "text": "piensa",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Se ___ que va a llover.\n【選択肢和訳】A: dice（雨が降るそうです） B: habla C: cuenta D: piensa\n【正解】dice\n【ポイント】se dice は「～と言われている」（受け身）。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Aunque llueve, ___ a correr.",
+    "options": [
+      {
+        "text": "sigo",
+        "correct": true
+      },
+      {
+        "text": "paro",
+        "correct": false
+      },
+      {
+        "text": "empiezo",
+        "correct": false
+      },
+      {
+        "text": "termino",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Aunque llueve, ___ a correr.\n【選択肢和訳】A: sigo（雨が降っているが、ランニングを続ける） B: paro C: empiezo D: termino\n【正解】sigo\n【ポイント】aunque = ～けれども。譲歩を表す。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Apenas ___ llegado cuando empezó a llover.",
+    "options": [
+      {
+        "text": "había",
+        "correct": true
+      },
+      {
+        "text": "he",
+        "correct": false
+      },
+      {
+        "text": "hice",
+        "correct": false
+      },
+      {
+        "text": "fue",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Apenas ___ llegado cuando empezó a llover.\n【選択肢和訳】A: había（着いたとたんに雨が降り始めた） B: he C: hice D: fue\n【正解】había\n【ポイント】apenas + 過去完了 + cuando で「～したとたん」。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "¿Qué significa 'estar al tanto de'?",
+    "options": [
+      {
+        "text": "最新情報を知っている",
+        "correct": true
+      },
+      {
+        "text": "遅れている",
+        "correct": false
+      },
+      {
+        "text": "無関心である",
+        "correct": false
+      },
+      {
+        "text": "飽きている",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'estar al tanto de' の意味は？\n【選択肢和訳】A: 最新情報を知っている B: 遅れている C: 無関心である D: 飽きている\n【正解】最新情報を知っている\n【ポイント】estar al tanto de = ～について最新情報を持っている。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Llevaba dos horas ___ cuando ella llegó.",
+    "options": [
+      {
+        "text": "esperando",
+        "correct": true
+      },
+      {
+        "text": "esperar",
+        "correct": false
+      },
+      {
+        "text": "esperó",
+        "correct": false
+      },
+      {
+        "text": "espera",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Llevaba dos horas ___ cuando ella llegó.\n【選択肢和訳】A: esperando（彼女が着くまで2時間待っていた） B: esperar C: esperó D: espera\n【正解】esperando\n【ポイント】llevar + 時間 + gerundio で「～し続けている」。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: No me acostumbro ___ el clima frío.",
+    "options": [
+      {
+        "text": "a",
+        "correct": true
+      },
+      {
+        "text": "en",
+        "correct": false
+      },
+      {
+        "text": "por",
+        "correct": false
+      },
+      {
+        "text": "con",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: No me acostumbro ___ el clima frío.\n【選択肢和訳】A: a（寒い気候に慣れない） B: en C: por D: con\n【正解】a\n【ポイント】acostumbrarse a + 名詞/不定形 = ～に慣れる。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Se prohibe ___ en este edificio.",
+    "options": [
+      {
+        "text": "fumar",
+        "correct": true
+      },
+      {
+        "text": "fumando",
+        "correct": false
+      },
+      {
+        "text": "fumado",
+        "correct": false
+      },
+      {
+        "text": "fumar",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Se prohibe ___ en este edificio.\n【選択肢和訳】A: fumar（この建物内での喫煭は禁止されている） B: fumando C: fumado D: fumar\n【正解】fumar\n【ポイント】se prohibe + 不定形 = ～が禁止されている。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Es difícil ___ este examen.",
+    "options": [
+      {
+        "text": "aprobar",
+        "correct": true
+      },
+      {
+        "text": "aprobando",
+        "correct": false
+      },
+      {
+        "text": "aprobado",
+        "correct": false
+      },
+      {
+        "text": "aprobar",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Es difícil ___ este examen.\n【選択肢和訳】A: aprobar（この試験に合格するのは難しい） B: aprobando C: aprobado D: aprobar\n【正解】aprobar\n【ポイント】es + 形容詞 + 不定形。Es difícil aprobar。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: ¿Te importa si ___ la ventana?",
+    "options": [
+      {
+        "text": "abro",
+        "correct": true
+      },
+      {
+        "text": "abría",
+        "correct": false
+      },
+      {
+        "text": "abriré",
+        "correct": false
+      },
+      {
+        "text": "abrir",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿Te importa si ___ la ventana?\n【選択肢和訳】A: abro（窓を開けてもいいですか？） B: abría C: abriré D: abrir\n【正解】abro\n【ポイント】¿Te importa si...? = ～してもいいですか？丁寧な許可。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: Hace años que no ___ a mi abuela.",
+    "options": [
+      {
+        "text": "veo",
+        "correct": true
+      },
+      {
+        "text": "vi",
+        "correct": false
+      },
+      {
+        "text": "veré",
+        "correct": false
+      },
+      {
+        "text": "veía",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Hace años que no ___ a mi abuela.\n【選択肢和訳】A: veo（何年も祖母に会っていない） B: vi C: veré D: veía\n【正解】veo\n【ポイント】hace + 時間 + que + 現在形 = ～以来～ない。"
+  },
+  {
+    "category": "B1 中級",
+    "question": "Complete: En México se habla español, al igual que en ___.",
+    "options": [
+      {
+        "text": "Colombia",
+        "correct": true
+      },
+      {
+        "text": "Brasil",
+        "correct": false
+      },
+      {
+        "text": "Francia",
+        "correct": false
+      },
+      {
+        "text": "Canadá",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: En México se habla español, al igual que en ___.\n【選択肢和訳】A: Colombia（メキシコと同様、コロンビアでもスペイン語が話される） B: Brasil C: Francia D: Canadá\n【正解】Colombia\n【ポイント】メキシコとコロンビアはスペイン語圏。ブラジルはポルトガル語。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Si ___ sabido, habría ido.",
+    "options": [
+      {
+        "text": "hubiera",
+        "correct": true
+      },
+      {
+        "text": "había",
+        "correct": false
+      },
+      {
+        "text": "he",
+        "correct": false
+      },
+      {
+        "text": "haya",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Si ___ sabido, habría ido.\n【選択肢和訳】A: hubiera（知っていたら行ったのに） B: había C: he D: haya\n【正解】hubiera\n【ポイント】過去の不実現：Si + 接続法過去完了 + 条件法過去完了。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Ojalá ___ vuelto a tiempo.",
+    "options": [
+      {
+        "text": "hubiera",
+        "correct": true
+      },
+      {
+        "text": "volvió",
+        "correct": false
+      },
+      {
+        "text": "volverá",
+        "correct": false
+      },
+      {
+        "text": "vuelva",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Ojalá ___ vuelto a tiempo.\n【選択肢和訳】A: hubiera（間に合って帰ってきていればよかったのに） B: volvió C: volverá D: vuelva\n【正解】hubiera\n【ポイント】ojalá + 接続法過去完了 は「～していればよかったのに」。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Dudo que ___ podido hacerlo solo.",
+    "options": [
+      {
+        "text": "haya",
+        "correct": true
+      },
+      {
+        "text": "ha",
+        "correct": false
+      },
+      {
+        "text": "había",
+        "correct": false
+      },
+      {
+        "text": "habrá",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Dudo que ___ podido hacerlo solo.\n【選択肢和訳】A: haya（一人でできたとは思えない） B: ha C: había D: habrá\n【正解】haya\n【ポイント】dudar que + 接続法現在完了。haber → haya。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Es raro que no ___ nada.",
+    "options": [
+      {
+        "text": "haya dicho",
+        "correct": true
+      },
+      {
+        "text": "ha dicho",
+        "correct": false
+      },
+      {
+        "text": "dirá",
+        "correct": false
+      },
+      {
+        "text": "decía",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Es raro que no ___ nada.\n【選択肢和訳】A: haya dicho（何も言わないのはおかしい） B: ha dicho C: dirá D: decía\n【正解】haya dicho\n【ポイント】es raro que + 接続法。haya dicho = 言った(接続法現在完了)。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Me alegra que ___ aprobado el examen.",
+    "options": [
+      {
+        "text": "hayas",
+        "correct": true
+      },
+      {
+        "text": "has",
+        "correct": false
+      },
+      {
+        "text": "habías",
+        "correct": false
+      },
+      {
+        "text": "habrás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Me alegra que ___ aprobado el examen.\n【選択肢和訳】A: hayas（試験に合格して嬉しい） B: has C: habías D: habrás\n【正解】hayas\n【ポイント】alegrarse que + 接続法現在完了。haber → hayas。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Buscaba a alguien que ___ francés.",
+    "options": [
+      {
+        "text": "hablara",
+        "correct": true
+      },
+      {
+        "text": "hablaba",
+        "correct": false
+      },
+      {
+        "text": "habla",
+        "correct": false
+      },
+      {
+        "text": "habló",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Buscaba a alguien que ___ francés.\n【選択肢和訳】A: hablara（フランス語を話す人を探していた） B: hablaba C: habla D: habló\n【正解】hablara\n【ポイント】関係節で未特定の人には接続法過去。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: No fui a la fiesta porque no me ___ invitado.",
+    "options": [
+      {
+        "text": "habían",
+        "correct": true
+      },
+      {
+        "text": "han",
+        "correct": false
+      },
+      {
+        "text": "habían",
+        "correct": false
+      },
+      {
+        "text": "hayan",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: No fui a la fiesta porque no me ___ invitado.\n【選択肢和訳】A: habían（招待されなかったからパーティーに行かなかった） B: han C: habían D: hayan\n【正解】habían\n【ポイント】過去完了の受け身：me habían invitado。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Si hubiera estudiado más, ___ aprobado.",
+    "options": [
+      {
+        "text": "habría",
+        "correct": true
+      },
+      {
+        "text": "habré",
+        "correct": false
+      },
+      {
+        "text": "he",
+        "correct": false
+      },
+      {
+        "text": "había",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Si hubiera estudiado más, ___ aprobado.\n【選択肢和訳】A: habría（もっと勉強していたら合格していたのに） B: habré C: he D: había\n【正解】habría\n【ポイント】Si + 接続法過去完了 + 条件法過去完了。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Espero que para entonces ya ___ terminado.",
+    "options": [
+      {
+        "text": "haya",
+        "correct": true
+      },
+      {
+        "text": "ha",
+        "correct": false
+      },
+      {
+        "text": "habrá",
+        "correct": false
+      },
+      {
+        "text": "había",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Espero que para entonces ya ___ terminado.\n【選択肢和訳】A: haya（その時までに終わっていることを期待する） B: ha C: habrá D: había\n【正解】haya\n【ポイント】esperar que + 接続法現在完了。未来の完了を期待。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Por más que ___ , no lo entiendes.",
+    "options": [
+      {
+        "text": "estudies",
+        "correct": true
+      },
+      {
+        "text": "estudias",
+        "correct": false
+      },
+      {
+        "text": "estudiaste",
+        "correct": false
+      },
+      {
+        "text": "estudiarás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Por más que ___ , no lo entiendes.\n【選択肢和訳】A: estudies（いくら勉強しても理解できない） B: estudias C: estudiaste D: estudiarás\n【正解】estudies\n【ポイント】por más que + 接続法現在 は「いくら～しても」。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Le escribo para ___ su curriculum.",
+    "options": [
+      {
+        "text": "solicitar",
+        "correct": true
+      },
+      {
+        "text": "solicitar",
+        "correct": false
+      },
+      {
+        "text": "solicitando",
+        "correct": false
+      },
+      {
+        "text": "solicitado",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Le escribo para ___ su curriculum.\n【選択肢和訳】A: solicitar（履歴書を提出するために書きます） B: solicitar C: solicitando D: solicitado\n【正解】solicitar\n【ポイント】para + 不定形 で目的を表す。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "¿Qué significa 'la empresa'?",
+    "options": [
+      {
+        "text": "企業",
+        "correct": true
+      },
+      {
+        "text": "起業",
+        "correct": false
+      },
+      {
+        "text": "従業員",
+        "correct": false
+      },
+      {
+        "text": "経済",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'la empresa' の意味は？\n【選択肢和訳】A: 企業 B: 起業 C: 従業員 D: 経済\n【正解】企業\n【ポイント】la empresa = 企業/会社。empresario = 実業家。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: El jefe me ___ un aumento de sueldo.",
+    "options": [
+      {
+        "text": "concedió",
+        "correct": true
+      },
+      {
+        "text": "negó",
+        "correct": false
+      },
+      {
+        "text": "pidió",
+        "correct": false
+      },
+      {
+        "text": "pagó",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El jefe me ___ un aumento de sueldo.\n【選択肢和訳】A: concedió（上司が昇給を認めてくれた） B: negó C: pidió D: pagó\n【正解】concedió\n【ポイント】conceder un aumento = 昇給を認める。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Tenemos que ___ una reunión.",
+    "options": [
+      {
+        "text": "convocar",
+        "correct": true
+      },
+      {
+        "text": "conseguir",
+        "correct": false
+      },
+      {
+        "text": "convencer",
+        "correct": false
+      },
+      {
+        "text": "convertir",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Tenemos que ___ una reunión.\n【選択肢和訳】A: convocar（会議を招集しなければならない） B: conseguir C: convencer D: convertir\n【正解】convocar\n【ポイント】convocar una reunión = 会議を招集する。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: El contrato se ___ el próximo mes.",
+    "options": [
+      {
+        "text": "renueva",
+        "correct": true
+      },
+      {
+        "text": "renovó",
+        "correct": false
+      },
+      {
+        "text": "renová",
+        "correct": false
+      },
+      {
+        "text": "renova",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El contrato se ___ el próximo mes.\n【選択肢和訳】A: renueva（契約は来月更新される） B: renovó C: renová D: renova\n【正解】renueva\n【ポイント】se renueva は受け身の現在形。El contrato se renueva。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Es necesario ___ los objetivos antes del plazo.",
+    "options": [
+      {
+        "text": "fijar",
+        "correct": true
+      },
+      {
+        "text": "fijar",
+        "correct": false
+      },
+      {
+        "text": "fijando",
+        "correct": false
+      },
+      {
+        "text": "fijado",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Es necesario ___ los objetivos antes del plazo.\n【選択肢和訳】A: fijar（期限前に目標を設定する必要がある） B: fijar C: fijando D: fijado\n【正解】fijar\n【ポイント】es necesario + 不定形。fijar los objetivos = 目標を設定する。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "¿Qué significa 'la cuenta de resultados'?",
+    "options": [
+      {
+        "text": "損益計算書",
+        "correct": true
+      },
+      {
+        "text": "預金口座",
+        "correct": false
+      },
+      {
+        "text": "請求書",
+        "correct": false
+      },
+      {
+        "text": "経費精算",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'la cuenta de resultados' の意味は？\n【選択肢和訳】A: 損益計算書 B: 預金口座 C: 請求書 D: 経費精算\n【正解】損益計算書\n【ポイント】la cuenta de resultados = 損益計算書。la factura = 請求書。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: La compañía ___ nuevas medidas.",
+    "options": [
+      {
+        "text": "implementó",
+        "correct": true
+      },
+      {
+        "text": "implicó",
+        "correct": false
+      },
+      {
+        "text": "importó",
+        "correct": false
+      },
+      {
+        "text": "imposibilitó",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: La compañía ___ nuevas medidas.\n【選択肢和訳】A: implementó（会社は新措置を実施した） B: implicó C: importó D: imposibilitó\n【正解】implementó\n【ポイント】implementar = 実施する。implementar medidas = 措置を実施する。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: El despido fue ___ porque no hubo aviso previo.",
+    "options": [
+      {
+        "text": "improcedente",
+        "correct": true
+      },
+      {
+        "text": "procedente",
+        "correct": false
+      },
+      {
+        "text": "necesario",
+        "correct": false
+      },
+      {
+        "text": "voluntario",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El despido fue ___ porque no hubo aviso previo.\n【選択肢和訳】A: improcedente（事前通告がなかったため不当解雇だった） B: procedente C: necesario D: voluntario\n【正解】improcedente\n【ポイント】despido improcedente = 不当解雇。sin aviso previo = 事前通告なし。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Tenemos que presentar los ___ antes de diciembre.",
+    "options": [
+      {
+        "text": "informes",
+        "correct": true
+      },
+      {
+        "text": "informaciones",
+        "correct": false
+      },
+      {
+        "text": "informativos",
+        "correct": false
+      },
+      {
+        "text": "informes",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Tenemos que presentar los ___ antes de diciembre.\n【選択肢和訳】A: informes（12月前に報告書を提出しなければならない） B: informaciones C: informativos D: informes\n【正解】informes\n【ポイント】informe は「報告書」。presentar informes = 報告書を提出する。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "¿Quién escribió 'Don Quijote de la Mancha'?",
+    "options": [
+      {
+        "text": "Miguel de Cervantes",
+        "correct": true
+      },
+      {
+        "text": "García Márquez",
+        "correct": false
+      },
+      {
+        "text": "Pablo Neruda",
+        "correct": false
+      },
+      {
+        "text": "García Lorca",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'Don Quijote de la Mancha' を書いたのは？\n【選択肢和訳】A: Miguel de Cervantes（ミゲル・デ・セルバンテス） B: García Márquez（ガルシア・マルケス） C: Pablo Neruda（パブロ・ネルーダ） D: García Lorca（ガルシア・ロルカ）\n【正解】Miguel de Cervantes\n【ポイント】Cervantes(1547-1616)が書いた Don Quijote はスペイン文学最高傑作。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "¿Qué país es famoso por el flamenco?",
+    "options": [
+      {
+        "text": "España",
+        "correct": true
+      },
+      {
+        "text": "México",
+        "correct": false
+      },
+      {
+        "text": "Argentina",
+        "correct": false
+      },
+      {
+        "text": "Colombia",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】フラメンコで有名な国は？\n【選択肢和訳】A: España（スペイン（España）） B: México（メキシコ（México）） C: Argentina（アルゼンチン（Argentina）） D: Colombia（コロンビア（Colombia））\n【正解】España\n【ポイント】flamenco はスペイン南部アンダルシア発祥。UNESCO無形文化遺産。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "¿Quién es el autor de 'Cien años de soledad'?",
+    "options": [
+      {
+        "text": "Gabriel García Márquez",
+        "correct": true
+      },
+      {
+        "text": "Isabel Allende",
+        "correct": false
+      },
+      {
+        "text": "Jorge Luis Borges",
+        "correct": false
+      },
+      {
+        "text": "Mario Vargas Llosa",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'Cien años de soledad' の著者は？\n【選択肢和訳】A: Gabriel García Márquez（ガブリエル・ガルシア・マルケス） B: Isabel Allende（イサベル・アジェンデ） C: Jorge Luis Borges（ホルヘ・ルイス・ボルヘス） D: Mario Vargas Llosa（マリオ・バルガス・リョサ）\n【正解】Gabriel García Márquez\n【ポイント】García Márquez(コロンビア)の代表作。マジックリアリズムの傑作。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "¿Qué es 'la Sagrada Familia'?",
+    "options": [
+      {
+        "text": "バルセロナの大聖堂",
+        "correct": true
+      },
+      {
+        "text": "メキシコの遺跡",
+        "correct": false
+      },
+      {
+        "text": "アルゼンチンの祭り",
+        "correct": false
+      },
+      {
+        "text": "スペインの祝日",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'la Sagrada Familia' とは何？\n【選択肢和訳】A: バルセロナの大聖堂 B: メキシコの遺跡 C: アルゼンチンの祭り D: スペインの祝日\n【正解】バルセロナの大聖堂\n【ポイント】Sagrada Familia はガウディ設計のバルセロナの象徴的建造物。1882年着工、現在も建設中。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "¿Qué celebración tiene lugar el 12 de octubre en España?",
+    "options": [
+      {
+        "text": "Día de la Hispanidad",
+        "correct": true
+      },
+      {
+        "text": "Día de la Independencia",
+        "correct": false
+      },
+      {
+        "text": "Navidad",
+        "correct": false
+      },
+      {
+        "text": "Semana Santa",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】スペインで10月12日に行われる祝祭は？\n【選択肢和訳】A: Día de la Hispanidad（イスパニダ（Día de la Hispanidad）） B: Día de la Independencia（独立記念日） C: Navidad（クリスマス） D: Semana Santa（聖週間（Semana Santa））\n【正解】Día de la Hispanidad\n【ポイント】Día de la Hispanidad = コロンブスのアメリカ到達を記念。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "¿Quién es Pablo Neruda?",
+    "options": [
+      {
+        "text": "チリの詩人",
+        "correct": true
+      },
+      {
+        "text": "スペインの画家",
+        "correct": false
+      },
+      {
+        "text": "メキシコの音楽家",
+        "correct": false
+      },
+      {
+        "text": "アルゼンチンの作家",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】パブロ・ネルーダとは？\n【選択肢和訳】A: チリの詩人 B: スペインの画家 C: メキシコの音楽家 D: アルゼンチンの作家\n【正解】チリの詩人\n【ポイント】Pablo Neruda(1904-1973)はチリの詩人。ノーベル文学賞受賞(1971)。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "¿Qué es el 'tapas'?",
+    "options": [
+      {
+        "text": "スペインの小皿料理",
+        "correct": true
+      },
+      {
+        "text": "メキシコのタコス",
+        "correct": false
+      },
+      {
+        "text": "ペルーの料理",
+        "correct": false
+      },
+      {
+        "text": "アルゼンチンの肉料理",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】'tapas' とは何？\n【選択肢和訳】A: スペインの小皿料理 B: メキシコのタコス C: ペルーの料理 D: アルゼンチンの肉料理\n【正解】スペインの小皿料理\n【ポイント】tapas はスペインのバーカルチャー。小皿料理をワインと共に楽しむ。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: 'El amor en los tiempos del cólera' fue escrito por ___.",
+    "options": [
+      {
+        "text": "Gabriel García Márquez",
+        "correct": true
+      },
+      {
+        "text": "Isabel Allende",
+        "correct": false
+      },
+      {
+        "text": "Pablo Neruda",
+        "correct": false
+      },
+      {
+        "text": "Jorge Luis Borges",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: 'El amor en los tiempos del cólera' fue escrito por ___.\n【選択肢和訳】A: Gabriel García Márquez（ガブリエル・ガルシア・マルケス） B: Isabel Allende（イサベル・アジェンデ） C: Pablo Neruda（パブロ・ネルーダ） D: Jorge Luis Borges（ホルヘ・ルイス・ボルヘス）\n【正解】Gabriel García Márquez\n【ポイント】García Márquez の恋愛小説。1985年出版。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "¿Qué evento cultural es famoso en Pamplona?",
+    "options": [
+      {
+        "text": "San Fermín (牛追い祭り)",
+        "correct": true
+      },
+      {
+        "text": "La Tomatina",
+        "correct": false
+      },
+      {
+        "text": "Feria de Abril",
+        "correct": false
+      },
+      {
+        "text": "Las Fallas",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】パンプローナで有名な文化行事は？\n【選択肢和訳】A: San Fermín (牛追い祭り)（サン・フェルミン祭（牛追い祭り）） B: La Tomatina（ラ・トマティーナ） C: Feria de Abril（フェリア・デ・アブリル） D: Las Fallas（ラス・ファージャス）\n【正解】San Fermín (牛追い祭り)\n【ポイント】San Fermín(7月)は牛を追いかける祭り。La Tomatina はトマト投げ祭り。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "¿Quién es Jorge Luis Borges?",
+    "options": [
+      {
+        "text": "アルゼンチンの作家",
+        "correct": true
+      },
+      {
+        "text": "スペインの画家",
+        "correct": false
+      },
+      {
+        "text": "メキシコの革命家",
+        "correct": false
+      },
+      {
+        "text": "コロンビアの音楽家",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】ホルヘ・ルイス・ボルヘスとは？\n【選択肢和訳】A: アルゼンチンの作家 B: スペインの画家 C: メキシコの革命家 D: コロンビアの音楽家\n【正解】アルゼンチンの作家\n【ポイント】Borges(1899-1986)はアルゼンチンの作家。Ficciones が代表作。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: No hay nadie que ___ este problema.",
+    "options": [
+      {
+        "text": "pueda resolver",
+        "correct": true
+      },
+      {
+        "text": "puede resolver",
+        "correct": false
+      },
+      {
+        "text": "pudo resolver",
+        "correct": false
+      },
+      {
+        "text": "podría resolver",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: No hay nadie que ___ este problema.\n【選択肢和訳】A: pueda resolver（この問題を解ける人はいない） B: puede resolver C: pudo resolver D: podría resolver\n【正解】pueda resolver\n【ポイント】否定の存在 + 関係節では接続法。No hay nadie que pueda = 誰も～できない。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Busco un trabajo que me ___ bien.",
+    "options": [
+      {
+        "text": "pague",
+        "correct": true
+      },
+      {
+        "text": "paga",
+        "correct": false
+      },
+      {
+        "text": "pagó",
+        "correct": false
+      },
+      {
+        "text": "pagaría",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Busco un trabajo que me ___ bien.\n【選択肢和訳】A: pague（給料のいい仕事を探している） B: paga C: pagó D: pagaría\n【正解】pague\n【ポイント】まだ見つかっていないものには接続法。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: No conozco a nadie que ___ chino.",
+    "options": [
+      {
+        "text": "hable",
+        "correct": true
+      },
+      {
+        "text": "habla",
+        "correct": false
+      },
+      {
+        "text": "habló",
+        "correct": false
+      },
+      {
+        "text": "hablará",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: No conozco a nadie que ___ chino.\n【選択肢和訳】A: hable（中国語を話す人を知らない） B: habla C: habló D: hablará\n【正解】hable\n【ポイント】no conozco a nadie que + 接続法。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Sea como ___ , tenemos que seguir adelante.",
+    "options": [
+      {
+        "text": "sea",
+        "correct": true
+      },
+      {
+        "text": "es",
+        "correct": false
+      },
+      {
+        "text": "será",
+        "correct": false
+      },
+      {
+        "text": "era",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Sea como ___ , tenemos que seguir adelante.\n【選択肢和訳】A: sea（どんなことがあっても前進しなければならない） B: es C: será D: era\n【正解】sea\n【ポイント】sea como sea = どんなことがあっても（譲歩表現）。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Por mucho que ___ , no llegamos a tiempo.",
+    "options": [
+      {
+        "text": "corramos",
+        "correct": true
+      },
+      {
+        "text": "corremos",
+        "correct": false
+      },
+      {
+        "text": "corrimos",
+        "correct": false
+      },
+      {
+        "text": "corríamos",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Por mucho que ___ , no llegamos a tiempo.\n【選択肢和訳】A: corramos（どれだけ走っても間に合わない） B: corremos C: corrimos D: corríamos\n【正解】corramos\n【ポイント】por mucho que + 接続法現在 = どれだけ～しても。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Pase lo que ___ , estaré contigo.",
+    "options": [
+      {
+        "text": "pase",
+        "correct": true
+      },
+      {
+        "text": "pasa",
+        "correct": false
+      },
+      {
+        "text": "pasó",
+        "correct": false
+      },
+      {
+        "text": "pasará",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Pase lo que ___ , estaré contigo.\n【選択肢和訳】A: pase（何が起きても君のそばにいる） B: pasa C: pasó D: pasará\n【正解】pase\n【ポイント】pase lo que pase = 何が起きても。接続法現在の譲歩表現。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: En cuanto ___ , avísame.",
+    "options": [
+      {
+        "text": "llegue",
+        "correct": true
+      },
+      {
+        "text": "llega",
+        "correct": false
+      },
+      {
+        "text": "llegó",
+        "correct": false
+      },
+      {
+        "text": "llegará",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: En cuanto ___ , avísame.\n【選択肢和訳】A: llegue（着いたらすぐ知らせて） B: llega C: llegó D: llegará\n【正解】llegue\n【ポイント】en cuanto + 接続法現在 = ～したらすぐに。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Digas lo que ___ , tengo razón.",
+    "options": [
+      {
+        "text": "digas",
+        "correct": true
+      },
+      {
+        "text": "dices",
+        "correct": false
+      },
+      {
+        "text": "dijiste",
+        "correct": false
+      },
+      {
+        "text": "dirás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Digas lo que ___ , tengo razón.\n【選択肢和訳】A: digas（何を言おうとも私が正しい） B: dices C: dijiste D: dirás\n【正解】digas\n【ポイント】digas lo que digas = 何を言おうとも。接続法現在の繰り返し。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: No es cierto que ___ , eso es un rumor.",
+    "options": [
+      {
+        "text": "sea verdad",
+        "correct": true
+      },
+      {
+        "text": "es verdad",
+        "correct": false
+      },
+      {
+        "text": "será verdad",
+        "correct": false
+      },
+      {
+        "text": "era verdad",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: No es cierto que ___ , eso es un rumor.\n【選択肢和訳】A: sea verdad（それが本当というのは確かではない、噂だ） B: es verdad C: será verdad D: era verdad\n【正解】sea verdad\n【ポイント】no es cierto que + 接続法。否定の確信表現。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Aunque me lo ___ mil veces, no lo haré.",
+    "options": [
+      {
+        "text": "pidas",
+        "correct": true
+      },
+      {
+        "text": "pides",
+        "correct": false
+      },
+      {
+        "text": "pediste",
+        "correct": false
+      },
+      {
+        "text": "pedirás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Aunque me lo ___ mil veces, no lo haré.\n【選択肢和訳】A: pidas（何度頼まれてもやらない） B: pides C: pediste D: pedirás\n【正解】pidas\n【ポイント】aunque + 接続法 = たとえ～としても（可能性）。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Cuando llegué, ya ___ cenado.",
+    "options": [
+      {
+        "text": "había",
+        "correct": true
+      },
+      {
+        "text": "he",
+        "correct": false
+      },
+      {
+        "text": "hice",
+        "correct": false
+      },
+      {
+        "text": "haría",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Cuando llegué, ya ___ cenado.\n【選択肢和訳】A: había（着いた時、すでに夕食を済ませていた） B: he C: hice D: haría\n【正解】había\n【ポイント】過去完了：había + 過去分詞。着いた時、すでに夕食を済ませていた。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Nunca ___ visitado España antes de este viaje.",
+    "options": [
+      {
+        "text": "había",
+        "correct": true
+      },
+      {
+        "text": "he",
+        "correct": false
+      },
+      {
+        "text": "hice",
+        "correct": false
+      },
+      {
+        "text": "haré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Nunca ___ visitado España antes de este viaje.\n【選択肢和訳】A: había（今回の旅行より前、スペインを訪れたことがなかった） B: he C: hice D: haré\n【正解】había\n【ポイント】過去のある時点より以前の経験に過去完了。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Él ___ trabajar antes de que yo naciera.",
+    "options": [
+      {
+        "text": "ya había empezado a",
+        "correct": true
+      },
+      {
+        "text": "ya empezó a",
+        "correct": false
+      },
+      {
+        "text": "ya ha empezado a",
+        "correct": false
+      },
+      {
+        "text": "ya empezaría a",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Él ___ trabajar antes de que yo naciera.\n【選択肢和訳】A: ya había empezado a（私が生まれる前、彼はすでに働き始めていた） B: ya empezó a C: ya ha empezado a D: ya empezaría a\n【正解】ya había empezado a\n【ポイント】2つの過去完了行動の順序。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: ¿___ terminado los deberes cuando llegó tu madre?",
+    "options": [
+      {
+        "text": "Habías",
+        "correct": true
+      },
+      {
+        "text": "Has",
+        "correct": false
+      },
+      {
+        "text": "Hiciste",
+        "correct": false
+      },
+      {
+        "text": "Harás",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: ¿___ terminado los deberes cuando llegó tu madre?\n【選択肢和訳】A: Habías（お母さんが来た時、宿題は終わっていた？） B: Has C: Hiciste D: Harás\n【正解】Habías\n【ポイント】過去完了の疑問文。¿Habías terminado...?"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: No ___ visto esa película hasta ayer.",
+    "options": [
+      {
+        "text": "había",
+        "correct": true
+      },
+      {
+        "text": "he",
+        "correct": false
+      },
+      {
+        "text": "hice",
+        "correct": false
+      },
+      {
+        "text": "haré",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: No ___ visto esa película hasta ayer.\n【選択肢和訳】A: había（昨日まであの映画を見たことがなかった） B: he C: hice D: haré\n【正解】había\n【ポイント】hasta ayer という過去の基準点以前には過去完了。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: El proyecto ya ___ finalizado cuando asumí el cargo.",
+    "options": [
+      {
+        "text": "había sido",
+        "correct": true
+      },
+      {
+        "text": "fue",
+        "correct": false
+      },
+      {
+        "text": "es",
+        "correct": false
+      },
+      {
+        "text": "será",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: El proyecto ya ___ finalizado cuando asumí el cargo.\n【選択肢和訳】A: había sido（就任した時、プロジェクトはすでに完了していた） B: fue C: es D: será\n【正解】había sido\n【ポイント】過去完了の受け身：había sido finalizado。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Si ___ llegado a tiempo, no habría perdido el tren.",
+    "options": [
+      {
+        "text": "hubiera",
+        "correct": true
+      },
+      {
+        "text": "había",
+        "correct": false
+      },
+      {
+        "text": "he",
+        "correct": false
+      },
+      {
+        "text": "haya",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Si ___ llegado a tiempo, no habría perdido el tren.\n【選択肢和訳】A: hubiera（間に合っていたら列車に乗り遅れなかっただろうに） B: había C: he D: haya\n【正解】hubiera\n【ポイント】過去の不実現：Si + 接続法過去完了 + 条件法過去完了。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Espero que para cuando llegues ya ___ la cena.",
+    "options": [
+      {
+        "text": "haya preparado",
+        "correct": true
+      },
+      {
+        "text": "he preparado",
+        "correct": false
+      },
+      {
+        "text": "había preparado",
+        "correct": false
+      },
+      {
+        "text": "habré preparado",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Espero que para cuando llegues ya ___ la cena.\n【選択肢和訳】A: haya preparado（君が着くまでに夕食を用意しておくよ） B: he preparado C: había preparado D: habré preparado\n【正解】haya preparado\n【ポイント】esperar que + 接続法現在完了。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Me extraña que no ___ llamado.",
+    "options": [
+      {
+        "text": "haya",
+        "correct": true
+      },
+      {
+        "text": "ha",
+        "correct": false
+      },
+      {
+        "text": "había",
+        "correct": false
+      },
+      {
+        "text": "hubiera",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Me extraña that no ___ llamado.\n【選択肢和訳】A: haya（電話してこないのは変だ） B: ha C: había D: hubiera\n【正解】haya\n【ポイント】extrañar que + 接続法。haya llamado = 電話した(接続法現在完了)。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Para cuando terminemos, ya ___ las tres horas.",
+    "options": [
+      {
+        "text": "habremos pasado",
+        "correct": true
+      },
+      {
+        "text": "hemos pasado",
+        "correct": false
+      },
+      {
+        "text": "habíamos pasado",
+        "correct": false
+      },
+      {
+        "text": "pasaríamos",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Para cuando terminemos, ya ___ las tres horas.\n【選択肢和訳】A: habremos pasado（終わるまでに3時間経っているだろう） B: hemos pasado C: habíamos pasado D: pasaríamos\n【正解】habremos pasado\n【ポイント】未来完了：habremos + 過去分詞。終わるまでに3時間経つ。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Me hizo ___ que no entendía nada.",
+    "options": [
+      {
+        "text": "sentir",
+        "correct": true
+      },
+      {
+        "text": "sintiendo",
+        "correct": false
+      },
+      {
+        "text": "sentido",
+        "correct": false
+      },
+      {
+        "text": "sentido",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Me hizo ___ que no entendía nada.\n【選択肢和訳】A: sentir（何もわかっていないと思わせた） B: sintiendo C: sentido D: sentido\n【正解】sentir\n【ポイント】hacer + infinitivo = ～させる。Me hizo sentir = 思わせた。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: No me dejaron ___ al concierto.",
+    "options": [
+      {
+        "text": "ir",
+        "correct": true
+      },
+      {
+        "text": "yendo",
+        "correct": false
+      },
+      {
+        "text": "ido",
+        "correct": false
+      },
+      {
+        "text": "ido",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: No me dejaron ___ al concierto.\n【選択肢和訳】A: ir（コンサートに行かせてもらえなかった） B: yendo C: ido D: ido\n【正解】ir\n【ポイント】dejar + infinitivo = ～させておく。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Le vi ___ por la calle.",
+    "options": [
+      {
+        "text": "caminar",
+        "correct": true
+      },
+      {
+        "text": "caminando",
+        "correct": false
+      },
+      {
+        "text": "caminado",
+        "correct": false
+      },
+      {
+        "text": "caminar",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Le vi ___ por la calle.\n【選択肢和訳】A: caminar（彼が通りを歩いているのを見た） B: caminando C: caminado D: caminar\n【正解】caminar\n【ポイント】ver + infinitivo は行動の全体を表す。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Es probable que ___ a tiempo.",
+    "options": [
+      {
+        "text": "lleguemos",
+        "correct": true
+      },
+      {
+        "text": "llegamos",
+        "correct": false
+      },
+      {
+        "text": "llegaremos",
+        "correct": false
+      },
+      {
+        "text": "llegaríamos",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Es probable que ___ a tiempo.\n【選択肢和訳】A: lleguemos（間に合う可能性がある） B: llegamos C: llegaremos D: llegaríamos\n【正解】lleguemos\n【ポイント】es probable que + 接続法現在。llegar → lleguemos。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: A ___ de que llueva, llevaremos paraguas.",
+    "options": [
+      {
+        "text": "condición",
+        "correct": true
+      },
+      {
+        "text": "causa",
+        "correct": false
+      },
+      {
+        "text": "efecto",
+        "correct": false
+      },
+      {
+        "text": "condición",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: A ___ de que llueva, llevaremos paraguas.\n【選択肢和訳】A: condición（雨が降るという条件で傘を持っていく） B: causa C: efecto D: condición\n【正解】condición\n【ポイント】a condición de que = ～という条件で（接続法を従える）。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Se ___ en el accidente, pero no fue grave.",
+    "options": [
+      {
+        "text": "lesionó",
+        "correct": true
+      },
+      {
+        "text": "lesionaba",
+        "correct": false
+      },
+      {
+        "text": "lesionará",
+        "correct": false
+      },
+      {
+        "text": "lesiona",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Se ___ en el accidente, pero no fue grave.\n【選択肢和訳】A: lesionó（事故で怪我をしたが、重症ではなかった） B: lesionaba C: lesionará D: lesiona\n【正解】lesionó\n【ポイント】se lesionó = 怪我をした（再帰動詞の点過去）。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: No vale la pena ___ sobre eso.",
+    "options": [
+      {
+        "text": "discutir",
+        "correct": true
+      },
+      {
+        "text": "discutiendo",
+        "correct": false
+      },
+      {
+        "text": "discutido",
+        "correct": false
+      },
+      {
+        "text": "discutir",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: No vale la pena ___ sobre eso.\n【選択肢和訳】A: discutir（それについて議論する価値はない） B: discutiendo C: discutido D: discutir\n【正解】discutir\n【ポイント】no vale la pena + 不定形 = ～する価値はない。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Dado que ___ mucho tiempo, decidimos cancelar.",
+    "options": [
+      {
+        "text": "había pasado",
+        "correct": true
+      },
+      {
+        "text": "pasó",
+        "correct": false
+      },
+      {
+        "text": "ha pasado",
+        "correct": false
+      },
+      {
+        "text": "pasaría",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Dado que ___ mucho tiempo, decidimos cancelar.\n【選択肢和訳】A: había pasado（たくさん時間が経過したので、中止することにした） B: pasó C: ha pasado D: pasaría\n【正解】había pasado\n【ポイント】dado que = ～なので（原因）。había pasado = 経過していた。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: A fin de ___ la meta, trabajamos sin descanso.",
+    "options": [
+      {
+        "text": "alcanzar",
+        "correct": true
+      },
+      {
+        "text": "alcanzando",
+        "correct": false
+      },
+      {
+        "text": "alcanzado",
+        "correct": false
+      },
+      {
+        "text": "alcanzar",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: A fin de ___ la meta, trabajamos sin descanso.\n【選択肢和訳】A: alcanzar（目標を達成するために、休まず働く） B: alcanzando C: alcanzado D: alcanzar\n【正解】alcanzar\n【ポイント】a fin de + 不定形 = ～するために。alcanzar la meta = 目標を達成する。"
+  },
+  {
+    "category": "B2 上級",
+    "question": "Complete: Por ___ que lo intentes, no lo conseguirás.",
+    "options": [
+      {
+        "text": "mucho",
+        "correct": true
+      },
+      {
+        "text": "poco",
+        "correct": false
+      },
+      {
+        "text": "menos",
+        "correct": false
+      },
+      {
+        "text": "más",
+        "correct": false
+      }
+    ],
+    "explanation": "【問題和訳】空欄補充: Por ___ que lo intentes, no lo conseguirás.\n【選択肢和訳】A: mucho（どれだけ試しても達成できない） B: poco C: menos D: más\n【正解】mucho\n【ポイント】por mucho que = どれほど～しても（譲歩）。接続法現在が続く。"
+  }
+]

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="64" fill="#1a1a3e"/>
+  <rect x="40" y="100" width="200" height="60" rx="8" fill="#e74c3c"/>
+  <rect x="272" y="100" width="200" height="60" rx="8" fill="#f39c12"/>
+  <rect x="40" y="352" width="200" height="60" rx="8" fill="#e74c3c"/>
+  <rect x="272" y="352" width="200" height="60" rx="8" fill="#f39c12"/>
+  <!-- Book shape -->
+  <path d="M120 180 L256 140 L392 180 L392 340 L256 300 L120 340 Z" fill="none" stroke="#ffffff" stroke-width="12" stroke-linejoin="round"/>
+  <line x1="256" y1="140" x2="256" y2="300" stroke="#ffffff" stroke-width="8"/>
+  <!-- S letter -->
+  <text x="256" y="270" text-anchor="middle" font-family="serif" font-size="80" font-weight="bold" fill="#f39c12">S</text>
+</svg>
